@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:10:17.864590+00:00",
+ "updated": "2026-12-10T09:14:42.351968+00:00",
  "topics": [
   "AI",
   "光互联",
@@ -10,144 +10,1871 @@
  ],
  "items": [
   {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T20:04:30+00:00",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "title": "AI芯片营收暴增245%！博通业绩全面超预期，下一财季营收料再翻倍-市场参考 - 金十数据",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNMWxqeXFJYkpNR2lDSHRKNmR3MXNOdEZVdnpSM1Q0UTA3NmlsM2ZSSExyOFBxeHNfLXBrN0UwaDZuQ0plSzdJN0JQaF9aaE0?oc=5",
+   "source": "金十数据",
+   "published": "2026-12-10T09:03:09+00:00",
+   "summary": "AI芯片营收暴增245%！博通业绩全面超预期，下一财季营收料再翻倍-市场参考 金十数据",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "华为星芒被指背刺首发用户，总经理刘赫宣布加赠 6 个月小艺会员",
+   "link": "https://www.ithome.com/1/039/994.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:51:41+00:00",
+   "summary": "IT之家 12 月 10 日消息，华为全新子品牌 OSTA 星芒于 11 月 20 日正式发布，首款鸿蒙 AI 手机星芒 O1 Pro 同步登场，售价 5699 元起，首销限时优惠 5499 元起。据新浪科技今日报道，星芒 O1 Pro 手机近日迎来价格调整。根据网络上曝光的信息，三方渠道已经在按 1000 元的优惠幅度出货，官方双 12 预热，变相让利也在 800 元上下。短期内价格调整，首发购买用户认为自己被背刺。OSTA 星芒品牌总经理刘赫 12 月 8 日在微博上宣布，为了回馈先锋用户中间第一批的“先锋”，准备对所有在 12 月 8 日 24:00 前激活 O1 Pro 设备并体验 A",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "Salesforce, OpenAI Introduce ChatGPTforce - Demand Gen Report",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3MwZGNLZmlNUmp2d3h1MmZJTk1kRkdRTGc5WVhOZGx5ZFFuUnI4WnR6c09sM3ZIMTFfTlVGZlhYU2IyQWloc1VRQ2ZjZHNjMHM0VXQ2NkNhUFZkaFpZMkJOSEZETVJYV3JHb2hERVF3WWZha0FhZjF3bzNwQ3hPbHlKR0FPaTBJVnByRFphSWFQX3pqZ2NMNEdFa3QzR0hhZWtidWdlOA?oc=5",
-   "source": "Demand Gen Report",
-   "published": "2026-12-09T20:04:27+00:00",
-   "summary": "Salesforce, OpenAI Introduce ChatGPTforce Demand Gen Report",
+   "title": "用华为芯片不到一年回本！“梁文锋们”证明模型推理已跑通，训练为何进展缓慢？ - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2JQbU5JMXhOdlAyWk9IQXU3REtOLVJRU19hZVZVNzdzdTZ4ZnY4bV80LXNnUEJwQ2VOdmNmOVJLMGJyQWpVd2Z5N0lUT09peF9RVnlfbm9RZjZKdUJleFZSbG5QMjdiSzdVSHV2NWJma3FTTGtNWXBmX19rM1NmMFRlUFZ5Y2Zw?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T08:47:22+00:00",
+   "summary": "用华为芯片不到一年回本！“梁文锋们”证明模型推理已跑通，训练为何进展缓慢？ Sohu",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "拉美电商巨头紧急封杀OpenAI - 电商派",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TOUY0VG5ZMFh1SEZ5ci04UENKcDhDekIwdGU5cy1rMnREYzB4VTVheXBBaTVQX0ttYXZUWm9FRDdRa1BUd2dYRkFCMjBLcFB4UmpuUktFZ3ZpbDJKVE1KQQ?oc=5",
+   "source": "电商派",
+   "published": "2026-12-10T08:47:00+00:00",
+   "summary": "拉美电商巨头紧急封杀OpenAI 电商派",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "Chiplet Summit 2027 to Spotlight AI Acceleration and Advanced Packaging - Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXZoTkdudGQzckU5SlhNaUxVWGhnUmZrb1JLSWxYc2NNZ0wtRG1TUjVTNG9ueEF2WUNrdEpZUUVfeXpSeldidTBYc1cwS0xlOEVXcVJlaWhPd3NmZ0J2N2w2UUxHaV9mMlRsR3QyMlR1RU4tWTVtOFRYMEVvdU5tYk52emdWWEFCeWlGMGxRcUFUbFpzd2V3X2o4Y2dTQml3RGJZdjRNQm1TM0RjcXJWSDhhblRSU0Fld0VfdjZHNjVfUVVxTTNR?oc=5",
-   "source": "Business Wire",
-   "published": "2026-12-09T20:04:00+00:00",
-   "summary": "Chiplet Summit 2027 to Spotlight AI Acceleration and Advanced Packaging Business Wire",
+   "title": "增长失速、IPO推迟，OpenAI上市前或先“换帅”？ - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExJdnVpT3gzSGlQMEVZdGJ1dDl1STNJeHdqT3NyV1Y5c292cGc4TzNwZU5FTUNkVHJ1OHljS2F6MHhuellJV3JLVFJxWkZZQ0Fpc3U4Sm9JdHhzWFVsTTF2T3R0cWRPTndZckJPZDg3Y0d3ZjJHbnBJRmRqTUVPWDN3bW9OSjB6NWJZMQ?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T08:41:00+00:00",
+   "summary": "增长失速、IPO推迟，OpenAI上市前或先“换帅”？ Sohu",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "微软公布 Win11 版 OneNote 全新视觉设计：Copilot AI 功能进一步增强",
+   "link": "https://www.ithome.com/1/039/944.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:39:02+00:00",
+   "summary": "IT之家 12 月 10 日消息，微软近日宣布，将为 Win11 和 iOS 版 OneNote 带来全新视觉设计，让应用呈现出更简洁、更现代的观感。据介绍，Win11 版 OneNote 将默认字体改为 Aptos，与其他 Microsoft 365 应用保持一致。本次更新还将待办事项标记从圆形设计改为圆角方形设计，并降低此前较为醒目的紫色填充效果。其他类型标签的图标也进行了重新设计。同时，微软还重新设计了 Copilot 的入口和使用体验。如今 AI 助手将始终显示在功能区右上角，方便用户随时调用。功能方面，微软改进了用户与笔记内容的交互方式。如今 AI 助手能够跨页面 / 分区 / 笔记",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "South Korea Holds 79% of HBM Market, Yet Runs on Foreign AI: The Paradox of the Korean Chip Boom - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uU2g3VWNxbGczdDg4NjQ2VEtjU0Vpb2J6cExaMXEtYU56LUtUN1cxRUNQSlp4MzRzYnlmWGVpUDVsNVJyQjg4SnVmRzhKNVdGS3pjeXV6RVFsZ2RkNVpEa3NNbXRTeFFmazJoTWZNdE5jeWRYWFE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-10T08:35:00+00:00",
+   "summary": "South Korea Holds 79% of HBM Market, Yet Runs on Foreign AI: The Paradox of the Korean Chip Boom BigGo Finance",
    "topics": [
     "AI",
     "HBM/先进封装"
    ]
   },
   {
-   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-09T20:03:32+00:00",
-   "summary": "OpenAI announces ChatGPT interventions to limit potentially harmful situations CNBC",
+   "title": "七彩虹源 Air 14 Ultra 笔记本 12 月 11 日发售：960g 机身搭载英特尔酷睿 Ultra X7 358H",
+   "link": "https://www.ithome.com/1/039/923.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:34:43+00:00",
+   "summary": "IT之家 12 月 10 日消息，七彩虹官方今日宣布，全新源 Air 14 Ultra AI 智能体电脑将于 12 月 11 日正式上市。这款在 9 月英特尔技术创新与产业生态大会上首次展出的轻薄本，整机重量仅有 960g，搭载英特尔酷睿 Ultra X7 358H 处理器，持续性能释放 40W，定位“极致便携不牺牲性能”。其机身采用全镁合金材质，厚 14.85mm，重 960g。该机配备一块 14 英寸 2.8K 120Hz OLED 屏幕，覆盖 100% DCI-P3 色域；配备 32GB LPDDR5X 内存和 1TB PCIe 4.0 SSD。另外，该机内置 70Wh 电池，接口包含全",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Meta 旗下 AI 智能体 Muse 登陆香港市场，首批合作伙伴包括 Keeta、Klook 等",
+   "link": "https://www.ithome.com/1/039/921.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:34:09+00:00",
+   "summary": "IT之家 12 月 10 日消息，Meta 今天宣布，其 AI 智能体应用 Muse 现已登陆香港特别行政区市场。IT之家注意到，Muse 在香港市场的首批合作伙伴包括 OpenRice（開飯喇）、THE GULU、Keeta、HKMovie、Klook（客路）、KKday、Agoda 及 Trip.com，协助用户整合餐厅清单、订座、更新行程、搜寻电影、订购外卖及规划旅游等日常事务。结合星岛日报报道，香港资讯科技商会荣誉会长方保侨指出，Muse 结合本地常用平台后，确实可提升市民的生活便利程度。他认为，Muse 在港落地是本地 AI 应用发展的重要一步，未来关键在于平台能否在便利与隐私之间取",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm - OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5",
-   "source": "OpenAI",
-   "published": "2026-12-09T20:03:22+00:00",
-   "summary": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm OpenAI",
+   "title": "全球前十大晶圆代工厂总产值再创新高，机构预期明年晶圆代工价格有望再次调涨丨机会前瞻 - 21财经",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTU91VG95SkpWQXpXRnh3UXlZLWNZNmQ2V2Fyc1hvVno4NzNISFRtaTZfc25hcXdoRng3TFNOaTA2aGhfNV9nd21QTVhEMHdPc0trckdScEJIYi1OMnQ5aEtGM01fYWJlNll5R2p3MVRENzQtbHZrcWt2aUxWYllsemJYTGRybklJRDFMaw?oc=5",
+   "source": "21财经",
+   "published": "2026-12-10T08:33:00+00:00",
+   "summary": "全球前十大晶圆代工厂总产值再创新高，机构预期明年晶圆代工价格有望再次调涨丨机会前瞻 21财经",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "The Future Of Memory: Where HBM Goes Next - Semiconductor Engineering",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Z0lzM09FWFR1NVVra2FWMWdDMWcwTDdISS1oT05HRTl3R0hBdUNidTdFRGdDOWhDWXZMdV9DNUhZNFMtUGlKSVVEeW1ObGZUN2JJUjE0TnVtZUpJUGtDYXROSmtOMGdiY2hEVGZQcHV3UkI5bU1BcA?oc=5",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-10T08:32:49+00:00",
+   "summary": "The Future Of Memory: Where HBM Goes Next Semiconductor Engineering",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "张忠谋指台积电海外设厂因缺电！“政客爽”讽赖清德：怎么回应？ - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2toRnI1WU5oMWxjN1NMOWxfZkdZVTc1Ul8zdDgwQzgtNmJOVFdWaHREbmFLRXlONHFVTUEycUZKd1FnN3FYeEp1TENEaHNTT0kweE44SUQxeFJfbzlMdmI5bmNfSFBSdHczaHlXcTVfTlFadnRrNi1wZGpTY3hQRWN6UjdrdUs4RHZvMg?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T08:32:21+00:00",
+   "summary": "张忠谋指台积电海外设厂因缺电！“政客爽”讽赖清德：怎么回应？ Sohu",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "LPDDR晶圆被HBM抽干模组厂抢不到货才是端侧AI真瓶颈 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NNHN3bzJWXzZXdlBtMlExaElqS3A0NFNoV204Zm5udUMtWGViLUVxdjVZQkRFbGlZTFBTbkVnczloRl9zY0xqZ2JHVTN0b0NsSUFqdzR4UXdkRlM5dnBSQg?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T08:30:22+00:00",
+   "summary": "LPDDR晶圆被HBM抽干模组厂抢不到货才是端侧AI真瓶颈 同花顺财经",
+   "topics": [
+    "AI",
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity - The Register",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2c1ZXpnY2ZSRHFvTVd2eEJKS1JlbGo1ZkRzZlNfV21mQ2pmTWFTYzBvc3VvSzFVbmZOUk1YYjBvWEJBX2xLSVdSRHlnZzRXNGdkSFhzak95MlpKWlN1Zm1STHQ5Um94Rk15ejdkMXIzMTRXSlFFR2RteDZJU2phRlBhd0VzSXpXY1RjYmNsMWNJZ0pEaVAxWHQ4dmVpWDRNNWxLTmd1emhPaXJqY2Robkg3SEw1NGhuMmd3TFYyTTNEOUVRV3pYcDZEUm5WbDN3d05HVU8xNlZQM1JFOWtQTzBvSUUyRHBsSmJ3OVZ2OGhjeDQw?oc=5",
+   "source": "The Register",
+   "published": "2026-12-10T08:27:00+00:00",
+   "summary": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity The Register",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "OpenAI and Anthropic Find AI Encryption Vulnerabilities - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXdZU1BxVHVIajVhWDJCN2NoejhOeGFiUGdadzN6NGQ4ck1UV3ZJdzdNLUU3b1NJZm5mX2FlQ25TNGc4a3B5ZFcyVWVsNEFuMmhqek1MNUJOUldzNVFtdDhHX2lnRG9Scm9LY0ZEODZmVE85dDUyNXFRQ3p4TTl4WmtEelhVaURRWTdGZ3A3dWxzN0Y5cE5UVW9ocG1RdTR2ZGRJYU5VcTNrQmROVlBLTEVyaEZfTzBCdEVGS093bW1YeG9pMWVnd1o5RQ?oc=5",
-   "source": "Forbes",
-   "published": "2026-12-09T19:55:05+00:00",
-   "summary": "OpenAI and Anthropic Find AI Encryption Vulnerabilities Forbes",
+   "title": "安孚科技(603031.SH)：苏州易缆微是全球唯一专注于硅光异质集成薄膜铌酸锂光子芯片的创业公司 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tT3VoUVRQS3hDemNMSHM0RXNxeHRDMlQ5d0VIc3V5UUMzM2dYQkV5Q190SndnUWxZSmk3SXE2NjFrTTNmREtzLWI4TzdnSnZtX1Z0dHZHSVN0N0N0a2dfVg?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-10T08:22:54+00:00",
+   "summary": "安孚科技(603031.SH)：苏州易缆微是全球唯一专注于硅光异质集成薄膜铌酸锂光子芯片的创业公司 证券之星",
+   "topics": [
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "CounterPoint：第三季度全球 NAND 市场三星以 28% 份额居首，铠侠超越美光跃居第三",
+   "link": "https://www.ithome.com/1/039/757.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:21:27+00:00",
+   "summary": "IT之家 12 月 10 日消息，据 CounterPoint 今日发布的 2026 年第三季度全球 NAND 存储器市场份额报告，2026 年第三季度，三星市占率为 28% 保持首位。SK 海力士位居第二，市占率为 19%；铠侠升至第三位，市占率为 15%，在苹果的季节性因素影响下超越了美光。报告称，由于出货受限以及其在产品组合中 eSSD（IT之家注：企业级固态硬盘）的占比较低，长江存储的市场份额在第三季度下降至 13%。CounterPoint 预计在 2027 年，疲软的整机需求以及美国法规限制向 eSSD 转型，将使得严重依赖消费级产品的厂商收入份额降低。",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Achill CPO file to be made available for public viewing this morning - Midwest Radio",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWk5CUE1KcFIzWU50aVZLMlh5aV9TU084d1EwWGI3ZlByNWk4WjdkQ2hzMk9fdFBGYVVpaE5kVkxJNUpwdkV3R0Z1aDBGRTM4ejZhQlZ0QzI4WHY4bVFvZDY5RmdiTUMzUEtOZ2Y0SGVjc2I5aUNySGt3T2thRTY0aXc3MEZ3eDcwSVAwZ3Z1UU1DemItcEJXX01QTjFkbjZsc0Ztcg?oc=5",
+   "source": "Midwest Radio",
+   "published": "2026-12-10T08:20:18+00:00",
+   "summary": "Achill CPO file to be made available for public viewing this morning Midwest Radio",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "K-Memory Market Expands... The ASIC Market Confirmed by 'Broadcom' - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUWJMWHZNQjhlT1pHTGpZN0hMM2NZTUt1QXJMaWlFeHlCejhoMVVGV0tmRjVDaXpZNnJ4cHoyU3NvRktBaE1tVmFXdElzbmtlREJ2bWpNVXBvVGlxVHp0Q200MUtVYWhHb3dzS2VtTHE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-10T08:20:00+00:00",
+   "summary": "K-Memory Market Expands... The ASIC Market Confirmed by 'Broadcom' 머니투데이",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "RISC-V 已占全球处理器市场 25% 的份额，标准社区在沪发布",
+   "link": "https://www.ithome.com/1/039/909.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:16:22+00:00",
+   "summary": "IT之家 12 月 10 日消息，据《科创板日报》报道，在今日举行的 2026 RISC-V 产业发展大会上，由中国电子工业标准化技术协会 RISC-V 工作委员会牵头建设的 RISC-V 标准社区发布。据 RISC-V 工委会执行秘书长周萌介绍，社区首批将纳入 6 项自今年 9 月 10 日起实施的团体标准，涵盖芯片兼容性、性能、可靠性和安全性测试，以及芯片企业和 IP 核企业能力评价。周萌表示，兼容性测试和高性能处理器产品测试均已初步开展，各有 6 款产品参测。其中，平头哥 TH1520、赛昉科技 JH-B100 和蓝芯算力 LX500 等参与兼容性测试，达摩院 C950、A210 和奕斯",
+   "topics": [
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "海韵：部分电源已提前适配英特尔 \"Nova Lake S\" 处理器 3 组 8-Pin 供电需求",
+   "link": "https://www.ithome.com/1/039/908.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:16:15+00:00",
+   "summary": "IT之家 12 月 10 日消息，海韵 (Seasonic) 本月 8 日表示，其 PRIME ENTERPRISE 与 PRIME 旗舰系列电源已提前原生适配英特尔 \"Nova Lake S\" 桌面处理器对 3 组 EPS 8-Pin 供电的需求。英特尔的 \"Nova Lake S\" 桌面处理器既包括至高 28 核的单计算模块芯粒产品，也包括至高 52 核的双计算模块芯粒型号。而一组 EPS 8-Pin 的承载能力在 300W 左右。\"Nova Lake S\" 的单计算模块芯粒版本功耗表现与此前桌面处理器类似，仅需 2 组 EPS 8-Pin 就能很好满足需求；而对于核心数量几乎倍增的双计算",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "字节跳动启动大规模高层人事调整：打破BU制 梁汝波挂帅AI大模型 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOblU3MGh3Rkgwc09CekNMa3B1RkNmMGtlaFRSUUpXa3FSeU1mWklIR0hYTS1DNzlLWGlsRlFyTWdIQjlxeWRJZUpDaFhwWGlhWWpVelE1eHlyYkNrYW8waUZtMWRyRjVNOUZDNlFWXzRadWhlREF6R0Fwdmd6dTNnajNBYUI4d25WV3RDRQ?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T08:14:40+00:00",
+   "summary": "字节跳动启动大规模高层人事调整：打破BU制 梁汝波挂帅AI大模型 Sohu",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "Anthropic bans Claude from being used to crack encryption - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
-   "source": "The Washington Post",
-   "published": "2026-12-09T19:42:38+00:00",
-   "summary": "Anthropic bans Claude from being used to crack encryption The Washington Post",
+   "title": "2026Q3排名前十晶圆代工厂营收环比增长13.9%：台积电扩大领先优势 - 超能网",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kbzVJUG5kaXBhMzNFYW5JNUUxdmF4VGk1ODRDU3JveEpaVzE1ZDZVR3pEdFJ0QWxBWVFfSlFXbW9jS1p2bVFyUzZlN3hVZw?oc=5",
+   "source": "超能网",
+   "published": "2026-12-10T08:14:25+00:00",
+   "summary": "2026Q3排名前十晶圆代工厂营收环比增长13.9%：台积电扩大领先优势 超能网",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "Counterpoint：2026 年 Q3 全球 DRAM 营收同比大增 369%，三星份额 38% 领跑，长鑫存储达 9%",
+   "link": "https://www.ithome.com/1/039/753.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:13:37+00:00",
+   "summary": "IT之家 12 月 10 日消息，Counterpoint 日前发布 2026 年第三季度全球 DRAM 及 HBM 市场营收份额数据。DRAM 市场方面，2026 年 Q3 全球 DRAM 营收环比增长 26%，同比大幅增长 p。IT之家附营收份额格局如下：三星以 38% 稳居第一，较第二名 SK 海力士的 29% 领先 9 个百分点；美光占 21%，位列第三；长鑫存储（CXMT）份额为 9%，较上一季度的 10% 略有回落，但较去年同期的 5% 实现显著增长；南亚科技占 2%，其余厂商合计占 2%。HBM 市场方面：SK 海力士仍以 44% 的营收份额排名第一，但较去年同期的 56% 出现",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 - 观察者网",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZS01cFNQczZmcndXaV82SG9Pa0c1NnJrR1RqbmJCR2ZwMnBXOXUwNDlxWDdreVJ1SnJXQTFtS1R4dE10S3NWXzA2eGRybjVVTzN2NFdfazdrUlg2Q3NIdThjWU4?oc=5",
+   "source": "观察者网",
+   "published": "2026-12-10T08:13:00+00:00",
+   "summary": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 观察者网",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "中兴通讯：All in RISC-V 是芯片主战略，云端 AI 是必须拿下的战场",
+   "link": "https://www.ithome.com/1/039/905.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:06:13+00:00",
+   "summary": "IT之家 12 月 10 日消息，今日，在上海张江举行的 2026 RISC-V 产业发展大会上，中兴通讯副总裁唐雄宣布，公司将“All in RISC-V”确立为芯片领域最主要的战略，现有应用都将提前适配 RISC-V，为商用做准备。唐雄同时指出，RISC-V 与 x86、Arm 的差距集中在生态和应用两个层面，需要通过实际部署发现问题、持续迭代，并主张端侧与云侧并行推进，尤其要在云端 AI 等应用中证明竞争力。中兴微电子旗下砺睿微在 2026 年 10 月首次展出了“珠峰 200”，这是行业内首款明确面向智算中心场景的 RISC-V CPU。该芯片基于 RVA23 标准，支持 Hyperv",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "重点布局机器人、低空经济、量子科技等前沿赛道，国务院国资委成立第四批创新联合体",
+   "link": "https://www.ithome.com/1/039/904.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T08:05:43+00:00",
+   "summary": "IT之家 12 月 10 日消息，据央视新闻今日报道，国务院国资委成立新一批 9 个创新联合体。截至目前，已经先后推出四批创新联合体，总数增至 32 个。这次新公布的第四批创新联合体，重点布局机器人、低空经济、量子科技等前沿赛道，着力回答“谁领先”的问题。国资委从 2019 年起推动中央企业创新联合体建设，先期分两批布局 7 个联合体，聚焦产业链供应链安全，攻关核心元器件、关键材料等“卡脖子”技术，任务是解决关键核心技术“有没有”。2024 年 6 月，第三批创新联合体启动建设，累计达到 24 个，主攻工业母机、算力网络、新型储能等方向，着力解决产业技术“强不强”的问题。创新联合体并非简单签协",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "Axelera AI unveils two-chiplet Titania design for data centre inference - Astute Group",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHpUWnZyU2RDYVZtQlF0dFQ4aG5GMERMLWVHMTVyTlBVZDhFNTFRMVpIbVZDMnpjRUtlQzBwR01nblg1QXpQeGQ1RmtLZzU1UDlLVXFPNzRjTFNwQk1Lc0ZLVnVmVXpCeFVfY2Y4T0w0YlM5V09RcVYwUjFRSDhoR1h3aFZKRWY4Ym9KUmNyMFZhcFFoUE10TWFMb05LV19tdjJPbzFFS1F4c0FDYkFPc0dmMA?oc=5",
+   "source": "Astute Group",
+   "published": "2026-12-10T08:04:10+00:00",
+   "summary": "Axelera AI unveils two-chiplet Titania design for data centre inference Astute Group",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "博通 (AVGO) 2026财年第四季度业绩电话会：AI营收驱动增长 - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94ZkhmNHVRUlA2Njk4MXNGYW1Cd25nUlZaZm5fLVlPQy1ELUNnM2JvdlRmRklaQUZ4M3dJdGNTM3dQYVZ6anBFamRSSUY5LWNXQkJIWWpyTW9RUjhfNGlMTVVGS3dmR2xyanhaVHVWZw?oc=5",
+   "source": "TradingKey",
+   "published": "2026-12-10T08:02:57+00:00",
+   "summary": "博通 (AVGO) 2026财年第四季度业绩电话会：AI营收驱动增长 TradingKey",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "News | One Manhattan office building not enough for AI giant Anthropic - CoStar",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDFzRGlqd3hobWxEUzBVQTB6d2ZwVExJNTVlU3BFWlZKeUFqSWY0TzhNNHFzV0QzMktyNW1scWJNS0tjMkhUQnR1RmxINGFmY3NBVWJubE45ZHFwVGctMlI5d25BODMzQlZqRWt5N2g0SEdPaWF1cFFRMWg0cVRKaXZRZ01GcmVLWXFSWmlzU19uaFVlUnFRMHMwSDdhNHdmN2NmTmJJRVU?oc=5",
-   "source": "CoStar",
-   "published": "2026-12-09T19:37:20+00:00",
-   "summary": "News | One Manhattan office building not enough for AI giant Anthropic CoStar",
+   "title": "中科院西光所孵化，成立仅一年获数亿元投资，这家光互连公司押注微环CPO路线 - rceo.cn",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1tZ3F0NFVZN2NadVZKVkNoRC1Ta3NmX2xQTFl6M3gwRU80M3dabmZwXzBON3EyUGExVVVHRUEzUQ?oc=5",
+   "source": "rceo.cn",
+   "published": "2026-12-10T07:57:44+00:00",
+   "summary": "中科院西光所孵化，成立仅一年获数亿元投资，这家光互连公司押注微环CPO路线 rceo.cn",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Anthropic再陷版权风波！音乐出版商指控CEO亲自批准下载盗版书籍 - 驱动之家",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYTZqQ0lGeU50VFh6VU9WZ2J5Z1pKZnpjREQ2X0p5akZrcngxNXpJRFJYTkVhdnZFWU5RT25IM3MwMTA4RzVMRkVrblRpZlVQZEJLcTZlTFU?oc=5",
+   "source": "驱动之家",
+   "published": "2026-12-10T07:54:00+00:00",
+   "summary": "Anthropic再陷版权风波！音乐出版商指控CEO亲自批准下载盗版书籍 驱动之家",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "只想低调招兵买马？Anthropic紧急撤回人形机器人相关招聘启事 - 财联社",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xal9nMnNVNlBKaXlXVzJZSWNqemhEalotdkpGWkZKbXNvS25qVF8zQkljdEQ1VjJVRER1bmY4RWppWDNYUFlHRQ?oc=5",
-   "source": "财联社",
-   "published": "2026-12-09T19:23:46+00:00",
-   "summary": "只想低调招兵买马？Anthropic紧急撤回人形机器人相关招聘启事 财联社",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Anthropic launches Explore feature for sharing Claude tools at work - 9to5Mac",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-09T19:15:00+00:00",
-   "summary": "Anthropic launches Explore feature for sharing Claude tools at work 9to5Mac",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-   "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T19:11:23+00:00",
-   "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T19:00:00+00:00",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "美国电动汽车公司Rivian称：将把Anthropic的Claude集成到Rivian的助手中 - 东方财富网",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPUTZ4SDNyelU5MVpZbnlYdkFPUWxrVFNjdWpGanliUnRwWUlQOER5V1JkdE9PVzI0WXNwcTRwTFd0QzJGdGU2UjBhTm9QdjRaaFhqQ1lPVXNDcWFYS29uWg?oc=5",
+   "title": "国产算力链持续扩散，多家公司加码光通信领域投资，5GETF博时跟踪指数高开涨超1% - 东方财富网",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LaVpMVzZhNFJvSFVLNGhpc3hXWTZvS3BmNk5rc0hocDhsZlpUaXRLdTc5RDJoOHhTc2xKZHp2eG5ybkt6TnUtU19ia29abUNsUjRSRlU5QlR3ZGRoZjJxX3V3bw?oc=5",
    "source": "东方财富网",
-   "published": "2026-12-09T18:51:47+00:00",
-   "summary": "美国电动汽车公司Rivian称：将把Anthropic的Claude集成到Rivian的助手中 东方财富网",
+   "published": "2026-12-10T07:50:12+00:00",
+   "summary": "国产算力链持续扩散，多家公司加码光通信领域投资，5GETF博时跟踪指数高开涨超1% 东方财富网",
+   "topics": [
+    "GPU/算力集群",
+    "光互联"
+   ]
+  },
+  {
+   "title": "台积电11月营收同比增63.5% 首11个月突破5万亿新台币 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oanRQLVhUbDVMNkZpX0ZlNnhjajdvMW85aXNvelR4c2dxMkcwNzJaazRBRGowaktpaFgwQ05fR2k5WWRRbHBmVUlwa3JFV2FKb3ZVOFpTemJXdkRweUEzWDBNNUo5V2dJNER3?oc=5",
+   "source": "联合早报",
+   "published": "2026-12-10T07:49:12+00:00",
+   "summary": "台积电11月营收同比增63.5% 首11个月突破5万亿新台币 联合早报",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "继 3060 之后：曝英伟达 RTX 3070 Ti 显卡进入复产测试阶段，仅限中国大陆销售",
+   "link": "https://www.ithome.com/1/039/899.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:47:46+00:00",
+   "summary": "IT之家 12 月 10 日消息，博板堂今日有爆料消息称，英伟达已与 AIC 厂商协商，计划恢复 RTX 3070 Ti 的生产并在中国大陆市场重新销售。目前已有部分品牌厂商拿到对应的 GPU 芯片，进入生产和测试阶段，预计 12 月下旬至 2027 年 1 月初开始出货。由于 RTX 50 系列 GPU 供货受限，英伟达此前已先行恢复了 RTX 3060 的生产及供货，而 RTX 3070 Ti 预计将成为第二款被重新推向市场的 RTX 30 系列型号。IT之家后续将保持关注。据博板堂此前披露，英伟达在 2026 年 11 月至 2027 年 1 月期间将 AIC 合作伙伴的 GPU 供货量",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "OpenAI Says a ChatGPT Query Uses a Sesame Seed's Worth of Water, but a New Study Warns of Bigger Problems - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1dHOVBZMmpQcUFOeHNkRmIwRXRaVXZvRUJHMG9jNmFLWlg0MTlUcFJCOC1NcDFpVmhSR05sU004dG1BYWpESVdTV1pTdnMyRU51Q000XzlRQnMxYzZlTDc3cGpVWko0WURLUFN5RzRFd2JKZ19vZVhCOVRjR1ppWE5ORFdOdE0?oc=5",
+   "source": "Benzinga",
+   "published": "2026-12-10T07:46:57+00:00",
+   "summary": "OpenAI Says a ChatGPT Query Uses a Sesame Seed's Worth of Water, but a New Study Warns of Bigger Problems Benzinga",
    "topics": [
     "AI"
    ]
   },
   {
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" - The Decoder",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUJHZzM0VTl3ZGNLTDBTeFBQQlZPZVNPZHAzYWctVTNGQ3hBRDhxX0tWTVJkWnFKS3V5TWR6SWg1Y19HRDRhVEZHZjVhUmtMVmVXbDBxN2ZlTlNaQjRyNnVBQWIyeVdfRmpWTmVUM0hvd3VQMWxFN21fcnFWVHZ6VHdHQTRrenpjNUJHZzVOYVdYS0FUc0s5V3ZYNlp2bEh4UUFDTW92SHlNWl9vd2lMX2REYl9nZw?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-09T18:51:07+00:00",
-   "summary": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" The Decoder",
+   "title": "南方财经全媒体集团 - 南方财经",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mTlpQRnhTV3VTQS1yOWlXWV9Fc0R1VHdSTmJxX2wzdGJCejlGblhzbkpsZ2dfODh5dlVnTm1WMGdsaUNtSGxNUGhjZ0U4TlJGeWc5S1BFTW1WY3hMWmplWVc4M0xFU3c?oc=5",
+   "source": "南方财经",
+   "published": "2026-12-10T07:42:39+00:00",
+   "summary": "南方财经全媒体集团 南方财经",
+   "topics": [
+    "CPO/OCS/光模块"
+   ]
+  },
+  {
+   "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD - 雷峰网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hbTgxV25fSE45N0N4T3JobWJ5b05UbEhSUTh5YjhiMW9GQkRpanlGUFFXWWs1WVd1UlYtNUdkNGVkM0RWYVZtQjBQRUR1NlBRZlNxNFlVMHhXeGZCR25pUVNsOW5yR19nSmRhTXlvTm5Gdw?oc=5",
+   "source": "雷峰网",
+   "published": "2026-12-10T07:42:00+00:00",
+   "summary": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD 雷峰网",
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law? - 雷峰网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QX2R2NzRobXZLdGxEQWh1dDBJSWJqUThUVXFhaVJERDhZQVhqX0F6QnA1cFVXYXYtWG12Rllhb2lBeEVyWlI2dVU1X0daRlVnYVBGYlpqT3c1QnFXU2d5b0V0X3pwellEUFpXSFFFalNnQQ?oc=5",
+   "source": "雷峰网",
+   "published": "2026-12-10T07:37:00+00:00",
+   "summary": "让 AI Agent 接管机器人研发，是具身的 Scaling Law? 雷峰网",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Dekel Agri-Vision Reports November 2026 CPO Production Up 82.8% To 1,857 Tonnes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT1BsMFRGZy11cVhoN2hEQXdFRWFIZ09wY0lUZkFVdWVpbjBSUW5PME41VjEwcUVKbzZfc0w3UDkzbkM3a3BGcmI2dENvQ2VET1AwWU1NZ3FXb0l2d2l2YzRHS3dFYnFLTDdXR2xOVnV2SVZ3X1Y5Nm1pUUd2OUhjekpSSVE1MFVFc09kNmJfczdpRWlmTkl1OG1xMTdlU0NqUE95YmtZQ282S3l1S281MHYwdC0tTUJJZzc5Qnc4RlgzSGV5RjBvaThSYjkyR1Zlc0piVUtscHdWd29BdUl1OWR3?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-10T07:36:00+00:00",
+   "summary": "Dekel Agri-Vision Reports November 2026 CPO Production Up 82.8% To 1,857 Tonnes TradingView",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考",
+   "link": "https://www.ithome.com/1/039/892.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:32:55+00:00",
+   "summary": "IT之家 12 月 10 日消息，派拓网络 CEO 尼凯什 · 阿罗拉呼吁企业协同推进加密体系升级，以符合后量子加密标准。随着 AI 驱动的网络攻击不断增加，网络安全行业正面临日益增长的服务需求，各家公司都在努力跟上这一趋势。当地时间 9 日，阿罗拉在 CNBC 节目中表示，密码技术升级将是一场类似“千年虫”事件的大规模变革，并将这轮升级潮比作世纪之交人们因担心计算机系统崩溃而陷入的普遍恐慌。“需要投入大量精力，几乎涉及所有领域，包括你拥有的每一件面向互联网的硬件设备和软件。”IT之家注：2000 年的“千年虫”事件中，部分计算机程序只采用两位十进制数表示年份（如 98、99），在跨世纪时就会",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "台经济部：未听闻台积电表示台湾无法供给水电等问题 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1bXk2YUxpSllJVHRsTndqV1J4WnJNUG1ESjg1VDVLMk93R2NON3RZcW9VT2t5dTVYdVZtdXNMU2lwNjhlckRMLTZGZEQzUDRJRm81YlltMXQ4VVk0c3dXMFFQNUI1Z3dla1gw?oc=5",
+   "source": "联合早报",
+   "published": "2026-12-10T07:31:28+00:00",
+   "summary": "台经济部：未听闻台积电表示台湾无法供给水电等问题 联合早报",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "Local landowners in line for CPO as major water project advances - Donegal Live",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlIyUUNoUDM5akJTRkhXWkMwQ3ZuUlRwZnczaUpGd0w4OWNES0xfUzV3Z0dybFNCSkNqWUQxb1FwMlhXcjFSSnFNajdGcC1rMVhFWjJYUk1NTU5JN2FLX0pFR05IZkYyeWJUQzN4ek9QMGs5bHJvcGlsNTctWkFScy1oSk1VMkkwS0JzRjZUUWxXWjZBU1dpS1c4d0hobG1qZm4zRVp5Zw?oc=5",
+   "source": "Donegal Live",
+   "published": "2026-12-10T07:30:00+00:00",
+   "summary": "Local landowners in line for CPO as major water project advances Donegal Live",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+   "link": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+   "source": "The Register",
+   "published": "2026-12-10T07:29:00+00:00",
+   "summary": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "联想小新 14 元气版确认搭载 AMD 锐龙 5 216 处理器，12 月 16 日上线",
+   "link": "https://www.ithome.com/1/039/891.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:26:03+00:00",
+   "summary": "IT之家 12 月 10 日消息，联想小新官方今日早些时候确认，将于 12 月 16 日上线的小新 14 元气版笔记本电脑将搭载 AMD 锐龙 5 216 处理器，同时标配 512GB 存储。这意味着小新 14 元气版的对应全球型号即 IdeaPad Vibe 14AHP12。该机型搭载 14\" 1920×1200 显示面板，屏占比达 90%；提供 2 个 DDR5-5600 SO-DIMM 内存插槽、2 个 M.2 2242 (PCIe Gen4 ×4) SSD 插槽。可以确认的是，小新 14 元气版将提供 2 个 USB-A 5Gbps、2 个 USB-C 5Gbps、HDMI 1.4、二",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "谷歌Gemini Notebook升级Gemini 4模型，幻觉减少93% - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwTG5PTkZ4NXViN3B2UXhSUjYtbVQ1YjZvQkRoaExSVE5pckVLNXZZQzZmQ1FYSzlOTE9fNUpiZW1NZWdub1o1bE5SVTdCYXR4aGpZR0pIYkNJVzFyelJCdjZna19hVEF3UXdIQUVvWFE?oc=5",
+   "source": "新浪网",
+   "published": "2026-12-10T07:25:24+00:00",
+   "summary": "谷歌Gemini Notebook升级Gemini 4模型，幻觉减少93% 新浪网",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%",
+   "link": "https://www.ithome.com/1/039/890.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:25:24+00:00",
+   "summary": "IT之家 12 月 10 日消息，谷歌今日宣布，Gemini Notebook 的 Gemini 4 升级已面向 Google AI 订阅用户开放。NotebookBench 测评结果显示，在不同任务中，用户近九成时间更倾向于选择 Gemini 4 的输出结果，而非 Gemini 3，新模型的幻觉减少了 93%。IT之家注意到，此次升级还提升了 Notebook 在数学计算和数据检索方面的能力，同时加快了自定义代码的编写与运行速度。即使网络连接中断或关闭浏览器，后台任务也会继续执行。响应速度方面，本次更新使常见问题的回答速度提升了 13%，复杂问题的处理速度则提升了 33%。",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Gemini Notebook迎来Gemini 4升级 新模型号称可将“幻觉”减少93% - cnBeta.COM",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtOVRtU2kwdFRadUJlcm95VmtkTDFkaWFGMWt4MTFYaDd2cGEzYVpCT0JJa2tIZHhIM3B0NVFvdTRHZ29yWjJudGE4ZzVGd3MyZEZ1RXhhTzNyalFKRXA2Qg?oc=5",
+   "source": "cnBeta.COM",
+   "published": "2026-12-10T07:22:00+00:00",
+   "summary": "Gemini Notebook迎来Gemini 4升级 新模型号称可将“幻觉”减少93% cnBeta.COM",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "台官方驳斥张忠谋：未听闻台积电提台湾缺电 - 中国评论",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nTXgxbzJXam5pclJqVzZNeWpUQVZ3TnpKeXhnVVJuWHVtbjA4UHdqQm9nQTJ3VXhaWXhhQ2tPcy1DaDd4N0FSc0hFeHFKTlEyNGtWZkdqeHc?oc=5",
+   "source": "中国评论",
+   "published": "2026-12-10T07:20:04+00:00",
+   "summary": "台官方驳斥张忠谋：未听闻台积电提台湾缺电 中国评论",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "海光准备推出新款AI芯片，挑战全球GPU主导地位 - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNVF9ONmM0cTNvWl80TXYtSS1VY3YyUEhtOVphcTI3VEhuRDlVZ3FOdmJtdGk5NkQ4UHRWNmd5WldKRDNiS0RISzFLZXVuQ203YjgwTEhJWHFaZXhpaDA1V3FncDhvbEZuczktaklCcGJELVZWZHp6VzNQMUptT0ZpZW4zUG4yWEItYTNtYWc2RXFpZ1F3RHRGTDRIWGNyMW5FTXFWc244b0ZZUDNVM1JoZ1dWNkxrVnZIQlRoNTM0Q1MyZFpfOXpnR1g1MUlqUnpmV1FIdEkwYkpuQm1RdjVZU2h0VlVLSzY5SWJCZG5HQWF6S19RUG1Bckc5QXpvYTRteG42WEdRTUlqcy1xQjNJa2tvUDN5cldXeE05b1BpX3BGeTdFUkk5NWZUQlF5NDk3WV8zX1VR?oc=5",
+   "source": "IDNFinancials",
+   "published": "2026-12-10T07:20:00+00:00",
+   "summary": "海光准备推出新款AI芯片，挑战全球GPU主导地位 IDNFinancials",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "先河环保繁星大模型入选2026年度环境企业AI赋能案例 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LTEJMUlh6RUxRQ0xHejl4UTFERENhMzMyRWRGSzdySHdtVkQxeUFVeVV3OUxzSk5WblZIQ0FxY1VwaWdIdHg5ZVpsbk9pLW5hc3U5M0hCdHBGNXBpYUs1cFdR?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T07:18:30+00:00",
+   "summary": "先河环保繁星大模型入选2026年度环境企业AI赋能案例 同花顺财经",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "长光华芯：12月7日召开业绩说明会，投资者参与 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TUxSVVRwZlp2VjhjZi0yS2FTUnk3M1QwdHprZUJpMzZwdjAtRFdnQldYOVhZMzhNVm9OQ0dKZGthWjk2N0I0ckFBNnV1bEV3cFZBYjRETFhWcEk1TXNFbHBB?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T07:18:17+00:00",
+   "summary": "长光华芯：12月7日召开业绩说明会，投资者参与 同花顺财经",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "均已量产应用：小米汽车官宣两项技术成果获中国质量协会「2026 年度质量技术奖」三等奖",
+   "link": "https://www.ithome.com/1/039/884.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:18:09+00:00",
+   "summary": "IT之家 12 月 10 日消息，小米汽车官方今日“汇报”了一则好消息：小米汽车两项技术成果，荣获中国质量协会「2026 年度质量技术奖」三等奖。据介绍，两项获奖成果分别是「大型一体压铸全流程数智化工艺质量闭环关键技术研究与规模化应用」、「超强钢关键技术突破及高质量规模化应用」。两项成果分别聚焦大型一体压铸与超强钢技术，在关键技术研究和高质量规模化应用方面取得突破。其中，大型一体压铸通过全链路 AI 加持，实现生产质量持续提升。超强钢不断突破材料性能，让车身关键结构更坚固。IT之家注意到，目前，两项技术均已在小米汽车量产应用。",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "谷歌AI Ultra开放OpenClaw等第三方智能体接入试点，支持Gemini 4四款模型 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDJTeENaSktrbUZiR2dfN3JNdkNHZFFScTc2c1g5aURHNDRZSmpzNDVHVllyT1JwSk1TQVIwNmNVbS1Qd0Z3eERUZGVhbDJ0cm93eXIwaXZFNmlRQUk0bmR6WTNlUTRWenBlWDlFdXpMSzl6ZmN0RnVMTThjQWtiSXRqeVJGVkVT?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T07:17:33+00:00",
+   "summary": "谷歌AI Ultra开放OpenClaw等第三方智能体接入试点，支持Gemini 4四款模型 Sohu",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点：不占用 Antigravity 额度，支持 Gemini 4 四款模型",
+   "link": "https://www.ithome.com/1/039/883.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:17:33+00:00",
+   "summary": "IT之家 12 月 10 日消息，当地时间 12 月 9 日，谷歌宣布为 Google AI Ultra 订阅用户开放一条官方渠道，允许他们在指定的第三方智能体框架中直接调用 Gemini 4 系列模型。此次开放属于试点，计划持续至 2027 年 1 月 9 日，仅限使用个人账户的 Google AI Ultra 订阅者，以及付费家庭计划的管理者。家庭组共享成员、Google AI Pro 和 Plus 订阅者、Google Workspace、Education 以及 Google AI Ultra for Business 账户均不在试点范围内。谷歌表示，此前有部分开发者因在 OpenCl",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "从拖拉机水箱到数据中心散热! 三星欲爆改百年温控厂摩丁(MOD.US)，豪掷145亿美元押注AI液冷 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoVEtyLVkzR0lYamxoZjhhWG13aTRra0ZMd3kxb0c2dUpiV1ltN1lleXdiQk04Z0lFaGprYnNDdnBLSlNxSFdiRWZTVkRtT2JPSkZPZE9aX1l4a0VCVkxyLQ?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-10T07:17:15+00:00",
+   "summary": "从拖拉机水箱到数据中心散热! 三星欲爆改百年温控厂摩丁(MOD.US)，豪掷145亿美元押注AI液冷 证券之星",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "台积电海外设厂因缺电？绿委：检视能源政策 - 中国评论",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTWV9jMkRTRy16NVlBSmZheXExVlEwT0lQVG12Zm9BTms1Vmx4R1FhNGRtd0J3ZVZXaUFQcmxQZUVBSnBiUF85bEdSdXRPajlfeW5wM0Y1a0M?oc=5",
+   "source": "中国评论",
+   "published": "2026-12-10T07:15:54+00:00",
+   "summary": "台积电海外设厂因缺电？绿委：检视能源政策 中国评论",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "HBM: Sales momentum and expansion support raised FY 2026/27 guidance - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbEhqOEp3blhXSktuNjVDcXJWWG1NZkZwMkRGRXlZbHhKSDd6NWtfemJhRVNTYmRyU1pSYjZZMlFtamU2aVl2NDFScmpzVjZZbl91Y2tlbkk5MXB6WjhPOWgxRDlsU1N0NlJkd3RhLS1WbFJUMGFfLVYwYjJTV0pOQ1ZIT1RfUTVJY001M1RpTHVGU3cwdDlqT20tVFpsbVBZenRjVTg2bW9TZXBSWWQwalVYaUhyWVNOZUVVTlFUcC1NRVpIYkhDR2VlNkJSa0tIMEhVYW96R2tTWlIyNVJQQjUtMTI?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-10T07:14:00+00:00",
+   "summary": "HBM: Sales momentum and expansion support raised FY 2026/27 guidance TradingView",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "不止 SpaceX 的百万颗卫星，美国 FCC 称将批准更多太空数据中心项目",
+   "link": "https://www.ithome.com/1/039/880.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:13:52+00:00",
+   "summary": "IT之家 12 月 10 日消息，美国的通信监管机构正大力支持将 AI 的“大脑”大规模送入太空的竞赛。美国联邦通信委员会（FCC）主席布伦丹 · 卡尔（Brendan Carr）当地时间周三表示，除了两周前授予 SpaceX 的许可外，该机构还在考虑批准多项在太空建设数据中心的提案。SpaceX 已获准发射多达 100 万颗搭载 AI 服务器的卫星。据卡尔透露，FCC 即将为美国更多的此类项目亮起绿灯。“地面数据中心？是的，我们短期内确实需要它们。但从长远来看，我们已经为太空数据中心开了绿灯。最终入局的不会只有 SpaceX。实际上，我们很快就会处理并批准其他想要做同样事情的企业。”卡尔在美",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "荣耀 X10 Note“阔直板”平板再曝，确认搭载 5G 芯片、支持 NFC 支付功能",
+   "link": "https://www.ithome.com/1/039/879.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:11:40+00:00",
+   "summary": "IT之家 12 月 10 日消息，荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀全场景利用哥 今日晒出了 X10 Note“阔直板”平板的黑色款外观。有网友询问该机是否搭载骁龙 6s Gen3 处理器，该经理回复称：“不是，这个 4G 芯片，我们是 5G 芯片。”还有网友询问该机是否支持 NFC，他表示：“有，支付功能必须支持。”据IT之家此前报道，博主 @体验more 透露，称荣耀 X10 Note 搭载了 7.45± 英寸 1080P LCD 屏，摄像头 50MP，可插卡，将于 12 月中下旬发布，属于“能当手机用的入门级平板”。博主 @数码闲聊站 也在 12 月 5 日曝光了",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "3000万次提问耗水相当于洗一次澡？读懂OpenAI的这笔用水账 - 财联社",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5STnFGN0xsQ0hsdWNVMXh6YW9ZTVJIbWJodEp0VW1jTG5oRGN5YVFzcmFKLVRNZk5ZeW5GRnpSR2l0dmFIanpPYg?oc=5",
+   "source": "财联社",
+   "published": "2026-12-10T07:11:00+00:00",
+   "summary": "3000万次提问耗水相当于洗一次澡？读懂OpenAI的这笔用水账 财联社",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% - 财联社",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wT2JXcnpJanpxVm16dFpXeEh1N3V4MjhKeDFNUlBqQ1hGRDY4TzZNNVRac3BDQVdrd1RXVGVPeGloTGI0TTF0MQ?oc=5",
+   "source": "财联社",
+   "published": "2026-12-10T07:11:00+00:00",
+   "summary": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% 财联社",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "玩具大厂美泰：安全仍是首要任务，无在售或在研 AI 儿童玩具",
+   "link": "https://www.ithome.com/1/039/876.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:10:22+00:00",
+   "summary": "IT之家 12 月 10 日消息，持有芭比娃娃、风火轮等知名 IP 的玩具大厂 Mattel（美泰）此前曾计划在 2025 年内推出 AI 赋能玩具产品，但并未如期兑现这一承诺。而根据美泰近日向 NBC 新闻提供的声明，这家企业表示儿童安全是其首要任务，目前没有在售或在研的 AI 儿童玩具。不过，美泰确实已在企业内部使用人工智能以改进运营效率。现阶段的生成式人工智能难以完全避免偶发的越界事件，而这一情况如果发生在玩具上就有可能对儿童的身心造成严重影响。有鉴于此，美国各州政府正逐步收紧对 AI 儿童玩具的管制；平台方面，沃尔玛仅允许获得多方认证的儿童玩具销售，梅西百货也从网站上移除了 AI 玩具",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "“算力资源借我一用”…拖中国AI后腿的芯片 - 朝鮮日報中文版",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzdjU2Z5b1pvZ01uLUpubU5DSjFPOFF6clZMUUVZdjRyRkY1SENqMG5MVF91dTctVGEzQzlkd21oZXoyV2daMGtRTDFLY3Q2Q2hTNl8wS2FJM1hRano2czJHRC01cmZHU21CM1F5QkdSbUFOTFpiZ2xMWEJkc0IweEhjYmd2bzd5SEJVX0Ntei1NNzU4OVRVSUFremRHSTNX?oc=5",
+   "source": "朝鮮日報中文版",
+   "published": "2026-12-10T07:09:08+00:00",
+   "summary": "“算力资源借我一用”…拖中国AI后腿的芯片 朝鮮日報中文版",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Anthropic与OpenAI联手推出WAG标准，为AI代理发放专属身份凭证 ｜#AI资讯# #人工智能安全# #身份验证标准# - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkVvenl6RGk3Y3NueVRfc3JRYUVqSWtFZDFaOUpCencySnZaRExwM2R1dkNQcVpYcHJMYWN3RUdXaUxUQ3BCR042d1ZIWGlqOW9sTjhVNjJ2Z3VzOXZmTENIV21MdldTcm5NdkZ5RVhjTHYzSWQ3VHIwSU5tQ3I3ZzR3ZDRMN3BhWjkwRw?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T07:09:04+00:00",
+   "summary": "Anthropic与OpenAI联手推出WAG标准，为AI代理发放专属身份凭证 ｜#AI资讯# #人工智能安全# #身份验证标准# Sohu",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "中国信通院发布“方升”大模型基准测试体系4.0及12月测试结果 - 观点网",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRRjVnTXhnRUZKQ1ZUM3hsczd6T3NxWmlBdW82RXRpbTQyOUZyWFBiSHVFZzVFY09NQnNqZTNkcE90M2ZBVXBsQ09PckVVbWh5aHNkRmVjVzJIazJxcGJUR093?oc=5",
+   "source": "观点网",
+   "published": "2026-12-10T07:07:40+00:00",
+   "summary": "中国信通院发布“方升”大模型基准测试体系4.0及12月测试结果 观点网",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "美迪凯业绩说明会透露：功率芯片晶圆级封测业务已量产，整体产能利用率仍处于爬坡阶段 - 东方财富网",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwMExZaDItSU56ZFJsNVV5bFR3dkJvV2RRdTZqeW1menJ1MzBhbG0xU2JzWGNWS3dqeE9mWmxQelhjR0VwX2F4MjBqUUpTNW1NYk9jUTZUNEtDa0tHUGF1UUFDZnI1Zw?oc=5",
+   "source": "东方财富网",
+   "published": "2026-12-10T07:06:55+00:00",
+   "summary": "美迪凯业绩说明会透露：功率芯片晶圆级封测业务已量产，整体产能利用率仍处于爬坡阶段 东方财富网",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "小米 18 标准版手机配置大汇总：6.4 英寸 LTPO RGB OLED 小直屏、骁龙 8E6 芯片",
+   "link": "https://www.ithome.com/1/039/856.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T07:01:56+00:00",
+   "summary": "IT之家 12 月 10 日消息，微博博主 @数码闲聊站 今日公布了小米 18 标准版手机的配置大汇总，该机将于今日 19:00 正式发布。据介绍，这款手机采用 6.4 英寸 120Hz LTPO RGB OLED 小直屏，配备 M11 发光材料，支持 BT.2020 色域，0.99mm 四等边。IT之家援引博主发文，该机搭载骁龙 8E6 处理器，配备 7250mAh 电池，支持 100W 有线充电、50W 无线充电。后置主摄为 1/1.28 英寸 2 亿像素，3.2X 潜望长焦为 2 亿像素 1/1.56 英寸，超广角为 5000 万像素 17mm。此外，该手机还拥有 7514 X 轴马达、",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "TrendForce 数据：台积电 2026Q3 晶圆代工市占 74%，华虹、高塔、晶合表现不俗 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FRUN0ZFNVV1RvX0FIU1lHRUY4MUNxLUpxa2pvd0tIRThMVEYySWR4NXRYS1owM21xWlNyRVE4T2ZhWlRzYmNtNHhpa0N0TENNTF81RmdMY2V5b0xETG53R3d3?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T06:58:17+00:00",
+   "summary": "TrendForce 数据：台积电 2026Q3 晶圆代工市占 74%，华虹、高塔、晶合表现不俗 同花顺财经",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "TSMC November 2026 Revenue Report|台湾积体电路制造股份有限公司 - TSMC",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44am1jRjZlTDVSUjU4MGotZmhrdUZ5Qm90cjItT0hWb2R6dzNYMGQzVnR4NXVkWEUyM2hQNFZJeERHMF9BT2h2X1RZS3NGMUk?oc=5",
+   "source": "TSMC",
+   "published": "2026-12-10T06:58:08+00:00",
+   "summary": "TSMC November 2026 Revenue Report|台湾积体电路制造股份有限公司 TSMC",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "博通CEO：正迅速夺取英伟达份额 - 观察者网",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yR2pwbW5pV2x0TEJ2YkJZOUUwUm1iTGZRUVNzV1Q3VWRZWXdETXY2ekdRbkxUZnhnSlJxeVFfT0FkR3NITTBVMjQwVUJFWC1XbnVQRER3RXVtLTRxVHhpOTExak4?oc=5",
+   "source": "观察者网",
+   "published": "2026-12-10T06:55:00+00:00",
+   "summary": "博通CEO：正迅速夺取英伟达份额 观察者网",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "东山精密 业绩翻三倍股价腰斩 光模块毛利率是定价锚 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZmh4MDhrME0xSmxib2NfcnlzU1BVV2dlcjhSWjFtMXp1Y0JkRVRuNzdCTGdSX2R6ZVRQWk5SeHdNRE5wbXdFbDlvOV91VktMT3JFNEdaTklEN3BfQjVWVw?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T06:50:12+00:00",
+   "summary": "东山精密 业绩翻三倍股价腰斩 光模块毛利率是定价锚 同花顺财经",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "AI收入暴增245%！博通营收破千亿美元，定制芯片冲击英伟达护城河 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91OFNIWms1QWdyVkRPelBDX09NZ0w4blJHSDNTWXM5VnNsSk9Wel9fRmdQY0lRMkRKUnk1UE9Oc29FREJkQzJWd0FZZThNR3JlODdYOEdMcWR1eGYxRDJISUhuM08xZXNYVjFtME84M2c?oc=5",
+   "source": "新浪网",
+   "published": "2026-12-10T06:48:25+00:00",
+   "summary": "AI收入暴增245%！博通营收破千亿美元，定制芯片冲击英伟达护城河 新浪网",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Broadcom's AI chip growth fuels competition between Samsung and SK hynix - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sc3lJUHZoREZTQUhsS2Jwa21UbG53c1VhU3ZsdlZZVVRKRWJibjlXbHlmLWJTaWJUOXhsWTRnQm4tRXdGRkZtQ0FReXF2UnpPR1RQRHlaZnpGd1Yta2hkWUU4NEpiUVdoNnFEMnYzclBtMm0tMjJWejJn0gGOAUFVX3lxTFBzWHRMQlFpMVo3UDBLcWlIZm04WU1vSWxMNWFEdTNlZVVwbmRqeFdMNnBnZzg1X3VTV1NLbU1JdlpWMHBlNUdyZWdBYmw3RkZzWUFfY2pESk1JU252Ukl4ZU9UaGZrMHFVWkVKdTRRLWpWWjAxc2ZLU2FLbDhZdHBwaERhcTZuWXh3eXlvQ1E?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-10T06:48:00+00:00",
+   "summary": "Broadcom's AI chip growth fuels competition between Samsung and SK hynix Chosunbiz",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "253 亿超节点集采：5248 台服务器，374 台交换机 - 光通信Pro",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SWWJxWkFtampNenNVZF9aQnZCSkQ5M29kMENiY3dEdXBSbEcyci1ibW9OWDFoZHdYc2NCTmZoVnBuX3ctUEpPU3JIWm1WZWpJbzVDWg?oc=5",
+   "source": "光通信Pro",
+   "published": "2026-12-10T06:44:02+00:00",
+   "summary": "253 亿超节点集采：5248 台服务器，374 台交换机 光通信Pro",
+   "topics": [
+    "GPU/算力集群",
+    "光互联"
+   ]
+  },
+  {
+   "title": "台积电2026Q3晶圆代工市占74% 前十大厂产值609.4亿美元 - 新浪财经",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pQXVLMVhDUXg0RmxFZVQtWUYzdlhCYXBOU0lQcGp4YVVLV3JaMHRKT1hsemluNXIyQ2Jja05VZGR2TUNiSThuRjZiTHNlMDk1UGJXMlBuR3RSeE15TXdiYjlQR21wRkR0Y1dGSENR?oc=5",
+   "source": "新浪财经",
+   "published": "2026-12-10T06:43:31+00:00",
+   "summary": "台积电2026Q3晶圆代工市占74% 前十大厂产值609.4亿美元 新浪财经",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "【IC风云榜候选企业101】昂瑞微：十四年破壁高端射频，多元场景领跑国产替代 - 集微网",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83U0ZHMlBVa0xtbzVlblB1MDJ4d3R0d05VS2hBcWdVbUlXeTZMUDFHWFZKVWRjbTdKdjBIYmJYVzZoZFk?oc=5",
+   "source": "集微网",
+   "published": "2026-12-10T06:41:21+00:00",
+   "summary": "【IC风云榜候选企业101】昂瑞微：十四年破壁高端射频，多元场景领跑国产替代 集微网",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "机构：三季度全球前十大晶圆代工产值季增13.9%，台积电市占率升至74%，中芯国际排第三 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WWWZ1NGRSaTRUanU5ZHowNTdRTVlEZGdoVklncUFHRXJ3WUNyVnNON0gwc0NZYWZFaDBGOHhXZTNUSld3YzhHZWRnblZZRzBWNkVGaFJRVGNMX3NheTFCZw?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T06:40:01+00:00",
+   "summary": "机构：三季度全球前十大晶圆代工产值季增13.9%，台积电市占率升至74%，中芯国际排第三 同花顺财经",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "赋能光模块与AI算力大电流供电，MPM3690S-15 荣膺 2026 全球电子成就奖 - 品玩",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSS0lsbG15NW01R1dyMFRQRVd6QVRUb1FsREFmaG9qUnFnYkg1aFJLTE13dmhfMzhjYW56NFhoTUtBOHVKWUxCVQ?oc=5",
+   "source": "品玩",
+   "published": "2026-12-10T06:39:50+00:00",
+   "summary": "赋能光模块与AI算力大电流供电，MPM3690S-15 荣膺 2026 全球电子成就奖 品玩",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "GPU/算力集群",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Santiago (SCL) to Copiapo (CPO) September 2027 Flight Schedule - FlyTeam",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmZjJzbC1xVUtXTGdILWMwSF9fU2w2cHZ0dlNQSE0yVFdidjIxX3ZpUVQ1SzNOLWVKNFU0bXZIZXI0bWQtOGdDMmNodnlaZ1RraWFQeGVGMC1sVEFfTFJBcjhjTWRpYXd0eUgzd1RCVVB0Z2ZvYWc?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-10T06:35:01+00:00",
+   "summary": "Santiago (SCL) to Copiapo (CPO) September 2027 Flight Schedule FlyTeam",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "JK Synapse Begins Mass Production of Specialty Cleaning Materials for HBM, Aims to Enter Global Memory Supply Chain - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QTlYwX1pUN1BXWTVMRG45TEpkYlhVLTBkMEtFRU8wZVRNMU1DcGtmS2Z0eGdLSEhDSHNiRjctdFJqRW9UYk1nSlBnal9IbDBwMWkyQnJzTzFsXzlMbEhVdmFPUzRqU3M4ckZRWEh1WUxPR0hSR1E?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-10T06:35:00+00:00",
+   "summary": "JK Synapse Begins Mass Production of Specialty Cleaning Materials for HBM, Aims to Enter Global Memory Supply Chain BigGo Finance",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "中国电信智算超节点集采平均报价约253亿元 六厂商入围候选 - 观点网",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5OTRZZlJGMExYaE40cjJDZTgyTFhNOXRRNG8wM2VvOEpVMGY0WWRLQVREVUIwOGU5UTc0c3dkbWlzRTBqUDYwc01XaUpSSjhxMWN0X0dSQUE1aTJVMFd2RklR?oc=5",
+   "source": "观点网",
+   "published": "2026-12-10T06:34:16+00:00",
+   "summary": "中国电信智算超节点集采平均报价约253亿元 六厂商入围候选 观点网",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "台积电美股夜盘下跌1% - 东方财富网",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Gb2hHTlJaT2FWd1FoYnpDQWN6YkxPSXhYWDVKOHhvYjBGT01WRXZURFc3aHBsb0M3dVAtajdGVzZ1Q3hrMV9mQXZYVzhsRDFFaEY1eURLU2huT2JpOFJ5MmZtUUl3Zw?oc=5",
+   "source": "东方财富网",
+   "published": "2026-12-10T06:32:08+00:00",
+   "summary": "台积电美股夜盘下跌1% 东方财富网",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "台积电创始人张忠谋最新专访：商业模式创新者、“硅盾”争议与全球化终结 - 电子工程专辑EE Times China",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DUmM3Tk5qRExjMTRQSndDVFlzSzF4X1ZiLTVfY3dpeXBnTHZWLTBBM0ptblA0MGdwMmI1eVJHUjM4U05HdWtoQzdiUmwzQjh2VGsyQ1Nhdk9ycWlE?oc=5",
+   "source": "电子工程专辑EE Times China",
+   "published": "2026-12-10T06:30:06+00:00",
+   "summary": "台积电创始人张忠谋最新专访：商业模式创新者、“硅盾”争议与全球化终结 电子工程专辑EE Times China",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "China's HBM Push Startles Samsung, SK Retail Investors as Mass Supply Seen Only After 2028 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OdzBWWGVTSDRzakRRMXEyYTYxckJSdUEyMTZFcDZSYTFicU9Jd0FTUmluTFZROTlVM0xzd2JESWFWZWZxNXN0UjRpM0EyLVVDdWV5dQ?oc=5",
+   "source": "bloomingbit",
+   "published": "2026-12-10T06:25:06+00:00",
+   "summary": "China's HBM Push Startles Samsung, SK Retail Investors as Mass Supply Seen Only After 2028 bloomingbit",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "英伟达回应 1.17TB 数据泄露：绝大部分信息来自第三方供应商",
+   "link": "https://www.ithome.com/1/039/770.htm",
+   "source": "IT之家",
+   "published": "2026-12-10T06:24:38+00:00",
+   "summary": "IT之家 12 月 10 日消息，路透社今天（12 月 10 日）发布博文，针对近期某网络勒索组织公布的数据泄露，英伟达回应称大部分来自第三方供应商网络，目前没有迹象显示黑客掌握了英伟达的客户或员工数据。据网络犯罪研究平台 eCrime.ch 梳理的时间线，该事件关联名为 The Gentlemen 的组织，该组织 11 月 18 日在其网站发帖，声称窃取了 321,050 个文件，约 1.17TB 的英伟达数据。而该组织自 2025 年 9 月出现以来，已攻击超过 1200 家机构。IT之家翻译英伟达发言人回应如下：攻击者提供的大部分英伟达信息都是来自第三方供应商环境的技术信息。我们没有任何",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "AMEYA360代理丨ROHM开发出适用于AI服务器光通信的超小型Si-Cap - 电子工程专辑EE Times China",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zd3k3YjNUbWVfcEhIOVVJRENvcExqallySl92LUdac1psSnIzR3N3cmtBMzhIYWJSclVoYVlfcWtTeDFRSFlpRjFBSV85RnFWNXV3?oc=5",
+   "source": "电子工程专辑EE Times China",
+   "published": "2026-12-10T06:24:00+00:00",
+   "summary": "AMEYA360代理丨ROHM开发出适用于AI服务器光通信的超小型Si-Cap 电子工程专辑EE Times China",
+   "topics": [
+    "AI",
+    "光互联"
+   ]
+  },
+  {
+   "title": "富士康、台积电、华硕等中国台湾20家电子企业2026年第三季度财报业绩汇总 - 电子工程专辑EE Times China",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yM3M1NjlFaW1GZWFfOFI4dEtya2EzeUlSQ1dlV25WeTJ1bFhhank4enJXN21BSWx0UEdqYlA0aDBkN0VJb1JheWFFZFREaU9WQzlZ?oc=5",
+   "source": "电子工程专辑EE Times China",
+   "published": "2026-12-10T06:24:00+00:00",
+   "summary": "富士康、台积电、华硕等中国台湾20家电子企业2026年第三季度财报业绩汇总 电子工程专辑EE Times China",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "台积电11月营收5619亿新台币，同比增63.5%、环比降4.3%，四季度目标进入最后冲刺 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0ZpMHJoVm14cEpDVkFmNEg4TlVPUGsxTVgyWlhma1Ruc2NOZ3ZqYkpxcE5CSEdSUzlmMWFOUDBoaEo5allVV21jdHhDWGVUR2hFNnJxaFN2clROR3R1MUFFbndmeE9NOHp1ZWs5dzByZHZTaThjbWVkWVBzeTN3TGxCbmlqckJEbUhDOE1BSzlvRE1hTC1IZklhVGRPcVY2RmplNmtSRkczUQ?oc=5",
+   "source": "富途牛牛",
+   "published": "2026-12-10T06:23:00+00:00",
+   "summary": "台积电11月营收5619亿新台币，同比增63.5%、环比降4.3%，四季度目标进入最后冲刺 富途牛牛",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "14:21:00【主力资金监控：芯片产业链板块净流入超127亿】 - 财联社",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UZWsza2tZVXp1YnR6b21uVWtZN1BIUV9EWDNmTFVwMTdBTzRyVUptQi15NFp3NEcyQnJ4R29xUVNsWHJSSG5WTA?oc=5",
+   "source": "财联社",
+   "published": "2026-12-10T06:21:00+00:00",
+   "summary": "14:21:00【主力资金监控：芯片产业链板块净流入超127亿】 财联社",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "美国国防授权法案纳入三项对华芯片管制法案核心条款三星、海力士在华工厂或获豁免: 中国·国际 - 韩民族日报",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aGg5VkpGbW5FOWE0SU5zN3A2eURqSEJna1ZJMFF5VDBJR1VZR0ttOXZWRWNDTkF6M1lLVElYdmwyQmloWDNtYTBsd010Y1hkZWlmWFhjc3h2alJoRE90TlB0ejA?oc=5",
+   "source": "韩民族日报",
+   "published": "2026-12-10T06:20:00+00:00",
+   "summary": "美国国防授权法案纳入三项对华芯片管制法案核心条款三星、海力士在华工厂或获豁免: 中国·国际 韩民族日报",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+   "source": "WSJ",
+   "published": "2026-12-10T06:20:00+00:00",
+   "summary": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup WSJ",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "单月增收2183 亿新台币，台积电靠AI 服务器撑起了63.5% 增长|台积电|先进制程|营收|人工智能_新浪新闻 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54eWpKQUJzcmg4MXh1ZHY2UWp3WDJvTVMzNGtnd3o3TkFYWU9xaU1xYTBQWVp1a1NnWXVzNUhJSU5qZ0xGZzFkaDNOQVhRYnJNX2FSWDJoWHZ1c3h6UVl6d2hlTQ?oc=5",
+   "source": "新浪网",
+   "published": "2026-12-10T06:17:00+00:00",
+   "summary": "单月增收2183 亿新台币，台积电靠AI 服务器撑起了63.5% 增长|台积电|先进制程|营收|人工智能_新浪新闻 新浪网",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "博通上财季AI芯片收入增长2.45倍，上调2027财年目标至1250亿美元 - ThePaper.cn",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IdllGZ3pZUFJ2UndKdmxBa2VTVGZBSlhDVm1sa1ZMMXdlOERtWURkOXE5amRQZERCN3M1dmRJek5iRE0yUEtsNktNeV9iM19oeURLZ0MwYl9iaUVyRE1VeQ?oc=5",
+   "source": "ThePaper.cn",
+   "published": "2026-12-10T06:16:20+00:00",
+   "summary": "博通上财季AI芯片收入增长2.45倍，上调2027财年目标至1250亿美元 ThePaper.cn",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "小米或首发高通独立AI芯片，手机进入双芯AI时代？_热点资讯 - 安兔兔",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0anFaal82VnpsbVVjUUtLcjdpdHpMUWtIdVhZNGM2N3lXb3BWTDdmTlAxZGJhUkp3YW50dXdfNUg3NGFOM2xTbA?oc=5",
+   "source": "安兔兔",
+   "published": "2026-12-10T06:14:16+00:00",
+   "summary": "小米或首发高通独立AI芯片，手机进入双芯AI时代？_热点资讯 安兔兔",
+   "topics": [
+    "AI",
+    "半导体"
+   ]
+  },
+  {
+   "title": "多方利好齐聚！半导体板块早间拉涨逾6% 臻宝科技等多股盘中涨停【热股】 - 上海有色金属网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BOGNzbXdmM2JMRTNzajRNQjVoSldPUlVUOGw0TWVYa3ZTYzhQZWpEZVFieGM3d0hRSFZrVjAyUVZYNVk3UkVicmtOZGxfemtLQW10SDdCUTE3Vlg4U0I2WTMxdFVWc2wwcENIX3Z4STlaQQ?oc=5",
+   "source": "上海有色金属网",
+   "published": "2026-12-10T06:14:06+00:00",
+   "summary": "多方利好齐聚！半导体板块早间拉涨逾6% 臻宝科技等多股盘中涨停【热股】 上海有色金属网",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "台积电11月营收远比减少4.3% 同比增加63.5% - m.capwhale.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZEZxSGZBMVdGd3NuUWpXUDVkZUVWWUF6amxMM3RzRDJnYTlFYUxrQzl1WjFXQXNPblJKbDR5OHlzRnFCbGZlcmRhUXVEZUgxZl9FVWFIZHJ5UW5weF94dzc3RWlBSkJiZkhseXIwMS1nT3p1amlpNUN1WTNpc0NrRTZKMFZBdmRkbTF6a25LOEJHZw?oc=5",
+   "source": "m.capwhale.com",
+   "published": "2026-12-10T06:01:08+00:00",
+   "summary": "台积电11月营收远比减少4.3% 同比增加63.5% m.capwhale.com",
+   "topics": [
+    "半导体"
+   ]
+  },
+  {
+   "title": "跨越双千亿赛道鸿沟，天津大会吹响玻璃基MicroLED&CPO光互联产业化号角 - 电子工程专辑EE Times China",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwTkRJbjBGOEwxWnlIaTF3QXdZVDA2eW4ySk1rclo5NWxoakgxd1phTHVIbjZzTEVXX0c4UnIzQU1uNGJQclkyTGVQdXVJNXY2c2RB?oc=5",
+   "source": "电子工程专辑EE Times China",
+   "published": "2026-12-10T06:01:00+00:00",
+   "summary": "跨越双千亿赛道鸿沟，天津大会吹响玻璃基MicroLED&CPO光互联产业化号角 电子工程专辑EE Times China",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "中国企业寻求在美国租用英伟达芯片算力，以绕开出口管制 - 华尔街日报中文网",
+   "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVEdMZ3ByYzhzUDFwWm9nb3BmeDFwelJvaUxDekV3UDdqamJiNHBhQ2czYW9kUm16ZDdUNTBHZHhmeU1jTEFTWEQxM3l4X0x6WWUxVE5JejIxVFdaLWZCSTk4SGo1dUs3VGlGOGZELTVZLW5xM3R3b255SHpkN2ZMSXc5VTRDczBxeXBsd2JoSjIwM2tyNDhoN2RvNnFROHJJR3dURzQxSko0Z0wxZVl1ZDE1WGJfMng4RFRqNHVncjRDbkdZUC1DSkhPLTVkSzdLYnpvRjZBYjdCWGlEV2pPVGRPSS1UYlNQODNoRmpVT3JZdllocHN1YjkzMXRVRno4M1lrZzJibVFiLTR1bEdjTnJubmZ5bTRoY3BnMmM2X2NGX0J6NzNTTFkwbjFLVmVSbHpydnY5b2RCQkh0cnBnWFBsTVh1UWlRU2dZT3ZrVDc0eG5aRFFST0ozZ1M0OTNTT3l6TmVMMFRPa0d2TmVXel9LUVROWEdZMXc0?oc=5",
+   "source": "华尔街日报中文网",
+   "published": "2026-12-10T05:53:00+00:00",
+   "summary": "中国企业寻求在美国租用英伟达芯片算力，以绕开出口管制 华尔街日报中文网",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "CheerTopia Colorado 2027: Fort Collins, CO Results & Stream - Cheer Daily",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVZDMHhpUERxX1hUczJLSlBORjhUWm9kWmZkbzFTNi1VbnQ1RWIxdms3NTZyUkRQWnZsRjlGNERlZ3d1SUhqcTJQeV9RZVpabU1YS0hJV3BNV1dhQzhWdzlOTTlNSHMzUWtTQzVsSTNTakhUb1F5UTV5YWY1OER3U2NB?oc=5",
+   "source": "Cheer Daily",
+   "published": "2026-12-10T05:48:04+00:00",
+   "summary": "CheerTopia Colorado 2027: Fort Collins, CO Results & Stream Cheer Daily",
+   "topics": [
+    "AI",
+    "光互联"
+   ]
+  },
+  {
+   "title": "同兴达：储备混合键合技术，主业聚焦显示驱动芯片封测 - 金股讯",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tRUt4NkJyOWJzUGRFbFN4OWJLYU43RzFHWFlaNU1sYk03anlJTXltZ1hYNEc1aEdPSndlV042bkNvRy01NFc2bUNqVXF1Y3RialZxNkxlRnJ5U1BaYjVQZUIzbw?oc=5",
+   "source": "金股讯",
+   "published": "2026-12-10T05:39:59+00:00",
+   "summary": "同兴达：储备混合键合技术，主业聚焦显示驱动芯片封测 金股讯",
+   "topics": [
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "国民技术（02701）AH股同步上扬 旗下光模块MCU斩获全球电子成就奖-证券之星 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yLVJWdDlseHd3QlNsRjFjU3lQd0N1c1JnS2JVdlNBV1RJWEt4dXpuTXF4d2VfZjRuOEo5VWJqcldVMFNvY3dpR1dPNHlBOGZ1a1gwR1NTc1ZmeDJOYXc?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-10T05:36:41+00:00",
+   "summary": "国民技术（02701）AH股同步上扬 旗下光模块MCU斩获全球电子成就奖-证券之星 证券之星",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Nscale推迟450亿美元Anthropic数据中心项目，Neocloud股票盘后下跌 提供者 Investing.com - 英为财情 Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDNk1fTkJDV2RJbC1SbmpVTnhsUVlkaTRxZExlTzBpUlNDWFFaY2dLTWhEZnduTHpNYXk1QkM3YmxpbVNJZm1DY000VDVNX2I3bTJ3b0pzczNNZl9sNm5oejM1WHNFa2MwcFZLalpieW8?oc=5",
+   "source": "英为财情 Investing.com",
+   "published": "2026-12-10T05:35:00+00:00",
+   "summary": "Nscale推迟450亿美元Anthropic数据中心项目，Neocloud股票盘后下跌 提供者 Investing.com 英为财情 Investing.com",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+   "link": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+   "source": "The Register",
+   "published": "2026-12-10T05:27:52+00:00",
+   "summary": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "博通电话会：XPU正夺取GPU市场份额 四大AI客户明年大规模部署 - 上海有色金属网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGTmNVUjNKVVZINFFtRjhtbVFRV2VhTkYycFVuQ3psM0VrRjFET2pVQUFXaWRiTE40VTFsajdWU2p5UEFmdlZZRTBEZ1JoTVdQMS1tTEdFbzh1V2FmUXNfN0wtRFQxaF9yU1J5bGZRb1pOdw?oc=5",
+   "source": "上海有色金属网",
+   "published": "2026-12-10T05:23:28+00:00",
+   "summary": "博通电话会：XPU正夺取GPU市场份额 四大AI客户明年大规模部署 上海有色金属网",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "走私商是否正借道欧洲转移英伟达芯片供应路线？ - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPWHNiWXRlclJwdzR4ZWk0YWhkVlltY21JUnZYNlpyYWt2NXdfR1FhVGJkM3laa3N3MmRtek8yaDAtYk9YWjVZNjVWLTc4b3NhWFpCbzhTRl9RNGNmX2R2ci1IQ01SamprTjAzZUg2ZEdFLTY4MlVQczNsQTQta0lxOE5vN01YbmtoNlNXaEhkZDU5dUptYXlJSmtIeS1SRC1rclpBaXVwRDNYeXpJVGFvZDk3M2ZjZEE2cWpIREVNcGRaSDVwUldXYmxsV25sZ21qWWVleWt3b1dqaVFDNkY2MHNlQ3VTMlQ1YlF2ekYxSXVOWGxDZG1NdVM2Q0JQcnpIaFBkOWVKU0szVW1MUmFLRE82ZDh0UWFWeG41YWkxckJLVlN2Um9xZ0xEZkpsVVBTeWNjSGwyZ1BlbHRxYXU2VXJiSUFWMERNUkZhYThQeW14M3M?oc=5",
+   "source": "IDNFinancials",
+   "published": "2026-12-10T05:20:00+00:00",
+   "summary": "走私商是否正借道欧洲转移英伟达芯片供应路线？ IDNFinancials",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "NVIDIA Releases NCCL 2.32 With Runtime Diagnostics for Multi-GPU and Multi-Node Workloads - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZV9XbHZOdDd5NWc2dVBVaHBjSWVDLXdLVHY5Q1ZCOVhTSlltdWZmUlBUUUxBS3loU0NsaXo1OElCaWtrRlFBZF9yZGdORlVVRloyYnlmSXpwN0h6Z0hYb3lZaXFURGhoWHE1N3lFSkdLWG1uQXp0SVZjRzZNTnFWSg?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-10T05:16:00+00:00",
+   "summary": "NVIDIA Releases NCCL 2.32 With Runtime Diagnostics for Multi-GPU and Multi-Node Workloads Wisevoter",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "传小米新机将首发高通HBM级AI芯片 代号“Leeds” - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclFjSE9zTnQtQVZ5emlHQmxTX25wbmFHcUhCN1lXUU55V2lKblA2Rnh1UjBHclZVZU1IM1p1ZGFVRVhvUzh0MC13aHNNUFJpYWZwODdncWVIUzNFQnFVN1Zpd1VYeGRYSTdILUNMcVhla01aeXJaLXoyZTlQcG9rWFJ0ZmhieTRB?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T05:13:40+00:00",
+   "summary": "传小米新机将首发高通HBM级AI芯片 代号“Leeds” Sohu",
+   "topics": [
+    "AI",
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "溢价十二倍买一张“光通信门票”，快意电梯豪赌第二曲线 - Jiemian.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uT1ZEaGc0bFVzN1MzOXZweDlFc0xsWWhoc09oOFByV0tfbmIyVDJwR2piMGRBRmhYY0xOOWVIZzc4VFktUnpCM1BJVm45dlFqeUFpekgzelA?oc=5",
+   "source": "Jiemian.com",
+   "published": "2026-12-10T05:11:43+00:00",
+   "summary": "溢价十二倍买一张“光通信门票”，快意电梯豪赌第二曲线 Jiemian.com",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "NVIDIA Adds Runtime Diagnostics to NCCL 2.32 for GPU Systems - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uN0psMkxwRGRLcnREaGZmWFNMQU0yS2xuWm52eFotbV92NHJ0WGFtRW51MzQxNzU1YWFtWU93ckFqQ01pWHQ3SEkyV0JjM01nS2pNSk1lcXZVbnc?oc=5",
+   "source": "www.tokenpost.com",
+   "published": "2026-12-10T04:59:00+00:00",
+   "summary": "NVIDIA Adds Runtime Diagnostics to NCCL 2.32 for GPU Systems www.tokenpost.com",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "JK Synapse establishes mass production system for HBM cleaning materials - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmhpMmwzU2dhNEpPc0s5VTFBOEZ5UGVFbDdtX09YUGdVRHJOSnhueWR5eU5yaVpJVGRpS0RnN2U5LXhWaVdnMUs2d0RGYjU3b3NDZHFYWTlleVcwNGpwWHNfT2J6MzBVX3ZvaUhVOEx5cUpISG03empNcmVyMWtVNtIBlAFBVV95cUxPWHRyajZXY3NqSlFkQ3NMWEdzekRaWTVyMnBRYkJyZjRaWUR1eHNUTWIyel9FRjR2NkhBVC1ic0lCZ0g5UWhDbTAyYmhmWGFKUV8zdnVGVm92UUE1ckJaeTVQZ2d5a2otRVM3QnZWUjZ5TWVsTVFiRVNaM2dTeVlQMnJKaUlLUzZPelJhb0ZwYUE4S3No?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-10T04:53:00+00:00",
+   "summary": "JK Synapse establishes mass production system for HBM cleaning materials Chosunbiz",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "TRUMPF加码韩国半导体市场，发力AI芯片先进封装 - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNldXLWUyMTE4RGRKdzFTNXlQbUM5V0ViVzJwTnRNRUdXX2V6RjFEMFFmcksyaTRQTUZSaVRRRDZsN1lGZl9ZbGJVNjlUWnRpV1NNRnFSX2FMT0UzR0dTTU1MMnQ3UDYxNHJmRFVJWkhJalN4QzlUdWx5dXVXaW50dGlnd2xYNjh3UGRVMWE0RXdkQ1hhTXZkVmFOZW53cFQ4dUJOZTZvRG05OXY0X0U1WDdR?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-10T04:52:55+00:00",
+   "summary": "TRUMPF加码韩国半导体市场，发力AI芯片先进封装 디지털투데이",
+   "topics": [
+    "AI",
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "存储基板涨价叠加苹果布局光通信，AI硬件景气预期能否持续兑现？ - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0lCUkN6WHNxSUE5N3hEZ1lVM1lNV0lWZ2VyUmZ0R0hFRVVtMHJkblpMTE95dlZEYTZiWWFMRTVzOE81Q1RSdTFUTUowdjVER0ExZnBXYURRRVBQY2FzVUVILXNfc1kwN1RKcGlVRUhBTmtpZ3lmcXJfLUVDckVYYmpPQ3JITEhra2ZEOA?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T04:50:00+00:00",
+   "summary": "存储基板涨价叠加苹果布局光通信，AI硬件景气预期能否持续兑现？ Sohu",
+   "topics": [
+    "AI",
+    "光互联"
+   ]
+  },
+  {
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed - MarkTechPost",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSdIBgwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSQ?oc=5",
+   "source": "MarkTechPost",
+   "published": "2026-12-10T04:21:02+00:00",
+   "summary": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed MarkTechPost",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "央企科技板块多只成分股涨超5%，涵盖特种气体与先进封装等核心环节 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWRPYzgta3JnTHZBMFNyNU9lRkV1OE9lTXpuQmc2U1NOT1pMWWtoUWRzaUJEdXJ3RVNIei1MeVU5ajhjRFlJUVk1R1NUdmpoOTNUWEp2SEJQVGRmVGJELTZxQUtRQThPYXZfTTZ6dUtwX2xPYzBrYWhyZS1JQWtySFRBcnphN0dJdDBNRQ?oc=5",
+   "source": "Sohu",
+   "published": "2026-12-10T04:21:00+00:00",
+   "summary": "央企科技板块多只成分股涨超5%，涵盖特种气体与先进封装等核心环节 Sohu",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "独家：小米筹备首款搭载高通 HBM 级 AI 芯片的手机 - Notebookcheck CN",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42ODJDUHZsSlo0QzYxYTI0Uk1Rb2ctemFRbl82SWthT1BzblZZTzUweHoyTEFmQ1pvTENQYk9wRHZDRDhmbFlDYXRxakNYRVMwTnVOYlE0YkJ2NGNaYVd4RU5tYnc?oc=5",
+   "source": "Notebookcheck CN",
+   "published": "2026-12-10T04:15:00+00:00",
+   "summary": "独家：小米筹备首款搭载高通 HBM 级 AI 芯片的手机 Notebookcheck CN",
+   "topics": [
+    "AI",
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "展商预告| 以全流程无人化智造助力高速光模块量产！金动力携全智能组装产线亮相IFOC 珠海大会 - 讯石光通讯网",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13d184THBuaEFTc2xIZWNacWd4OXFZb3BsN2xlQVBrT1doWHNLMjQwLUt0R0x5Si1rU3FCYlVMbGVldEpKNFZURDNLaENsY3Y4LUpoUjR4eUp6LWJFdkZNdk5XQkd5UUN5cmlIaXY5SVFQajdwUHoteA?oc=5",
+   "source": "讯石光通讯网",
+   "published": "2026-12-10T04:14:06+00:00",
+   "summary": "展商预告| 以全流程无人化智造助力高速光模块量产！金动力携全智能组装产线亮相IFOC 珠海大会 讯石光通讯网",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "CPO Concert Review: Soloist Blake Pouliot, Conductor Pietari Inkinen - WeekendSpecial",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YcE5SXy1Fb1pZVWNqenliVHB3ZG5nZzFraFBmWWw1NTE4aGF6WWQ2a1gzVXlVZlR1X2ZCWDh4UWRlUDYza212R2tsTXV2Z0d0dGJUZVhWS2FjVE9oWGkzOVAyUjVUMS1PLUN5NWE3X18tQ21iZ1cydG53?oc=5",
+   "source": "WeekendSpecial",
+   "published": "2026-12-10T03:58:52+00:00",
+   "summary": "CPO Concert Review: Soloist Blake Pouliot, Conductor Pietari Inkinen WeekendSpecial",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "OpenAI英伟达微软牵手！上下文联盟起风，能消灭Agent围墙花园吗？ - 雷科技",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JVWxyVWNqMzg5ODE0NkVyanFBaFFHVmRzb0JMb3gxalltWU1KTXg3RzAyVUoxX1FPSGRFRjQ1cXZNUTlra2J6Vm1YaWJ2QQ?oc=5",
+   "source": "雷科技",
+   "published": "2026-12-10T03:42:00+00:00",
+   "summary": "OpenAI英伟达微软牵手！上下文联盟起风，能消灭Agent围墙花园吗？ 雷科技",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip - Notebookcheck",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFSU2FRWUlJWV9qaEo1ZURtMkxPSUJ2Y0d2UDFpYkxfMnVxRUFlbVM3bFJiZzk2dFZ3S2o0UkI4aDc5UU9NN2RJVkJHZEJ2NGlFY1lkb205bTgzRUlTUU52ODVuR01rNFdzd09fU19ZRWtHZS1DRGtnejgxeF96S0tEUlpVVmNJdGhnbERqVWtRdUx0UHlZeGZBNVlpWFpPSDBiUTVZMVBaQ1dtb3JjdTlRcHZqWFpLbTNCYw?oc=5",
+   "source": "Notebookcheck",
+   "published": "2026-12-10T03:40:00+00:00",
+   "summary": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip Notebookcheck",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Trend Tracker for (HBM) (HBM:CA) - Stock Traders Daily",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGhRUlFCWFVhNkNOX1NsNklrNDRGd29iWWIyeGVZXy16OGR1M0VEZEVYUXFVS2xTTDRZby1QNkxOaVNJN05JdHhJM1F6NHZMWm5KRU93TGQtMnFpR1UzMFBxWkJCcnJMT2RLNlhTNzBPZlZxdjZlS1p6TDdTdm9hYl82Z2cyUXM?oc=5",
+   "source": "Stock Traders Daily",
+   "published": "2026-12-10T03:37:49+00:00",
+   "summary": "Trend Tracker for (HBM) (HBM:CA) Stock Traders Daily",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "MiniMax用SSD平替HBM：大模型存储成本能否降99％ - BT财经",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ydFo5NGZQN0MweVdQd2ZCUDZOcjNJSFpGSWkwVE9aUXhtU2VQbTNZa2xGYlRfbVZNWFA2bzNVYmU2RFZrZjlWV3dKVjUtUG5qNlFYUEc2MFNjSDhV?oc=5",
+   "source": "BT财经",
+   "published": "2026-12-10T03:36:34+00:00",
+   "summary": "MiniMax用SSD平替HBM：大模型存储成本能否降99％ BT财经",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "CPO概念表现回暖 安孚科技涨停 - 21财经",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDdDNGR6a2lRQjlUaW16Tm52a1RMNExvX3hObGRjQ2FJSk9EM05GQzdHdG8wQmZQZGZoaEotSm81Mlp5cFJ6UkNOcFN4X1pSZDY3YVBQQjJWOHBGRHpXcFl5aHdnaW03alhndGlDdVpiVkVwSDV5empOWUtHVW9SNW9RcHd1b2lod1FhcQ?oc=5",
+   "source": "21财经",
+   "published": "2026-12-10T03:14:31+00:00",
+   "summary": "CPO概念表现回暖 安孚科技涨停 21财经",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "英伟达、三星电子、SK海力士、台积电、长鑫科技、阿斯麦等48家半导体企业2026年第三季度业绩汇总 - 新浪财经",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04VjBiUFNDdEZVOE9hN00xajAyd21BZC1mSzNUTmdqOTFndlRfNHJxZDFpWmpEb045bmF2LUJramNuRlhBU0lob09PamdST1Q1N0JfbGxTT2V2ZXl6MFJvQkhtMkhyQzVXS0Vad0pYaw?oc=5",
+   "source": "新浪财经",
+   "published": "2026-12-10T03:13:41+00:00",
+   "summary": "英伟达、三星电子、SK海力士、台积电、长鑫科技、阿斯麦等48家半导体企业2026年第三季度业绩汇总 新浪财经",
+   "topics": [
+    "GPU/算力集群",
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "猎奇智能上市加码光模块装备！通信ETF华夏（515050）表现强势-E点即通 - 金融界",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmbFJ0YnJMWGpVRTdNNEpCdGRFMUF2R1VKVVpBd1NVRHRHZE9kb1UwNFVKNlhTdGQwVGlpb0tTM1NyYkhaRU90YWwtVTFIYlZnQnh6MzFUNVVWSUpTUGxwME15M2stOW00azZZZHUxcGQ?oc=5",
+   "source": "金融界",
+   "published": "2026-12-10T03:08:49+00:00",
+   "summary": "猎奇智能上市加码光模块装备！通信ETF华夏（515050）表现强势-E点即通 金融界",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "博通：AI算力需求持续强劲 头部大模型厂商自研芯片已成大势 - 驱动之家",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbjNtZHp4NFBHakRoaDF2dENDZzFhQzZzTVJtR25HWDlMcWVPb2JicWZDczVra2d5R19wRlhJR0tqSDRQS2M0NEVqa2o4ZmFUdWtZZzliN1Q?oc=5",
+   "source": "驱动之家",
+   "published": "2026-12-10T03:07:00+00:00",
+   "summary": "博通：AI算力需求持续强劲 头部大模型厂商自研芯片已成大势 驱动之家",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "展商预告 | 友川精密亮相珠海 IFOC 年度论坛，带来纳米级精密运动定位方案 - 讯石光通讯网",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qcHY0UFlYdDV2cjFmUGI1R1djNm9IWTJ6TXE5WHhuZTZhTW85UVY4MHl3bnctWnNaRFdQR05uMDhFT2dGSzJMcl84SnlNY0I0UXo0R3NVMkFGOUQtMlRVN2RJWlB4dlB6VjVQU29iVFEwM0IxNk0xRA?oc=5",
+   "source": "讯石光通讯网",
+   "published": "2026-12-10T03:05:35+00:00",
+   "summary": "展商预告 | 友川精密亮相珠海 IFOC 年度论坛，带来纳米级精密运动定位方案 讯石光通讯网",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "报道：SK海力士考虑为下一代HBM采用存内计算技术 - MSN",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOaVp3RGl0aVZOR0R6ckJjeW9CYUxpMzJNNHIzOUx2ZDZGX2d2ZThCOWZwZ0FqeTNLaEV2QlNwM2VlOE03RDlRZjNLbEJNNmFaeHpqc2l2dHpXMkRDczNKUjhNYmhNeEhOaHctQlkxb19WSlExVENwTjRBUlRCNU5kMHJqN3NIWVUwelJBUm93OWF4WkFpMzRjZHVYeG9GYi1kX3E0S3p6amRSeVNDT00zVmpIVzJadmw3SXQyRndsbElZNEFzajR5dTV5T25WSEk0aVIzSHYwaG1kRXNpUGpGRDBrZWdtRUxBQzJqODhTWVlENXVPaEJGcGtpWk1SMXZDeHp1OG4tSmxHcmFfeFlTUmxkYjZHYnFBdzUwQTM5QkJRWjV4MTl1ZDNzX3NaZ3BMSTN3MmRLdk9qSHVwV0FYX2o1RE9DX3pueFE?oc=5",
+   "source": "MSN",
+   "published": "2026-12-10T02:53:49+00:00",
+   "summary": "报道：SK海力士考虑为下一代HBM采用存内计算技术 MSN",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "博通CEO陈福阳：AI算力需求持续强劲 前沿大模型厂商自研定制芯片已是长期趋势 - 东方财富网",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95aEJlY296UXpWT3JVS3hKU2lhUU15c3lVcnpIaVFVSVRNdjFJOVNlU0ZOdktrelgxT0ZBU3VPRlhzM1Vkc1hqLUYzQnR0RlJILWdCcTIwSEcyQW5XRm9pUGtPWGg0UQ?oc=5",
+   "source": "东方财富网",
+   "published": "2026-12-10T02:36:59+00:00",
+   "summary": "博通CEO陈福阳：AI算力需求持续强劲 前沿大模型厂商自研定制芯片已是长期趋势 东方财富网",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "Nscale暂停建设为Anthropic供能的西弗吉尼亚数据中心 提供者 Investing.com - 英为财情 Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoektGWUhpTV9sZ19EOV80akVTSDBzbEY2SzBpeUdGSnM4N19XSm5jbUdRWnZlaGFUSk1jS05BUmFvUkVBNjVqT0pEUnFDa3ljdDB3dDRwaW1QNVVJXzBwcklxMmZ6c3NNam5YdDF1S1c?oc=5",
+   "source": "英为财情 Investing.com",
+   "published": "2026-12-10T02:30:00+00:00",
+   "summary": "Nscale暂停建设为Anthropic供能的西弗吉尼亚数据中心 提供者 Investing.com 英为财情 Investing.com",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic - The Information",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG5GeWZYWTA4MC1xMHhnNjZwUl9JREpnQjA4dXMyRTNzWW0yT0NEa2FTek5QemNTbWMtcFVpSTNFdGN5UkpTMC1veDZQSFZBekJjVDBKSWlxMUZINDBKTjhYQ1IwUG9LckxTLWV3cWlkQWQwc0NJRHRmMldiczByOTRWb0pBZWQzOHZrMUZWZEpiR0trekxnU0trWWx3MFB0LURF?oc=5",
+   "source": "The Information",
+   "published": "2026-12-10T02:19:00+00:00",
+   "summary": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic The Information",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "CPO Prices Remains Vulnerable, Support Level Lowered To RM3,900 - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXJ4TDFFU01kUnd2QVJ4eWlfRlNHb2RKYVNfYzExWExkZ3RpS0pTV1pjelBNZzZCVjNPR1kyWU9kTDhtWjVjNWU1TWR3UC13ZFlmbG4yRFJ4LUc2Ni1OOVpCSmJkU3ZHUmhMTmdlZXFQOHBQem1fN3kxdWNKeWF3TE5JT09tcXNFcU1XSlc2aUwyUWRTQ2RqbU5QTVNVNERpb0xSY21SUG05Zw?oc=5",
+   "source": "BusinessToday Malaysia",
+   "published": "2026-12-10T02:04:34+00:00",
+   "summary": "CPO Prices Remains Vulnerable, Support Level Lowered To RM3,900 BusinessToday Malaysia",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Kharghar, Taloja face 17.61 MLD water deficit; MLA seeks freeze on new building permissions, OCs | Mumbai news - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT29Dc3BzVElOMzlmaDZoQW5pQkkzWkRLNmQ4eTJjMzNCZDB2bjJsX1pwREl2Wnh0QW5lTjRJMjVDZlQ0N01IUFBnV0lnWkxUSHZ4di16SDFMRnJpazJ5VXZJRzUtVnFDMFlQdDBVZno0MG1sMDZJOGZFZUhEczJKNWtlLWxLU0haOEVjTURPQVVHSE1TUlYzUVJ6eGZxOWlFTU1XYkE3aFYwQVE1YmdDNmVKS3hRT3dhRERhdUtYdV9aOXdKTkRoNExsdUpqTVBSdkd1SnFMbWxvZHpsT2hPM0dmMFNKam1ZUWZVY29kbXgwcEFQWTBj0gH8AUFVX3lxTE9Gd3dXNWJZWmRBNWc3T2pYeVk2dmF1bU1jdXV1X3RsZE9LX0JIMXVyU1RnSFFtNXlLWkxtOEQxVi11VHlBZElxOUdGVlZOQ3pTbmRtQ3ZYcGFtdXdLdUZmbHhCWF85UlhYNmMxV1JFS01aXzhPOUJaVnpsUk5pOHlOMGJndU44aHczM0k5ZEhCbmEwRF9uNk1hVWJ3M0RLQzdKUHExb2I2b3NGbUQtS3VaZEtOTlZ5QVR6Wmh6c0kwT2UzVFpnZlhZNzlhNkdDX0F1MDA0ajE2dkpJbk9GbTAxMFVEdVEtWHVfbVRYYmJ1alJmTmZhcWk4cW5HYg?oc=5",
+   "source": "Hindustan Times",
+   "published": "2026-12-10T02:04:10+00:00",
+   "summary": "Kharghar, Taloja face 17.61 MLD water deficit; MLA seeks freeze on new building permissions, OCs | Mumbai news Hindustan Times",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "国产AI芯片需要跨过“三堵墙”，即算力墙、内存墙、通信墙，3D芯片是AI时代突破性能瓶颈的关键 - 中国基金报",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVG16Tm5pT2J1NGZpWEpxa1JtWF9xeE94Y2p3QTJnR19tLXh5Q0U2WmhZbVRGZlFqS2FZU0hpZGU0Wm9CeVJtZU83LVllLVUxdmlac0pVaHFsUDEydDV6V2pSem9uaEdibXNhUHFWSWQzMUZGTUs2S053?oc=5",
+   "source": "中国基金报",
+   "published": "2026-12-10T01:57:00+00:00",
+   "summary": "国产AI芯片需要跨过“三堵墙”，即算力墙、内存墙、通信墙，3D芯片是AI时代突破性能瓶颈的关键 中国基金报",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "光刻胶、先进封装树脂等，圣泉集团多个项目竣工投产！ - https://news.cncaa.org/",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3bUNHVmljdkgxWTNseHFlVEN2bVRsb3YzQ21rRG9Nb0trUk5fcUZyQWk4N0lWdWtKR3JOVjFDeTYzMm8xelFWWA?oc=5",
+   "source": "https://news.cncaa.org/",
+   "published": "2026-12-10T01:56:44+00:00",
+   "summary": "光刻胶、先进封装树脂等，圣泉集团多个项目竣工投产！ https://news.cncaa.org/",
+   "topics": [
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "港股异动 | 国民技术(02701)涨超6% 光模块专用MCU持续推进 AI加速后量子密码迁移 - 凤凰网",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40TTJ4QWRuSm1EdVFvdjRObnNEeFNvVDNJTkplanJLVTFFQzI5ZVF6c3RTOENxWXFrSVZReVd0cHF6NW1kRjBCQ2x5UlM?oc=5",
+   "source": "凤凰网",
+   "published": "2026-12-10T01:54:37+00:00",
+   "summary": "港股异动 | 国民技术(02701)涨超6% 光模块专用MCU持续推进 AI加速后量子密码迁移 凤凰网",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "15亿买一个营收五千万的芯片厂 光模块交付战打到上游股权 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OVHhqbzJhZjJWMjlyUUJOaXNud25JOFl1ZG1oenhVME9YaVpFSnRJMFZzYW5ZMlpta1F3SXJheDVRNUtUNTFxc3lIVVJ1aUI0aTI2OEFIaHYwSm9KUnNrMQ?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-10T01:54:02+00:00",
+   "summary": "15亿买一个营收五千万的芯片厂 光模块交付战打到上游股权 同花顺财经",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "一键二创：Anthropic 推出 Explore 页面，别人做好的AI 工具直接拿来改- 产业链 - 光通信Pro",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LQklGSU5Ib3Vza3Rod2gtVU13OFBybDE5WVVXdnd6d2J0OEE0eXRnNkFHWnY2LXpMVFdnbWZLcVd0Q09vWjVhSFZZZDQyaWJpOG9CdzBMbw?oc=5",
+   "source": "光通信Pro",
+   "published": "2026-12-10T01:48:34+00:00",
+   "summary": "一键二创：Anthropic 推出 Explore 页面，别人做好的AI 工具直接拿来改- 产业链 光通信Pro",
+   "topics": [
+    "AI",
+    "光互联"
+   ]
+  },
+  {
+   "title": "展商预告| 以亚微米高精度微组装助力光模块研发！鸿芯微组携HX-10AR 芯片贴片机亮相IFOC 珠海大会 - 讯石光通讯网",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMVktbXJvT1UyNGVKdGRtWk01TmxOb05HYkVORUk4dUZabG5FR2RxekxtU2pzMzRTTVhGOEp3U1dSZXdaVVNyaHlnTUJtblVDV2ZhNU1GVEpZeUdKTUlDcjBOb2VRdGZRMWxQaU5vZlpTbVlPWkM4YQ?oc=5",
+   "source": "讯石光通讯网",
+   "published": "2026-12-10T01:47:29+00:00",
+   "summary": "展商预告| 以亚微米高精度微组装助力光模块研发！鸿芯微组携HX-10AR 芯片贴片机亮相IFOC 珠海大会 讯石光通讯网",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "创业板指开盘涨近1%，A股超3900只个股飘红！元件半导体领涨 - 21财经",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkREd1c3UFNmaVZLSEJ5WExXWEpEY2RJUF9BSFd2MlF0VlFBR2lBSnN1c1hQRnNsX0JxdkIyTmQzcjJ5NXZxNjR5UnF5TGhWLW1EUWRfMWwxc3Q1Y0NHLW5wNGVDQ0U3YkVjejRJajV2cUVQemk1aG1ydm9lNlFlVnRaUldXXzJDQVJVYw?oc=5",
+   "source": "21财经",
+   "published": "2026-12-10T01:38:59+00:00",
+   "summary": "创业板指开盘涨近1%，A股超3900只个股飘红！元件半导体领涨 21财经",
+   "topics": [
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "开评：三大指数集体高开 半导体、CPO概念走强 - 21财经",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFVzME9vMHBMVkFwOHBvZDNPU09BWWpmaWw1ZGw1bGtqa1V0bURNZ0Z4S3gxSjVYVDNWZVdfQ044ekFRdXBIS2FKT3l0X1Z6aU1pWGdFdklZY0gzSC1MSElTNS1lOU9BSWtqa3o0S2RXRmxIbXpSNU9NbS1aOGEtQXp1X0xMN2d5UE9XNw?oc=5",
+   "source": "21财经",
+   "published": "2026-12-10T01:38:50+00:00",
+   "summary": "开评：三大指数集体高开 半导体、CPO概念走强 21财经",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "CPO概念股集体上涨，新易盛、中际旭创涨超2% - 金融界",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ydXZtMndQMVpQRmVfdm12UUo3NkhzVnl2WlBKQlVjWGI2dDlBb2Q1X1VKQ05vcVJyYlgyYWREbnUtOE56VlpzaDBQTnI1bnpCTG8xS043amNabWsxcXg2YUtxOA?oc=5",
+   "source": "金融界",
+   "published": "2026-12-10T01:37:31+00:00",
+   "summary": "CPO概念股集体上涨，新易盛、中际旭创涨超2% 金融界",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "先进封装概念盘初走强 快克智能涨停 - 东方财富网",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3dlNLNU5ldlNTNC1JMFhPX2lqMVpvY0thU2FxX2p3aG5xX2pkTHNzdUE3SjJaVGJpSzJaU0JWRC1NazMwb2dwaVVxYkhoclNZVUZYZW9FWUhiV183eWxGdG54UXdDUQ?oc=5",
+   "source": "东方财富网",
+   "published": "2026-12-10T01:37:04+00:00",
+   "summary": "先进封装概念盘初走强 快克智能涨停 东方财富网",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "财中ETF风向标｜中际旭创(300308)三季度营收同比增长171.83%，光通信需求展望旺盛｜创业板早参 - 财中社",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ocmNZT1lIckxNb1IxWURRSV9EUmNtQlQ0TzR4Nk0weC1aem5uZF9QRkN3RmJNdXNKdWtvQWhBZjVuS1g0dGVDRGNZd2xqcWo0NWZPdDR3TUJTaXpCWXFfUDV2cjY?oc=5",
+   "source": "财中社",
+   "published": "2026-12-10T01:36:00+00:00",
+   "summary": "财中ETF风向标｜中际旭创(300308)三季度营收同比增长171.83%，光通信需求展望旺盛｜创业板早参 财中社",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "A股CPO概念股集体上涨，新易盛、中际旭创涨超2% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uZ2QtNXR3bzZJaFE3cXU3MkMtZjg1c2VQTVJCeFZGN2VoZF9Lb0t6WmtyTVRRamFIZDVHQWJVYkU2OWJUWXVoYnN4bnk4THdVYlBnYnVaN0lUT1czY1JOT0hPT1h6dnpNMXlv?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-10T01:34:00+00:00",
+   "summary": "A股CPO概念股集体上涨，新易盛、中际旭创涨超2% TradingView",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "先进封装概念盘初走强，快克智能涨停 - www.mrjjxw.com",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mbkVRZmc1ZDJhUHU0dktnaFN4UGQ1TnFqWGFIVUpoUnZwbm9YbWh2U2k1SkU2eG5peEtHNjhXTVo0RlN1VnA4YW1hX3Z4SGVGSzY3WmliQkhOQXY4a01uaWVNdGJsZw?oc=5",
+   "source": "www.mrjjxw.com",
+   "published": "2026-12-10T01:32:23+00:00",
+   "summary": "先进封装概念盘初走强，快克智能涨停 www.mrjjxw.com",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "A股早评：三大指数集体高开，存储芯片、CPO板块涨幅居前_全球市场 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SNHdjdGhzN3R4WmJRMWFZdzliWV9BSkRlMTZGWTdERm5OdUVjcUhkd1BLcFBXZkY0NE9PMTVfY2RtVzdWTkpNQS1XYjVLREVTS052eHVvQ19oTi1CM01YZFNSa3c?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-10T01:27:00+00:00",
+   "summary": "A股早评：三大指数集体高开，存储芯片、CPO板块涨幅居前_全球市场 证券之星",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "192GB统一内存、本地跑300B大模型：AMD不只是要造一台更强的电脑 - 驱动之家",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrQkY5QUY5UmQ3RXA3SUgzZnFuN19ZTHl1dWNXSVRaNVpadkxaSFFtd2N0cmdQcUVjV1hHM2lLX2V2NmdVSTZvaVdCWHY0TGRleDdlcFp1U2Q?oc=5",
+   "source": "驱动之家",
+   "published": "2026-12-10T01:24:00+00:00",
+   "summary": "192GB统一内存、本地跑300B大模型：AMD不只是要造一台更强的电脑 驱动之家",
+   "topics": [
+    "AI",
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "长江计算独家中标中国银行智算超节点采购项目，金额超1.95亿元- 7×24 快讯 - 金股讯",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53UHBXcTJGSEpvTEtzM2VvMDk5QXVhWllfUk8tb3RMZ29sZ2puWHFIcUN4MlpfT2ZnY01MemJpLTVBWHFscTE3NzgxcE1DUQ?oc=5",
+   "source": "金股讯",
+   "published": "2026-12-10T01:23:19+00:00",
+   "summary": "长江计算独家中标中国银行智算超节点采购项目，金额超1.95亿元- 7×24 快讯 金股讯",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "253亿超节点大单！六家厂商入围，释放三个关键信号 - 通信世界网",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcWRfeHJSelJQZXJfNmZpMktIcWYwMHc5R1RjTzZMemc3UXNKQTNPTFlRejc2ZHF3RUpUZy1YR2NrbWEwUHN3dnRPUUxWMGEzekUyaElFLXdRa0l1NEpUM1p5QnpaWGVNWE5Bd2NSWkJtaDhD?oc=5",
+   "source": "通信世界网",
+   "published": "2026-12-10T01:20:00+00:00",
+   "summary": "253亿超节点大单！六家厂商入围，释放三个关键信号 通信世界网",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "科技早报| 国产GPU超节点新品将至，海光信息、中科曙光股价上涨；苹果客服回应App Store崩了 - Jiemian.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Dd0w2eF9mZmtEQVd3Y05LZXZJbDRPMGxES2RTTVRiSl8zQ2lvTGI2M1MydDlRODF4ekt1VTBPN2tXcTRNM3VnU1NOSnRTMXBpUk0zeGJWY1I?oc=5",
+   "source": "Jiemian.com",
+   "published": "2026-12-10T01:11:12+00:00",
+   "summary": "科技早报| 国产GPU超节点新品将至，海光信息、中科曙光股价上涨；苹果客服回应App Store崩了 Jiemian.com",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 - 财联社",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xNFQxSGZIb0JpRHVKU19US2RLZUZqVzExdlFlS1NNM3psNzllZmNRYWxmdXhSY2hrT1RiSlhEbUY5S0s3UXgtZg?oc=5",
+   "source": "财联社",
+   "published": "2026-12-10T01:02:50+00:00",
+   "summary": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 财联社",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "半导体"
+   ]
+  },
+  {
+   "title": "顺络电子：光模块物料预计明年形成一定规模市占率 - 大河财立方",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1meTI3OGljZThxYlFlNzR3bk4xOC1xaG10Y3FKdzJoaVVmd0hQdmpoRDNSRm9SOG5nQmlzZlF5Szg3Wm04U1VpMGduUHMxS2ZWUjg4?oc=5",
+   "source": "大河财立方",
+   "published": "2026-12-10T00:46:52+00:00",
+   "summary": "顺络电子：光模块物料预计明年形成一定规模市占率 大河财立方",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "先进封装基板企业芯爱科技完成IPO辅导备案仁信新材间接持股_公司新闻_财经 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yS0RSVkpTWFM1VWVwSlVKV0dtRXhrVlFBb0VKTFZmbmJVY1lJQ25EdHRpS0hrTnVIaDFOTjg4dE9qcGJrOG1IdTVTcTJEVHNrZU82clY2U2hsb2RRRnNUaQ?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-10T00:41:00+00:00",
+   "summary": "先进封装基板企业芯爱科技完成IPO辅导备案仁信新材间接持股_公司新闻_财经 证券之星",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T00:38:14+00:00",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "topics": [
+    "GPU/算力集群"
+   ]
+  },
+  {
+   "title": "MiniMax 开源 MFlashKV，将 AI 内存从 HBM 转移到 SSD - news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2lvVWVmYmRzYmVJdVdvSVdHNHdKbnEwX3QyUW16ODlPQll2QVBPbjNPVHo2enh1ZTlBM3lpeU10THZCZUVEODNBZzVVMEpYT29QUjhJOXlDTDk2MVl4eU1UeVVaeDkxUDRUYWdJalRXZXJGcnBNX2d2WWJFaUtFa3UzVnFIM3RDQmxNLW9FQzk1UXRSLWEyUF9JM0cwZVBvY3hfVDhCX20?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-10T00:37:26+00:00",
+   "summary": "MiniMax 开源 MFlashKV，将 AI 内存从 HBM 转移到 SSD news.lavx.hu",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "MiniMax open-sources MFlashKV to move AI memory from HBM to SSDs - news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXhBcjdKTWtCdUN4c0tVaVpLcjJtM20tOWFpSk5mWEthRnlCR3hWNUYydEl1UXdzWkt5Rnlqbk5ya2xEMUJCODFlR1pId0dtMXBQX2lvcF9sQk11aGxpOVZ2NUI0SHFTeXBEREJ3Q05KNllQSGJGUXE2d1p6MEhBUy1wNmxMTHRzNTV1QlgxcFloQnRZd1RHVQ?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-10T00:37:26+00:00",
+   "summary": "MiniMax open-sources MFlashKV to move AI memory from HBM to SSDs news.lavx.hu",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "AMD bets on chiplet flexibility as AI customers seek custom silicon - digitimes",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjg3X2t5c3o0TjctWFlnLTZZNFNKRGlucVJzdV9ITE5uTG9oaWhiZWNqVHB6aXJmeUtXc0VNVTh2OUt2Ni12RWRkU2FLLVp1WEdHeVI4aElDalRlU0o3WUVDaHlmM2tkUEc5RFFyVkRjWVNval9STm1oUEcweVVoTzRjMFo1bFFxOTRhSTFSX1g?oc=5",
+   "source": "digitimes",
+   "published": "2026-12-10T00:36:33+00:00",
+   "summary": "AMD bets on chiplet flexibility as AI customers seek custom silicon digitimes",
+   "topics": [
+    "AI",
+    "GPU/算力集群",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "SALUTE TO OUR MILITARY: CPO Edward Blackmon - WEAR-TV",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFhIUDlMN0txRWdlcHFEZjNiRHRoODEtLUlpTFZkOXFGUGE1WVRuTzJQcmZSckVuTnJYOWtZY2VHV3ZWcUgweVdtM015enljV0RpS3A1RTBBU2hCM1BCNVR1VEt0QldwQmRYTmpreUtKT1pXTVpZLTZSUWJqOTNYVTdBcXRadDdRN1p0N0hueGhtZHdPLUFwRjhLbEJ4cWV2NV9fUGYzRU5OUEhoUnQ3T0JvTnFZVExIWmQwWXZTWjFWajVp?oc=5",
+   "source": "WEAR-TV",
+   "published": "2026-12-10T00:34:24+00:00",
+   "summary": "SALUTE TO OUR MILITARY: CPO Edward Blackmon WEAR-TV",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "【回应】国内5nm AI芯片“断供”？大厂回应- 产业链 - 光通信Pro",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HaGs2Zzl5QmowLUltTTdUNi1VUzNPX09peDBPYTBHRnUtbk56RjRjZ1dFV1BXTEI2Y2k1WTByTnFKZFdrSnRrekJRU3hSNFAtd3JjV0Jpcw?oc=5",
+   "source": "光通信Pro",
+   "published": "2026-12-10T00:18:30+00:00",
+   "summary": "【回应】国内5nm AI芯片“断供”？大厂回应- 产业链 光通信Pro",
+   "topics": [
+    "AI",
+    "光互联",
+    "半导体"
+   ]
+  },
+  {
+   "title": "天箭惯性发布硅光陀螺仪和MEMS组合导航系统@中国航展 - 电子工程专辑EE Times China",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xOWpyb01PQ1JxdmhzUlVqLUdvQkh1UVJ3dmJNVlcwbnVaVHhWbWRSWE5SSHVuOXNYWjlUZkZLYlhJdGp6VUZFUlo5QkozRXM3MlMw?oc=5",
+   "source": "电子工程专辑EE Times China",
+   "published": "2026-12-10T00:15:00+00:00",
+   "summary": "天箭惯性发布硅光陀螺仪和MEMS组合导航系统@中国航展 电子工程专辑EE Times China",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "Ouachita Christian, Kentwood meet in Division IV Championship Showdown - GeauxPreps",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbS15cG4xcVZVNkV5Y0toZHdEbVVBZDdmWGZVbjFLR05PRUxWYThlWl85VEFlZlptcE9oUVBaRGx0dGdLNkxSTEh0eFgxcTd5M1hjeGc0cWJybWNkZTBReEV1blZVVFpkeGQ0YjUzM24xU2NUYlM4a1RldDQ5b0ZjMU1EOFdtSGt2V044QnlvTFRoTmJzR2xtZVlEeXNzWk5nOGFzbw?oc=5",
+   "source": "GeauxPreps",
+   "published": "2026-12-10T00:01:57+00:00",
+   "summary": "Ouachita Christian, Kentwood meet in Division IV Championship Showdown GeauxPreps",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "沃格光电发布基于TGV的136寸4K Micro LED显示屏 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pY19XSUJZYjI5cG1XLWowVF9WWXlKZ0k5ZDE5Z21MdTJWcktiVEQ4RlRlRHZhcnNnLVJ5aDd4V3BpRWRtOXpLbkRNYk05a1VjMzJDakd5Z1pqeGNZRDBDeGdYWXZrUnR5bWhZ?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-09T23:38:34+00:00",
+   "summary": "沃格光电发布基于TGV的136寸4K Micro LED显示屏 TradingView",
+   "topics": [
+    "光互联"
+   ]
+  },
+  {
+   "title": "Chiplet Summit 2027 to Spotlight AI Acceleration and Advanced Packaging - TMCnet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakVDVW42Uk5tMEFvT2lFZEl1aDlzV093Z1AzbUFCd2p1NWpJUk5IbElDRzNLa3ROX0w3a3IySHd6NURaUVU5aXl5ZWQ4aDlmWC1Cc3U5RHRrQjVvMU4wSllGUGhuTGdJTHc2VG9iY0h2WTcwX2R6dzJxLVdkRE9xMTRLTW9vbmMyMnV3UnNlMXNUSlBQU1FXR3hjZ0NJZVpoWmtIcGpsRDJaaHpDZ2hZWEdHcDEtRmpkWE4zN3JB?oc=5",
+   "source": "TMCnet",
+   "published": "2026-12-09T23:25:29+00:00",
+   "summary": "Chiplet Summit 2027 to Spotlight AI Acceleration and Advanced Packaging TMCnet",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Nexon America CPO Discusses Launching 'Global MapleStory Classic World' In a New MMORPG Era - But Why Tho?",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkXzMzZkt0V3kxZ3JvM0VKNUZqMkNsMG5rRlNtRVJWSWF2aUM3T1ROQ1haYkhLZDcxdzVlbEZZOGpWUmdaRE1wemdmRE5lYTFRcUVJeEJXMzU5TVJSa3NldlVLWG5sbHVJS2VxMmlKTVRNT2JYMlhXVVgtN2Y?oc=5",
+   "source": "But Why Tho?",
+   "published": "2026-12-09T23:16:06+00:00",
+   "summary": "Nexon America CPO Discusses Launching 'Global MapleStory Classic World' In a New MMORPG Era But Why Tho?",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Relatient Names Ian McDaniel Chief Operating Officer and Mark Privitera Chief Product Officer - HIT Consultant",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2lpQWdTb0hTNDQ4NEViOWY5MjMzUS11SnlmNHdlcWFaZkFlYnlFRDhBaFRqSkJJVTFITU8yR1d6UWFINDRkSjdQNzBURWNCSkhadV9NZmtORUpWTElod0MxOGlnR2JqYkZleDdPNHdPeTUxaWtFNlRZTVpqWUhWMzJCYXEzX0hUb0s3NGNmZC04eE5IMEhFWmlkd0YxSmxkaWxrbHhfQTZ2bjg?oc=5",
+   "source": "HIT Consultant",
+   "published": "2026-12-09T22:02:12+00:00",
+   "summary": "Relatient Names Ian McDaniel Chief Operating Officer and Mark Privitera Chief Product Officer HIT Consultant",
+   "topics": [
+    "CPO/OCS/光模块"
+   ]
+  },
+  {
+   "title": "Hudbay Minerals Inc. (HBM) stock price, news, quote and history - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JWVJQeERmQm11NGd4VWp4VzV0RFFCdEJ4T21xenF1MTlweXJtUjN6M2l2MXp1SUh0UlhySXc5VjhSa2V0d1dnbV93WWJCUmJM?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-09T21:58:40+00:00",
+   "summary": "Hudbay Minerals Inc. (HBM) stock price, news, quote and history Yahoo Finance Singapore",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Relatient Appoints Ian McDaniel as COO and Mark Privitera as CPO - citybiz",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkZBOFh2OHVjbUxZSWdweEt1ZjBNR01uSlllZnZ3ZVhESkFaUENaNU41ME9iWC1MVjBSWHpScGhTZ2RBQm1Gajd6VzRZTUVZWDAzSXJiUVRqeTV5aG5ublhzMjFycERyYlN1NEpQWV9WT0RzakpDaVRGYTVFOTRGT2FNVG5VV2N2MUdNV0h1ekZETU9OS1BnYlJtV2pETGtGYTdDbU9B?oc=5",
+   "source": "citybiz",
+   "published": "2026-12-09T21:20:03+00:00",
+   "summary": "Relatient Appoints Ian McDaniel as COO and Mark Privitera as CPO citybiz",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Oculis (OCS) Reports RSU Vesting By Two Directors - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWk1tRElGVUQweG0xM1loX3E5eDU0WUpSVVRFdTVSUHZaRjQyeXJybzl5UWlNRVYyQ3VsaEpPZTlxV2dSYXdOb0NHS0JzbTNnT3NzNkd5OXZTXzFOM09seW5fOENQNTdRLTJVUHV3SkNzTWtENVQtWWl4M1NNaG5qdFl2aWRtOE5PbHBxNDN3QWNCQzFTc2NqMWVZamhKNVQySjZWc3RmcUhoRmlKWkE?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-09T21:05:00+00:00",
+   "summary": "Oculis (OCS) Reports RSU Vesting By Two Directors TradingView",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Two Oculis directors report vesting of earlier stock awards - StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFYyNmpIOHhqelNtcEJVSnlLa0lZTFFWOUNUVWkyTEFqRVVTZ1pwRWxQMmM3djR6cWxDWGtyQ2RZMi1FX0lVVm12ZlcwSVZVV3RHZFNBdXZlV2JsYnN2V01GNjVXcktINjZETkN4Y3pDLWJkRjZJX0JTX0VqWGVzT3pJLWFLektfdDI2VVpZMzB5UVg3R0lmRy1acThMT1Eyd3FhUTljQ3ZaNzJJbFRkbw?oc=5",
+   "source": "StockTitan",
+   "published": "2026-12-09T21:05:00+00:00",
+   "summary": "Two Oculis directors report vesting of earlier stock awards StockTitan",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "22:59:50【美光大涨8%领涨半导体指数 美光即将解除长达两年的股票回购限制】 - 财联社",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80cU04eS1PS2ZKX2dqM29pdFdvSkVLNHk2R1JsOHpldWQxQ3pXbXFkVFBmTm1KSHpFLVQ3Z2wwb1NST05KUUZUTw?oc=5",
+   "source": "财联社",
+   "published": "2026-12-09T20:42:56+00:00",
+   "summary": "22:59:50【美光大涨8%领涨半导体指数 美光即将解除长达两年的股票回购限制】 财联社",
+   "topics": [
+    "HBM/先进封装",
+    "半导体"
+   ]
+  },
+  {
+   "title": "1435%溢价买4880万营收 光模块缺芯叙事漏算了验证账 - 同花顺财经",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UZlNlMTFpRDkwNXIzNTZET1VXcV8wWnJQaVZicGhUQnd3OGNLSk1acUlzUkpCbFFiMnI0UXJzSWVnNlBueTBCX2d5b2lQRFJFT25ySzlVdUxObUp4R05uNQ?oc=5",
+   "source": "同花顺财经",
+   "published": "2026-12-09T20:25:08+00:00",
+   "summary": "1435%溢价买4880万营收 光模块缺芯叙事漏算了验证账 同花顺财经",
+   "topics": [
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "JPMorgan: HBM pricing momentum persists; assumption for average HBM price growth rate in 2027 raised from 54% to 96%. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmlicDgwbmo3ZldnTi16QzZ3bVBQa0ZRUmJPSUxpaDd1RFdsRG5LZDA2YV9FVjhFdlEyR3RIMTE0LTU4S2doYW1kcE9QSUVIRXU0QmRTWWRIeU5ONkgxVWJIbVZYNUk4M3pzQ29XOEJ5ZDNzR2tjQ200bmtTS283THdUaXRneHRycHJ2QU1BV2VsVDBiRWtmUHRQT29WdFF5VVZMcW15bGE0WHhESUdTQ3k4cUU?oc=5",
+   "source": "富途牛牛",
+   "published": "2026-12-09T19:40:00+00:00",
+   "summary": "JPMorgan: HBM pricing momentum persists; assumption for average HBM price growth rate in 2027 raised from 54% to 96%. 富途牛牛",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Micron Stock: Is the 2028 Memory Outlook Too Bearish? - Medium",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGp1SS1qam00U2lVYU5hQ1N1d3RlQ2pwV3dpMEJxbXJGTGZYZk5DR09EcWhBZEliR2ZiMGhURFVuSDRwb2w0dFVrQm1PdWltLUo2ZUlvMUpnTjJTX0h1N2p0RXg3MEg1OTkzb01tdE1NMEkxNEZCb0V4eGtiLXBobjZqbTIxNkFpNDBwNTNXOGpjVTdvdExzZkdkdw?oc=5",
+   "source": "Medium",
+   "published": "2026-12-09T19:31:42+00:00",
+   "summary": "Micron Stock: Is the 2028 Memory Outlook Too Bearish? Medium",
+   "topics": [
+    "HBM/先进封装"
+   ]
+  },
+  {
+   "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ0NGd2xYR0N6dWxiQ055ejhUcGQ2emdtaWxaTk5OZ2NiN2FTV0huRVgydnRzOUIwNmVuc3dnMXdEODdXT09ES0JKZE5RelFqaTItMnpMMldKNktya2p1ZVBoQkhUOWYyMzVDaEh1RzVjTVluUGg1Q0F2dF9UT3dnU244RG5ZeEp0RVd1emRrU3FEdS1rVWhRWFREM2I5d2JuODZRcV9QYnAzMU5HUVUwNE9XWFJCQ3NDczQtbTl6OWd0U1BXZEhPNnM3OGhTRnpIZHAwbVFxdk1VQ2NOUGR2ZzRPd0c?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-09T19:12:27+00:00",
+   "summary": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies TradingView",
+   "topics": [
+    "AI",
+    "CPO/OCS/光模块",
+    "光互联"
+   ]
+  },
+  {
+   "title": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger! - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmJUMHYyVzFybUFFN0RwbmNQYVV6RVkzVkFWNTVHanVJZFlyUDcxMlFiWHhvLVdLTGhxY1lEdUpSdUY0bmtZTTJ1ejEwMWQ1Ykd6Rk9RZHA3bmtuZmJxdzVZdGZ3dmFKcEhwZ3FydVVCaUxVQmVzdDNzTWgtWmRDeVFOS0Z2WnY4akpCNHRPRXI0YVhJbjkySWNZNm80a1hLal9HazNENEdQdlVFQjMxaUVIMGpnT1J6OERoTA?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-09T19:00:00+00:00",
+   "summary": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger! TradingView",
+   "topics": [
+    "AI",
+    "HBM/先进封装"
    ]
   },
   {
@@ -163,280 +1890,52 @@
    ]
   },
   {
-   "title": "Should You Buy Anthropic Stock Now, Or Wait? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3doTEFfVExLdVZOUHlOalFSSTEyNnhIRFU3UTM1eTZaZ3dobUJVWi1mdk55bzNzZHpBNUZ6SnlnVEI3T196QmtnbWRwT2kyUGlNMkxvbHhhWmtrYVBEdFNOZzZKOFlhZTBSR2lCZS1lMFZKVVFOSEdXM28wVFgtcWdHYmxXMlNkbXBydWpELVBDNXk2bG1fWEIyNzBoWW8xSEthSw?oc=5",
-   "source": "Trefis",
-   "published": "2026-12-09T18:33:58+00:00",
-   "summary": "Should You Buy Anthropic Stock Now, Or Wait? Trefis",
+   "title": "EMIB之父揭「先进封装」五大突围 吁产业制定未来15年Roadmap - DIGITIMES",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVlpZWYyTTNXU2pTcXNac1VOZGV2SlFjeUUyZ1o1OE51ckppQmNON09OVW5NWTY3NEtTVDg2a1EweDkxeHpzVWNuRExEVTVMOHJTaW5OeHJVTlJtS2Vud0VEWnpNaDV2Q3VBUXpNRlVkZE0yWkc2TXZzODhDWlktMVpVeUhlbkVaRHl3b2Q5Q1lNaHlQc2tlaS1VLVVDUEQ0M3F0SUdrOA?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-12-09T18:30:00+00:00",
+   "summary": "EMIB之父揭「先进封装」五大突围 吁产业制定未来15年Roadmap DIGITIMES",
    "topics": [
-    "AI"
+    "HBM/先进封装"
    ]
   },
   {
-   "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
-   "link": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
-   "source": "The Register",
-   "published": "2026-12-09T18:32:00+00:00",
-   "summary": "Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft",
+   "title": "What Oculis's Cash Pile and Year-End Dry Eye Readout Could Mean for Its Pipeline (NASDAQ:OCS) - kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVdfM3l4V1VtTTROdS1pQTZwTGk3MFlxWGRyQ3FNUlh0WU5KVllXVGVLT1EtZlAycFlFNlZyVVcxM3RVMHBlZEpnREhHTEVzTFZ2bjFIRF9hSTdiWTdRVkZMX1BsSW00blZUZ1cwX3NaNzFLNHJIVTVHMW8zaHJob0dpZE5qbHBFLWQ1aTY2N21OcE1zWGFoMTFnNVBxX3V2aXp4QW9lbHZOUTNGTTFLUXlPRlN2Umk0dGFrWVBhS2FEalU?oc=5",
+   "source": "kalkine.com",
+   "published": "2026-12-09T18:27:00+00:00",
+   "summary": "What Oculis's Cash Pile and Year-End Dry Eye Readout Could Mean for Its Pipeline (NASDAQ:OCS) kalkine.com",
    "topics": [
-    "AI"
+    "CPO/OCS/光模块",
+    "光互联"
    ]
   },
   {
-   "title": "Rivian CEO explains new vehicle AI integrations with OpenAI and Anthropic - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdmk2RXljaWRzR3JtLUI2RXdPeHZNU3BIckVkSW9NbmJQcTJ2d0V2YUQ2UlJKYmhnOS0zc0JMcW9yOTJZWnBVaEdZOV9FdjFzNEtnT3pLQ0NxRktVcWFLWHZiOFdKbGRwb3VhU3B0dXAyTmZjV2NHcEpHcHE5eS1PNWswT3gyRlMtX1VZUDNmM1hIckRCUk9XbTdaWFVlR055VXZyMG1XVVNTTzVEdnFoa1Z5NkFKSGc?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-09T18:26:50+00:00",
-   "summary": "Rivian CEO explains new vehicle AI integrations with OpenAI and Anthropic CNBC",
+   "title": "光莆股份(300632.SZ)：公司正在积极探索2.5D/3D封装技术在光电集成共封技术中的应用延伸 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UWl8zd2NLTVR6OVZ2Z2hpLUFTSjlwWWJab2tMaHdya1FJbVlySmQ5QjBhVm5ONjJCakFjVm5hMnFvOUNLbjF3YndwVEhFZmFWTXZnZkJMbWQzRlZpcEhXMWJQd0tiWEVGZ2c?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-09T17:55:13+00:00",
+   "summary": "光莆股份(300632.SZ)：公司正在积极探索2.5D/3D封装技术在光电集成共封技术中的应用延伸 TradingView",
    "topics": [
-    "AI"
+    "HBM/先进封装"
    ]
   },
   {
-   "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-09T18:25:31+00:00",
-   "summary": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet The New York Times",
+   "title": "多空辩论更新：英唐智控并购标的半年净利2247.21万元，OCS放量待验证 - 证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwVGFKbG1jLTU5LXllTERNY2Ffd2NFbmQzbkFTZ1VpdUtRaFhtWFZVRHl0NmJucmVmV2ZPZ3VpalNwblp3bllFVEpzVGxtXzNha0VoVkJoSWE3SmNUUmRRT25R?oc=5",
+   "source": "证券之星",
+   "published": "2026-12-09T17:23:45+00:00",
+   "summary": "多空辩论更新：英唐智控并购标的半年净利2247.21万元，OCS放量待验证 证券之星",
    "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console - Google Workspace Updates",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLUJaU3Ntbll1YmdxYVRabFBKc2NLaU1temVjU0x2NExDSlJOVkt0LXdwV1ljVUZjTjdGd1U4eXlUbm04bnRYc0d4YmdNN093UlMybXp0b1NlMkZBRUV6Rl9GYVlXeTh2bEFfdnM2VUl4VnpZRjNVS19CMHdGSkxnd1AxR1loVkpRMG9kZG5VNmVjbldiT21xLU5LLWw1MlhxVFptVHJzOXgtb213WnlyNHB4ZWF3Ry1HUmJKRHFTUHptXy1yNGlvSTJITWRvYkFqejgxZ3JsNzJDV2dN?oc=5",
-   "source": "Google Workspace Updates",
-   "published": "2026-12-09T18:22:30+00:00",
-   "summary": "View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console Google Workspace Updates",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs - The Verge",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmo3aTkxN1ZHQjhPOE5Wb3VyM1FSMDcyb3ZjZ2JPNmNoV3B5al9lX0hrS0MxVDNwUlVRV2VlYU5sbFlUOEJYQUhZYVdvN3p0VjNuNFBLR1FBb3Z4TGJmN29YVFZHZ3Q5dGpOa2ZSRXVQdXJaNV9pVEFBWFphR2R3NGlIaXlNcWhJWEJGaHc3NThvLWctMktmZ0s3UQ?oc=5",
-   "source": "The Verge",
-   "published": "2026-12-09T18:15:00+00:00",
-   "summary": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs The Verge",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates - The Decoder",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTZ2bjNRWS1OZ09XYkxPREdaYW1uU1ByUXl4MDRUaGt6RmVCcWNtMGU3TXotZF9MYXJCdXdkc0V2dDFIUmdZTXdXRHJtUWkwMk1tVXZnRGhOTEJZd1JuMWpDQVc1OWR0NktieV82cXlvQjFqRVZwR05OV0F5NkFVZ2lYQXYwbnVIYmN0QWtkaE1LamhGMXlwN2s3aEpyalJQMWl4TU4weW4xMjZOclNKdHpIT1ZacnQ1blRfN1EwUTk?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-09T17:59:47+00:00",
-   "summary": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates The Decoder",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "NHN Cloud 因 Nvidia GPU 驱动漏洞被攻破,600万 PAYCO 用户数据暴露 - Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlJSTTJOSFV3Zmw5eWJRVG9SZUJFRUdlbFZtN01YWHNjWFFnVjhieWRlLW5RV1NLdXRzTmpsXzdhaGR3RElyZTVLVnNyTUJZS2JNdjROSjZMRnNqV3ZDODdvQklJVnZ5dHFRdTFVSmZjOXV2cDk2MEtlVWhtMG1ScTRwTW9zY2FZeE40ME80RG1SLTQ0?oc=5",
-   "source": "Pasquale Pillitteri",
-   "published": "2026-12-09T17:59:40+00:00",
-   "summary": "NHN Cloud 因 Nvidia GPU 驱动漏洞被攻破,600万 PAYCO 用户数据暴露 Pasquale Pillitteri",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-   "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
-   "source": "The Register",
-   "published": "2026-12-09T17:59:00+00:00",
-   "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0w5c1dnd3J5MlUyX3BHQmZEdmZ6ZWxwRmZSSWxON3ZCMU50dDUzUjFuc0tPSU4tV1UzWWhMa2QxSnJwWlBNZTdTTjhtdXctWWx5V1VlSWdDY0FQVlJRTzVudlBaNXB3OGplcmZNZk5pa0VLSkxzQlAwdXFLMjJYRjRqTm50OGJWR1FLQzNFZko?oc=5",
-   "source": "Business Insider",
-   "published": "2026-12-09T17:58:00+00:00",
-   "summary": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban Business Insider",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T17:50:19+00:00",
-   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T17:47:47+00:00",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
-   "link": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
-   "source": "Tom's Hardware",
-   "published": "2026-12-09T17:41:23+00:00",
-   "summary": "Kodak is bringing back microfilm for long-term records preservation in the face of AI cyberattacks.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Windows暴雷，微软急发补丁！OpenAI挖出潜伏十余年极危漏洞 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVIxM3l1bzJqU1VGVmVPNUdiaVYtazVYdGRyUHNjV1BEQ0UzNTNnTEpRVVNKQzhFZF9NLUhrVEt3YmNPNFNHQlRyTElwMHhzRWRPOUxQcllFQjJJWU1oMjFzOUVHOHpFbTktRDN3cW1ER0ZnLUZYZnJYSlMxUWNDV1d6ejh0WVJGVWJlUQ?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T17:35:06+00:00",
-   "summary": "Windows暴雷，微软急发补丁！OpenAI挖出潜伏十余年极危漏洞 Sohu",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Anthropic 为 Claude Enterprise 新增 Microsoft Purview 标签拦截功能 - Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXlKTlZkUy0wVnZaQ0JWOVNnSTdOaENfZ3FZSFZ4eDJRMzJodFprRzVRR2F0WlphQ2RxYllrNHc5QzhXNVQ1NmRFdzFpY09xa1B0bGpETFphYzRrU2djc3VWOGVvZmVNVEV0eGpSTnpIc1FVdnlEbEhXdS1XWEhxTXNNeWI4NWVMNVdtLXBpYnE1VlJOZFdNMjdwZnk?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-09T17:33:04+00:00",
-   "summary": "Anthropic 为 Claude Enterprise 新增 Microsoft Purview 标签拦截功能 Unite.AI",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-   "source": "The Register",
-   "published": "2026-12-09T17:18:49+00:00",
-   "summary": "EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers - The Decoder",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSi1qaTZYN3dhMlpMdkNuVnV1bktTV29CbVpDSjdKY3h2emNIVDcwbVVSNmtOS2NpMU1oNGtYNzVXaHJxZVBWaWxydE9XeDJoRDZXSUVKQ2RkYlEwTDVINlFEY0xLSGItcUoxODk5TzgyZ1c2dndkdG54N3JXSUNsX1dGM0JsYUpST01ZYk1oV3JHLUU?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-09T17:17:03+00:00",
-   "summary": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers The Decoder",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "一枚芯片落地的背后，藏着多少家企业的生死博弈？|芯片|半导体|产业链_新浪新闻 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWFVCY1BuMi1PTHk3LUo5V3RETkpsbThoM0t6Mm5CSEEtZDVIcW9odFdGamVNa1p6LXhLczNDNVI5aEtadWg0V3R2Q3dIeHNmc0t3OFlleGR4aGpab29jdW9NWQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T17:15:00+00:00",
-   "summary": "一枚芯片落地的背后，藏着多少家企业的生死博弈？|芯片|半导体|产业链_新浪新闻 新浪网",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "Anthropic’s New Claude Safeguards Explained: What Will They Change - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFh4aklXZkhNUm8yaUtKNDdqM1hKWkFSeWQxZFdlQnVGN3JqZHItLVYtbjdGNEh3VW96cHJhSGx3TkpPNHBZMkhiaFVTdEVabURzRVItSHRRXy1RMUdYQWxDUkVLNS1TZVV3VWlOY21rakRTbU5tSUVheUpXSVE0NVhRR1lBT2ZFNDJOenN0OVRrUUJOd0lKdWdVbmp0YUE?oc=5",
-   "source": "Newsweek",
-   "published": "2026-12-09T17:12:00+00:00",
-   "summary": "Anthropic’s New Claude Safeguards Explained: What Will They Change Newsweek",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "SurveyMonkey Brings Human Feedback into Google Gemini - Demand Gen Report",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWNFWF9PZ2lrTlU5cGFNVHBsNHlVX3ltWVBWbVFSamtZVGI2SXdGd0REVFdwaDU2ekloc0NmLThHNWtjQlMwbld5am85dDR4aTZKekZFeS1rTXF2UkJmOS00aHlXRTc5c3JUOGQyNDVGekI5ZlNvSTZ5OW5keXI1QTloZzZaOThpOHVoVXhXOHNISVRkcGVCTERVa3lpT1RBY2NUWXpyZk1KTGZfd3NaZFdqMFAyeXhP?oc=5",
-   "source": "Demand Gen Report",
-   "published": "2026-12-09T17:03:17+00:00",
-   "summary": "SurveyMonkey Brings Human Feedback into Google Gemini Demand Gen Report",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEdsbExtT1dtS1cwRFBvbWxGTmhBekt0TEE0TUJsQ2NtZ24tenBLVVdUeHpfSURTRW5uczBDTUU2bGkxNkI3NC1ob0cwQnZCVUx3aURyUnk1bmlGMkppOUlvU2RlSUdoeDc1aXRMVmZIMkdseHlqU3RZa0ZvV0ZWVm1KcHdxY0tWM0lOMkhhOXhNSkZvWDlsNA?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-09T17:00:43+00:00",
-   "summary": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs Yahoo Finance",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T17:00:00+00:00",
-   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Anthropic于十月发现了加密漏洞，比特币全季仅小幅下跌且未出现反弹，未平仓合约持续攀升，ETF资金流出60亿美元，... - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ2dvRDJmZ2RtQmNsaC1sOFVpRllBYVp2Z2F6VTNoQldGMlVmaXBqdEhFXy1yb3FwNmlfaTdNOTdoT0JVc3ZJTThEQU5meFgxcnhyWTFlSC1Vek0wYlVad2Rlb0NfbWg5MnZsUDFZZjUtXzFDOU9TSi0wREJFSkFSdC1BNHQxX1c1TFByV1RBOTNtMGJ1ZndDU2lXTmVTS2poeHNfVjJZaURKTlkxU3lUZFN5c1BBTmRkUTJsbEtTUXFIYmNrQ2xMU1NMTlh6RG94c0RJNQ?oc=5",
-   "source": "Moomoo",
-   "published": "2026-12-09T16:57:01+00:00",
-   "summary": "Anthropic于十月发现了加密漏洞，比特币全季仅小幅下跌且未出现反弹，未平仓合约持续攀升，ETF资金流出60亿美元，... Moomoo",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "OpenAI 将为 Axios Local 新增的 14 个市场提供启动资金 - Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjRrU3ZzWW15bXJubWl2X1R2dG1lNksxYklkU05vQlR4VVg4ZHREWERyTW9Yd3F5czdVV2pqWWpiajdCQTFkaGpYY09wY0l5WEFHR1pkQ3N0VzJfeE9xb0c3aUpTV2xfdGs0bGx6WjZiUFFMZjhXUEh6aktjSHA0S0tWSDVrdlhWUHF5d2o4LTJhSl92Q2c?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-09T16:56:02+00:00",
-   "summary": "OpenAI 将为 Axios Local 新增的 14 个市场提供启动资金 Unite.AI",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "ChatGPT & Gemini beat social media in 2026's free iPhone app rankings - AppleInsider",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2tudk85ZmQ5ODFxX1Z1UVJtQ2VFYUg4cUYyMHBZT3JqdHJiZ3pnTU1hZEFydlVtTUN3TUZ1N2RPNXIxM2Q1LVlkU2pZR0VKakZqNTllZGpuRE9kZnlUdWFOTmFfdU1EWFZDcjBEYnc3dklOREZWSWpUNFZycU0wYnpqTGE3bE9vOWVyVGRRYkFOTnhtUHNHYTlJd3JpN2l2bV9oc0l4dUlIcDFJX3c?oc=5",
-   "source": "AppleInsider",
-   "published": "2026-12-09T16:56:00+00:00",
-   "summary": "ChatGPT & Gemini beat social media in 2026's free iPhone app rankings AppleInsider",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "AI appetite pushes colocation revenue past $20B a quarter",
-   "link": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
-   "source": "The Register",
-   "published": "2026-12-09T16:45:00+00:00",
-   "summary": "Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-   "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T16:44:28+00:00",
-   "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-   "topics": [
-    "AI"
+    "CPO/OCS/光模块",
+    "光互联"
    ]
   },
   {
    "title": "AOPA announces 2027 board of directors - HME News",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zZXR6QWM4LTYwN3VqWVFtb09EOWtCc0xiV3FqVUt4WnA5bGc3OTRtekVLQ291Y3JUR1hvRmtLNzRVS0E3a1hVNmNJaWJFc3ZqOXVCSThoT0JTMkExZDRnTzE1TzQ5OTgwaWQ2Mi05OFpacVZFLXdqZnlB?oc=5",
    "source": "HME News",
-   "published": "2026-12-09T16:40:04+00:00",
+   "published": "2026-12-09T16:44:15+00:00",
    "summary": "AOPA announces 2027 board of directors HME News",
    "topics": [
     "CPO/OCS/光模块"
@@ -453,26 +1952,6 @@
    ]
   },
   {
-   "title": "台积电暂停供货，为何车企说智驾不受影响？|台积电|BIS|三星|蔚来|小鹏|理想|CCATS|汽车智驾_新浪新闻 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tNGxZNWJYNXpmZ0tCX0RqSkw0RGN5S1JBZXUzdDV4ZXIySEFfcVBsT2I4dXNGWGN0UWxZTmw0S0pJU1VqcE5jRHFTYXNvaFN6WWVOLUJNWURWUGlteUhOOVhENA?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T16:06:00+00:00",
-   "summary": "台积电暂停供货，为何车企说智驾不受影响？|台积电|BIS|三星|蔚来|小鹏|理想|CCATS|汽车智驾_新浪新闻 新浪网",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "熔融石英光学陶瓷粉末市场展望2035：半导体光刻与先进光学驱动增长 - 新闻和统计 - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQThHTU5oaTJxd0ktbFBWOTY4al9WTHp4TFRoY1hFd3RYTFlsTWRsc3pKT2cxSHRRM2xfM1RtM3I2TG1mM21EV201dXc0NEFnX3JfYzNRQUxFancxcTZfbHJBWW1FNnhyckE0SWliam5BWkRBN2x6TVlmWm1iN0thTUotNWJDaC1PTmNEVW1YcFBYbVU4UE5DalRzMllQSXRnY2tYSEdJR0gwdG5ORkFyNFdqTUNiZ2ZrQXJoV0ZpSjVRT25kbkFiTTdLS3hzTW0zdDg1azNZWmZvbVFxcXJ3ZTNxU3hKc3ZneVhZbG5JSnpsbkZ4UC1DSDR3?oc=5",
-   "source": "IndexBox",
-   "published": "2026-12-09T15:51:19+00:00",
-   "summary": "熔融石英光学陶瓷粉末市场展望2035：半导体光刻与先进光学驱动增长 - 新闻和统计 IndexBox",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
    "title": "AAOI: Hyperscaler commitments drive expansion, while automated U.S. production and CPO/NPO broaden growth - TradingView",
    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObzlWVTBxQ0ZTdGk0c2JlTVpRUFFnOXJUSFg5eEpuR1ViZnBpUDV6ODN5Mzh3RUtxWXJzdVpXeHZmTG41NFpFdkQ1d1JoM2EyUDlxOXp4MXlGcmN6dnZwMDExYndoblpSVi05OXlFQS16NVlNNEZsMi03TGx2Y0FheDVWX1BlMkxYbXJET3RZWkM3d0JBVXB4Sm5lVFJCNWlrWUZkYlFVdDBQbTN3clVXRk5VWFp4WE13c01xSl9HUG4ycDNrZ2tEUEZNUTBadGJ2dHNfdXFvN0Z5dGdSTy10S29LX3lyakt3ZE91djVWdEFVa0RUalFrRzBzTkNaS3Npb2NSVXNLYjFPdTIydHA5VkFUR3dDTV81?oc=5",
    "source": "TradingView",
@@ -481,28 +1960,6 @@
    "topics": [
     "CPO/OCS/光模块",
     "光互联"
-   ]
-  },
-  {
-   "title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
-   "link": "https://www.ithome.com/1/039/547.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T15:42:16+00:00",
-   "summary": "IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。iQOO 官方随后发文，宣布 iQOO 16 与 iQOO Pad Ultra 将独家首发支持这一特性。Lumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。iQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。据 iQOO 介绍，Q4",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "光模块+光芯片+高端PCB！公司1.6T光模块四季度起批量出货丨公告跟踪 - 手机网易网",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zQUJnQ2hVVDBlRlJmeXVtY1JpRVlzODFTS3MtdjRRU2FpN1Y0OEFBYXhmY0FoRUZ2S0x0NWQ4amlORmdzQzdGeDhRUkplWV8yQ2RvOXE3aXJTQjA1Y3h1WHpn?oc=5",
-   "source": "手机网易网",
-   "published": "2026-12-09T15:36:40+00:00",
-   "summary": "光模块+光芯片+高端PCB！公司1.6T光模块四季度起批量出货丨公告跟踪 手机网易网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
    ]
   },
   {
@@ -529,1618 +1986,13 @@
    ]
   },
   {
-   "title": "天准科技(688003.SH)：公司为800G、1.6T等光模块提供精密量检测装备 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNW85WlMzdFV4b3RIM3NXdmVkWVFwX1lBRUJpMkhWcUJaYmRFSjVSdlphcEhRQWk2U1ZXM3BHd3dnckpZa3pJRGVnT3oyT2JIZURKRDctT2VjQlJubUxjYlJ4NWFFOHVVbGc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T15:18:25+00:00",
-   "summary": "天准科技(688003.SH)：公司为800G、1.6T等光模块提供精密量检测装备 TradingView",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Achill CPO file to become publicly available from tomorrow - Midwest Radio",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQajlvLTRrSTFrWW0wRDJac3Q0Z3k3RldudUZ6OE1xTmRQRUpzMkctdFlROHZWT2xrZTZjOFVTWDlWZUNYYU5CRTA3VDA3a3FnUThYREM0elZkemZUQjgzdEpBUDlHYjl4VTFoM09vbG1Mc1BfRnMyN2tsQm9KUDdBbWNKMm9xeTN6dUhPT1BSczJqbm5fUjJZ?oc=5",
-   "source": "Midwest Radio",
-   "published": "2026-12-09T15:13:01+00:00",
-   "summary": "Achill CPO file to become publicly available from tomorrow Midwest Radio",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "TrendForce：2025 年全球零售 SSD 出货量同比下降 19%",
-   "link": "https://www.ithome.com/1/039/543.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T15:12:14+00:00",
-   "summary": "IT之家 12 月 9 日消息，据 TrendForce 最新发布产业研究报告，2025 年全球零售客户端固态硬盘（SSD）出货量下滑，AI 服务器与数据中心基础设施需求激增，挤占 NAND Flash 厂商原本面向消费级产品的供应，推高模组厂商采购成本。TrendForce 表示，2025 年 PC OEM 预装 SSD 需求及消费者换机需求双双走弱，进一步压缩零售 DIY 升级的空间。2025 年全球零售 SSD 出货量同比下降 19%。厂商方面，金士顿 2025 年以 36.7% 市场份额保持领先地位，凭借其雄厚的采购能力、充足的库存以及广泛的全球分销网络，展现强劲抗压能力。排名第二的威",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "Mayo CPO file to be made available for public inspection - The Mayo News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjVsSjZfTUI5ckQ2R2JQd3F1U2c1UXVIaUJFNk1JQmpLYzVPdHcyd01RQXVGcFpSOV8zMTVTUFJyc2txSUpMdmRhRzZ1aFJxdmloU19jcGpKX2lEVEpPNndDN0xwYml0UXdIVHdHMzBna0V2V3BkVG1kTUExc0g3Q0E3V3p5LTdMMXc?oc=5",
-   "source": "The Mayo News",
-   "published": "2026-12-09T15:00:00+00:00",
-   "summary": "Mayo CPO file to be made available for public inspection The Mayo News",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Hudbay Minerals Inc. (HBM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dm5mTV9uTlhCbzNvSHBYdENWWi16Q2JoYVl6ZWNIYnNVUWI1cnF2dW02S2dNcFVmb3B3ZjI5dFpuSmhPd2VyTjB2VnZQQ3Rw?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-09T14:58:47+00:00",
-   "summary": "Hudbay Minerals Inc. (HBM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席 - InfoQ.cn",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZmhzbzR2S1VJZWVNRlROLWZ3SzlSVVpsek9tSVFZbDNDY0JQdWh6NEo0eVg2a2poNmRDVTVrc0pWOHFPODlXVnVfWEJUTUljUVdxWUoyWnB2OE1wWEE?oc=5",
-   "source": "InfoQ.cn",
-   "published": "2026-12-09T14:56:39+00:00",
-   "summary": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席 InfoQ.cn",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "美光大涨7%，有分析称其未来一年或回购15%市值！AI芯片股受带动普遍走高 港美股资讯 - 华盛通",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YY25zRUNzWUV3YmQ2OE5SaWlCV2lZcHZVa2J4QkV0eDdSZ0gtbF9kUUxSRUluaUkwQmdBWUpldXVTLTVlbjdJNGYxMEZFa1pMZVNrRW11WGJxVzF3T2xldmVn?oc=5",
-   "source": "华盛通",
-   "published": "2026-12-09T14:53:00+00:00",
-   "summary": "美光大涨7%，有分析称其未来一年或回购15%市值！AI芯片股受带动普遍走高 港美股资讯 华盛通",
-   "topics": [
-    "AI",
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "内存价格持续上涨，英特尔预测 2027 年 PC 市场消费量下降 10%",
-   "link": "https://www.ithome.com/1/039/539.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T14:52:08+00:00",
-   "summary": "IT之家 12 月 9 日消息，当地时间 12 月 8 日英特尔全球财务与投资者关系副总裁约翰・皮策（John Pitzer）在富国银行技术、媒体与电信行业会议上表示，持续上涨的内存价格是 PC 市场疲软的重要原因，英特尔目前也看不到内存价格压力短期内缓解的迹象。英特尔预计，2027 年全球 PC 市场消费量将同比下降约 10%，继 2026 年下降约 12% 后，连续两年出现两位数下滑。皮策认为，2026 年和 2027 年可能成为 PC 市场表现最差的连续两年。由于内存价格上涨，消费者购买新电脑以及升级旧设备的成本进一步增加，市场需求因此受到抑制。英特尔还预计，2027 年上半年 PC 出",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "智启“芯”途，洞见新局国际集成电路展览会暨研讨会（IIC Shenzhen 2026）盛大开幕“全球电子成就奖”隆重揭晓 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8td3g1TlRFMk1oVzdNWWw1V1owSlkwcnB1S3VpdnBQbGtESmNmdmtYYUNqb29vZTRvTmpyWWlTa2FTdm1NbnVJb3lQdl9hNGhITkhNemtoRm9iY1Nn?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T14:50:02+00:00",
-   "summary": "智启“芯”途，洞见新局国际集成电路展览会暨研讨会（IIC Shenzhen 2026）盛大开幕“全球电子成就奖”隆重揭晓 电子工程专辑EE Times China",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "Nothing Phone (3) 手机新增隔空投送支持，可与苹果 iPhone 等设备互传文件",
-   "link": "https://www.ithome.com/1/039/536.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T14:48:22+00:00",
-   "summary": "IT之家 12 月 9 日消息，Nothing 近日在官方社区确认，Nothing Phone (3) 手机现已获得隔空投送互联功能，软件更新计划从今天（12 月 9 日）开始陆续推送。IT之家了解到，Nothing Phone (3) 如今可以和苹果 iPhone、iPad 和 Mac 双向传输文件，无需任何第三方应用程序。只要接收文件的苹果设备将隔空投送权限设置为“所有人，10 分钟”，用户就可以直接通过安卓系统的 Quick Share 分享照片、视频和其他文件。遗憾的是，目前只有 Phone 3 能够获得这项升级。Nothing 表示，这么做的原因是只有部分芯片支持，如果未来有更多芯片",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "威胜信息(688100.SH)：目前已推出10G-1.6T数据中心场景主流光模块样机 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtdGxHOFFQZG5yZUVRSkViZU5QMGhPcGN2YVJKSFVaRmlfc0hjaEtJVnVTMS13bmFOOXROdzJ3SlY3UUJON290N0picjYyQmVsTHI4Z0tFNE12ZmNLRnQ2TTVxZ25XY292WGV3?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T14:47:57+00:00",
-   "summary": "威胜信息(688100.SH)：目前已推出10G-1.6T数据中心场景主流光模块样机 TradingView",
-   "topics": [
-    "CPO/OCS/光模块",
-    "GPU/算力集群",
-    "光互联"
-   ]
-  },
-  {
-   "title": "FORM: HBM, advanced packaging and new compute programs support growth targets through 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN25tTFRrbDhJUkNFSU1lUFZrYTM2Yl9vMzJ1UjRZMDlYcUk5Mmo5YnhBOW1MWEZUandmY0dSaElsVUd5dzhRTzVVVEhvZTduYmdVSHlCYmJUdlFnRHpTVy0yN0w0cE5Sc25ZX3lBRERza3BmOTY1ZWNUcUZoR0ZXLVdnR204Z0o3UG1wZDAzQUxFaFBTaUFHT2h4ZTJxU0xZOHRnVzh5YzdDd2tmUFpFVUNSMGx1WWFSN1FGRG4wdzBVSFFuNU0wMl9fbXR3Z2JMTlYzZkdicGdTUWQzS3JpQThxMG9mM0gxRVRqQVh4clJ0bVBObHJYa3dweGxlQ1gxNnRrQVVR?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T14:45:20+00:00",
-   "summary": "FORM: HBM, advanced packaging and new compute programs support growth targets through 2027 TradingView",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "OE Solutions Develops High-Power Lasers for CPO - THE ELEC, Korea Electronics Industry Media",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uUVlCQVR3eUFiYlNVZTZJb1F0SktRbmFKUjBTRFJQbG5waHVKZDk4SE9VX3RQQUgta0dpaGZtaEFjUlo1TG13VFI1dVhUSjg4cFE1VGo3WG5UdDE4Y2h1WlVRVmJBZGs?oc=5",
-   "source": "THE ELEC, Korea Electronics Industry Media",
-   "published": "2026-12-09T14:44:11+00:00",
-   "summary": "OE Solutions Develops High-Power Lasers for CPO THE ELEC, Korea Electronics Industry Media",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Particle Control Is Biggest Hurdle for HBM Hybrid Bonding - THE ELEC, Korea Electronics Industry Media",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iTmI5ZDd2VThoQ0dhamJ1Umk3VmhNc1ZxVHJ1ek9YdDBxSFc5YWMxdlA3SEJTMDduc196UnJENDdoVVVja2lwQ3hZcEdGb3Z4Sm9nQ2FzM2JKZEIxUkVBYWg3bURNb0E?oc=5",
-   "source": "THE ELEC, Korea Electronics Industry Media",
-   "published": "2026-12-09T14:44:11+00:00",
-   "summary": "Particle Control Is Biggest Hurdle for HBM Hybrid Bonding THE ELEC, Korea Electronics Industry Media",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "台積電是台灣矽盾？張忠謀：我不這麼認為 - 世界新聞網",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenEyaU1Gek93LUFhVUtKOF9LT1g2ZlNTRW5fZUhZWnVOSkVCT0YtNmw4enlUdGoyLVFLbV83TktIMllHXzF3Z1VPNURXeE9KeFRyWEhuOUlGd1BYeWNiVzMtRmNfdlB6YkpnblVoN19VX0NwS2d0djRNRXhibnZWd3BLdkRmd9IBZ0FVX3lxTE1wdktKZ1V1eENRUXJGVzQ5b0IzeGhlNFp0NkExWFFvN2V4c0pZYWtNUWwyV3M0Wm5OZ1lzZXQ5eVBYalctSGhPU1cyZWJORGxwMlRsZDVGSkFKemNIa3RWN1hheWFBTk0?oc=5",
-   "source": "世界新聞網",
-   "published": "2026-12-09T14:41:43+00:00",
-   "summary": "台積電是台灣矽盾？張忠謀：我不這麼認為 世界新聞網",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的分类认证，生产及供应链一切正常 - 东方财富网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4RDJoWlEzV3c1T291YlpudWpIZE1Sb1dqN184c213elhQbjNScHlwU1V3cTNsMWdNVlVpbHJoWllKT3V0XzBSLXhPVjBkUFNDMnZVTDJrNU9vd0dYX2UzcS12TQ?oc=5",
-   "source": "东方财富网",
-   "published": "2026-12-09T14:35:27+00:00",
-   "summary": "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的分类认证，生产及供应链一切正常 东方财富网",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "光模块“卖铲人”首日大涨373%！网上一签浮盈超18万，苏银理财罕见亮相 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCUHFRQ1dSeDlhRDFJOXpyU0pfNS01MnZRa0gxTThJaUZfaWNhVHg4ME9DVE14VDRENUNQUlJtdU9ZV2pPZy13T3FWRmpfV0RHMFNrZlVoX0tSZlgtRW9BanhNMEMwaDlILTFYTFVwTVY0UQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T14:32:18+00:00",
-   "summary": "光模块“卖铲人”首日大涨373%！网上一签浮盈超18万，苏银理财罕见亮相 新浪网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "图灵芯片走向对外供货，小鹏回应供应链关切 - 全天候科技",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84bm9Gb29Ed25nTHl1aWRqVHVTMk1Oc1R0VzREd0pMUTB2N2JseGdIYTNLWnFsVURFZ3RpT2tZaFNHaFR2M1NRbmJB?oc=5",
-   "source": "全天候科技",
-   "published": "2026-12-09T14:32:00+00:00",
-   "summary": "图灵芯片走向对外供货，小鹏回应供应链关切 全天候科技",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Xceedance Names Vikas Acharya CPO and Praveen Nagpal CTO as AI Delivers 35% Efficiency Gains - citybiz",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVkJkdEE1T0Z4d1p3QV95RDc1ZTNUd1RDWHo5aHNQMV8zSnNxZ3lvaUtQbWtwWk1iVk1lRkRFbDc4amxwTUJ1bEFfaHdFLUJEc21naXB0TTBWZTFORFBKdEUwOC1TM1hMNlEtZm84NXZIc3JscVZfTXZNWGtqY1RkNkEwWl9pb2k4cjZyNzZFVkZCbnh3aEdZaF9zQ2U5VDVwTjR2QXROMkFGWWpnMFBTMjlNVk5SZFBGRnhtVHBHQWd3dElFcEZ2S1N3?oc=5",
-   "source": "citybiz",
-   "published": "2026-12-09T14:28:31+00:00",
-   "summary": "Xceedance Names Vikas Acharya CPO and Praveen Nagpal CTO as AI Delivers 35% Efficiency Gains citybiz",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "中国商人被诉走私英伟达芯片 旗下公司涉导弹雷达部件 - 文学城",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ucHFfNno4dFdCMFNvQ3k3UnQ0LUl5UDR0Sm02c05SM1lHVmpRYmZQWXpXWHNEdS1VTzRsN1pOSnJhWHRJdXRmYjNoME94NkFGZFBiWE43ZnptMmluMWdBX3ZCU2EzdTB3?oc=5",
-   "source": "文学城",
-   "published": "2026-12-09T14:22:48+00:00",
-   "summary": "中国商人被诉走私英伟达芯片 旗下公司涉导弹雷达部件 文学城",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "MiniMax MFlashKV: AI Cache Moves from HBM to SSDs Tech - KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2E2dUxCXzJwc1VCLVc1eDhTTGlGNWxYd01yTkZFZ1JRMXVycm9NaGZOdmpNTDVDa3RVMXdyNWV2cmJpeXhBTldXR1pJSUdnLTBWU1VaTDIwOEpRTS1iTkE4Uy1yZVpGMl9QQnJMNXF2UXViZVd6R3NvTVAzZDNEek55dmJEYmtfR0NlRVdCMUQzM25fY0FiSmRUUjZKX1dISnY4TG5Bd055UEZFQVh0MTVNVlB4b0JrME1STXlR?oc=5",
-   "source": "KarloBag.eu",
-   "published": "2026-12-09T14:20:08+00:00",
-   "summary": "MiniMax MFlashKV: AI Cache Moves from HBM to SSDs Tech KarloBag.eu",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "改性塑料厂商布局半导体领域！江苏博云拟出资2亿元切入第三方集成电路测试 - www.mrjjxw.com",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTXI2cndwTXE5YmFPc2ZOc0NSZ1ZTcHpjOW41eDdROVNPTmF0ZjhJXzNGa2tDV3pPSlJPT3E4Z2pvR1RQNDFrNHUwY3laYUtTaXNkczVuRUQ5VTAtbWZvR1p5Sl82UQ?oc=5",
-   "source": "www.mrjjxw.com",
-   "published": "2026-12-09T14:10:21+00:00",
-   "summary": "改性塑料厂商布局半导体领域！江苏博云拟出资2亿元切入第三方集成电路测试 www.mrjjxw.com",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "玻璃光掩模基板市场展望2035：EUV与先进制程驱动扩张 - 新闻和统计 - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlZlajlWV20zMHBySWQ5Z0Q3MG5zdlNCbncyM3JXOEZDby1GMFc1c3lIMGtJYkR5cVhoS0lrbjBCQXp0RkNIdUEtOFAxVy1fOTlQMGRMQnRBSkdXeFBYdi1aTDFkT0FhQ0s1dHpaeDBDTlBDVG51RzZOc0c2dkJ4ZFNwTW9KTkFkZFJYdl9YQUpxNklzbmZ1NEtXM2stcWhoLXNJcUtYZ3J3MDdNOGhsTlF2eUgtQ3dvZDhWUk0wUUhsQjVzcktJaHhDckVVM1Bt?oc=5",
-   "source": "IndexBox",
-   "published": "2026-12-09T14:06:15+00:00",
-   "summary": "玻璃光掩模基板市场展望2035：EUV与先进制程驱动扩张 - 新闻和统计 IndexBox",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "华擎 Z790 主板 BIOS 更新微码至 0x138：为英特尔 Raptor Lake Next-S 新处理器提供优化支持",
-   "link": "https://www.ithome.com/1/039/525.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T14:02:50+00:00",
-   "summary": "IT之家 12 月 9 日消息，华擎（ASRock）昨日为旗下 Z790 Pro RS 和 Z790 Pro RS WiFi 主板推出了新版 BIOS，更新 CPU 微码至 0x138，并提供了对“即将推出的处理器”的优化支持。很显然，此次更新与英特尔即将推出的 Raptor Lake Next-S 桌面处理器有关，意味着部分现有 LGA 1700 主板将继续支持新款处理器。根据华擎官网公布的信息，Z790 Pro RS 主板的新 BIOS 版本为 20.03，Z790 Pro RS WiFi 主板对应版本为 18.03，两个版本均于当地时间 12 月 8 日发布。更新内容包括升级 CPU 微",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "英伟达：接到中国订单…重启H200生产 - 朝鮮日報中文版",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRfbWtRSzhWSG9BbXFMSHU5b0x6MDhGNDVrdG1IS1hSU3I2YkFvQmt1RG00VDNYTkstblFvVENyTWdGMG1Da3ZBYjBGSXJSUm0ydUwtalZCeWZlQ0RscVhvc2RybjVnTm1wLTA3UWE1VFhfMk5zSWQzMEVKeDJyT2NQRHlROGZVbkhUUHlpdWd4bmlPeTZMZ0xDTjFmblRn?oc=5",
-   "source": "朝鮮日報中文版",
-   "published": "2026-12-09T14:01:29+00:00",
-   "summary": "英伟达：接到中国订单…重启H200生产 朝鮮日報中文版",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "哪4強掌握實體AI建置「收費站」？台積電被點名 - 世界新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QYUhEOVZNdmlkQjhlSGpzVmMxc2U0T05kYXpjX21SR181RG5LRC1HN2RtbDFqR0w3STQ5ZGxSZ0c4ZFNtTHgweFF3Q3ZGUk1VN1ZIVTAzNFlQazMxaWVmWDhMeHRWQ1BfYUHSAWdBVV95cUxOd1JMSzhHVUgwTEdnVWQyb3VIdHAyY1JBYktlMlRtVmVaYlNsVVAyR2Mwd0U2VlFFZWdJQ2J0WHlOaGJPbkF6amtxcEtmcXRXeWVpZ2p4UV9nMjFqNjdlZUstbXBWQ3FR?oc=5",
-   "source": "世界新聞網",
-   "published": "2026-12-09T13:58:28+00:00",
-   "summary": "哪4強掌握實體AI建置「收費站」？台積電被點名 世界新聞網",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Sandisk’s CEO Pitches Inference Memory With “10x More Density” Than HBM. A Threat to SK Hynix? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYnJtQ3BWVUZBVHhPWVJXelNhZzhGU25BRl9aS0dkNkNLdmFOTUNybzZFdzJoVmtkT1czaE5TckhOVEFkYkswNnVCQnFxQWtyclV3dTZncHNucDRnaDZyc0xnZ2NsWGZXM3VWX0NoUy1NT0g5MGNhQmstQ1Azd3dubGk4NUdzdG4tVWo3SzBmTTg5NS1HVnpJcTdkczRhekFycVNQSWF3b0I2clp1TFhfZ3ZCTkQtc2Nna2c?oc=5",
-   "source": "TIKR.com",
-   "published": "2026-12-09T13:57:17+00:00",
-   "summary": "Sandisk’s CEO Pitches Inference Memory With “10x More Density” Than HBM. A Threat to SK Hynix? TIKR.com",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "Semiconductor Packaging Services Market to Reach US$118.59 Billion by 2035 as Chiplet Designs Shift Capacity and Test Decisions - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWXJFelJFOFdnNUxvWGtIdUJ4Q0VINDFTR280RG5nb244bV9rZnF2SE9BeW9Ma0xjRjZqWTNlMlNIcXJvcU9Vd3k2R1IyZEp1bHZBTDB1ZnQ4YV9CbWdBSFJtTmhTcEhTX2dOdFNOMGU0SHRDQWNjbUNQQjh3UUxBWVNDZ3VzRnRrc0k2U0RuSTZ4UWVET3QzcDN5Mk15QTlTUnFhcUY3dGppUkotdDVNYlhPWmNxNXY2MVQ3a2t1QndHWm9CbE0xY2YwLW5qOXQxdEFyMFFOaTZGNWJaTkdFd1NERHpSakU3d2NBR3lvLXA4aEJWS0xFS1lhb1hTWmRHODFjS3I2UmU4Z0pkQ25MNGVZU0h4UktBM1RYT0JIbWFyd9IBpwJBVV95cUxNQW9ZV0FldnJEOU9MLWIzWlM5WXFRSlQzTzBsVzhEMVM5MWZFSGY3U09uWVlsNWRCQTFxaFhLVzRLYXM4X2c1NklLOWJpeEpCemhCLUdNQ3g4Y25kbm1lbExXVGRTblZkUEJ4NlpOZkpSX1VBaTRGaUExTnFVZ3dVLTM5YVAtNl8yV21GN1BNV20tRDJzUS05bERuWG1FZXZtTzl1ejRHYllzRmFrdkRSUW5RejlLN1ZjbVlfTjllRXNxQnNPcldmM095dGI4dXlxcVJ5TGJsTTRQbFdCQWIxVTZld0FROGZYVGgtZThFMVk0NE4xNG9CV0E4aXVMbkM3bks3Q0hvemR5c1RlMkpXbGRLZUhfQU5Cc3drQm0xOXM0ME43bXJF?oc=5",
-   "source": "The Manila Times",
-   "published": "2026-12-09T13:56:50+00:00",
-   "summary": "Semiconductor Packaging Services Market to Reach US$118.59 Billion by 2035 as Chiplet Designs Shift Capacity and Test Decisions The Manila Times",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga - Fair Observer",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5",
-   "source": "Fair Observer",
-   "published": "2026-12-09T13:51:16+00:00",
-   "summary": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga Fair Observer",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "小鹏图灵T100智驾芯片获认证，理想马赫M100正常出货 - 汽车之家",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0enVXTUxGMW9FajRycS1sb1NuVWc5cW9iMGxYM05oN05TZ1p2TE96Um1IUUdST0MtS1BzZlNfdHZ5dllPZWhUOFVWaU4yN1RvcExLUGRka1FwNXM?oc=5",
-   "source": "汽车之家",
-   "published": "2026-12-09T13:47:01+00:00",
-   "summary": "小鹏图灵T100智驾芯片获认证，理想马赫M100正常出货 汽车之家",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "#台积电暂停大陆先进制程订单#这一波影响还挺大，手机芯，车规智驾芯估计都要受到波及了。 ​ - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iYTVuWlBZR0JXZi1Ob2NibF85MDRFVHk1dHFieWNkVVNBbk04TVF3RzhZYXRTcFZzdGthYzVRTmxwU2tqc19nN1hnVy1OVTh0ejA5dmw2aW5zbmVLZEdJV2hhOA?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T13:43:00+00:00",
-   "summary": "#台积电暂停大陆先进制程订单#这一波影响还挺大，手机芯，车规智驾芯估计都要受到波及了。 ​ 新浪网",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "美参众两院《国防授权法案》草案纳入三大措施打击高端芯片流入中国 - 美国之音",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcDFFQ3g0VnRfVlFNRk9rREJVeDNlUm1CeDdDU3pOS015WE84RHltRF9OMmkxQzRVc0sxUWhreU9XVjVlU3FsUXZaQTZfdGdoWHZQbUdOZDFQS2tsay1lY3pTVGJaam1pOExFanQ4NWRPc0p3X1htRzdBel9mOFg5eHA1Q01sOUJ0aTcxaEdNVXg1dXpyQzh0RmRBTHJBVWljU2g1SW5VSFZvbDY1Zy1VWVN5NkpHMFg3Q2RTeHJsV01QOHByZVB1NndYbTVsTmfSAdIBQVVfeXFMUFB0SVdUX3JrQUtsajJoQ3h2aGhKT1lmR0puVUZWMkN4TU4yY0JyU0twOVk5Zzg3Z2kyVjlFN1VSenpsM3RaY2x6LUhiTFdrZTFCUllOUjFaT1h2T1JNMFFJWl9FTTlEaGFOUEdGckR2azQ1M3BPM3Zqb3ZQTW44V3hFbF9BWURvTDE3bkpQYXhnSnNsSEMwT0duZ3hLc1I2aDFYbHNmdWs2akZETkgtSXBxbzNQQXp1RHR0Q2xKQkVCRWpqTU1RMmZBMWVUMTBoVTVn?oc=5",
-   "source": "美国之音",
-   "published": "2026-12-09T13:39:42+00:00",
-   "summary": "美参众两院《国防授权法案》草案纳入三大措施打击高端芯片流入中国 美国之音",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "掌握AI芯片的命脉：$TSM - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTdLejlTZnFhSmk3UmE3NF9mOHRjYnhEdHJGYmNoS2FuN2c5YzYtVk1yWDhKemYzRGI4TzVyV29sRjBaOUdyeDl1NUtYcmpYUEJvcF9KbkRmVXdCZkxiZ2tqMHJxaTlzQ18xclQ2UG00ejNhUHMyZk5lSUNOSDNQZE5Gc1VINmU5Yk8tRnBxLXcybVV3VzVJVA?oc=5",
-   "source": "Moomoo",
-   "published": "2026-12-09T13:37:29+00:00",
-   "summary": "掌握AI芯片的命脉：$TSM Moomoo",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "新品发布！天箭惯性两款导航新品亮相珠海航展 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWThkQUN2ZVZDNS1oR2MxekdwSzNxMTB3OWRhSWlIb3l6TG9Wa2VfMWlvOExWREF2aTJQemxLalVGNUxJWXVWSXlnd05wOXM0WEVHY1BBd3hUUEJyY0R0a1FSYXoyTV9CUmZkQ3pKTUZDb1pvampfVE0yUllQSWRmQVljNXB5R2o0NGdoQw?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T13:32:43+00:00",
-   "summary": "新品发布！天箭惯性两款导航新品亮相珠海航展 Sohu",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "SurveyMonkey's CPO: 3 things HR must get right in 2027 - HR Executive",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVldDSjB5RHhQSlk0M0o5TnY5aHpFRWhUSk1mUUdyRk9Tc1RmRXdVaHFoS2Myd21qZ0FQVkhmdEc2S1dpcFJlSmlILUJYMURKcEl5dVJWWHV4XzZ3djlYVXVGMDlmaWxBQUJyVnF2c3VFRUZmTjdLVnoydlZlOE9QWmtLYw?oc=5",
-   "source": "HR Executive",
-   "published": "2026-12-09T13:30:54+00:00",
-   "summary": "SurveyMonkey's CPO: 3 things HR must get right in 2027 HR Executive",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "中国AI领军人物：“韩国HBM具备不可替代的竞争力……AI股正处于健康调整中” - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDWDNNQ2xBcElZZEFoWURoSUN1bkhVbHg3SmxhVWdWRGl1MkJNWnZMT0hhd3FncGlkbXpWT0tuc1VnWkstYy1VXzhNMkJrQTQ?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-09T13:22:02+00:00",
-   "summary": "中国AI领军人物：“韩国HBM具备不可替代的竞争力……AI股正处于健康调整中” 매일경제",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "China’s AI Maestro: “South Korea’s HBM Is an Irreplaceable Competitive Advantage... AI Stocks Are Undergoing a Healthy Correction” - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52cEp4Y2VFZFFpalNMRXVHOTJTaU1vaGJvNlIyM1dsQU16bDlKc0QzRTlpdzRBaFRsZUFNeEtpb3d3bGpIeEtZQUt0Q2Mzc0k?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-09T13:22:02+00:00",
-   "summary": "China’s AI Maestro: “South Korea’s HBM Is an Irreplaceable Competitive Advantage... AI Stocks Are Undergoing a Healthy Correction” 매일경제",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "美国起诉AI芯片走私案 涉25亿美元 - 澳洲",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnA3X1VOdmxyVVBRaXpDcExUTUF2UXR6c2psMDRQQ29qVjdWYWZvenE5eElBSlFtRUloVi1CWTQ2QktrMzItT01MSnIyQVlXR0puNEkxM3hjTDVMaU81YTM2R2x4VzVHUWZWYThMb0RNVkFrV1V4MVppaDc1THZNczNlUmpoX3BkdTdEY0YtYjZOTk9PaXZCTEV5V0dkMTVyQWZnTGJKZ3pFb2sza3FvUTg1TWNGRzlMakxuSGh3?oc=5",
-   "source": "澳洲",
-   "published": "2026-12-09T13:21:06+00:00",
-   "summary": "美国起诉AI芯片走私案 涉25亿美元 澳洲",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "小鹏副总裁回应BIS新规：两代图灵芯片均已获认证 生产及供应链一切正常 - 驱动之家",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WRlplZUlwYWZaY2J2V1UwaWZtbU04TnB5aEtrdl9tMl94cUFXOEFYWUtoQzZva1ZwU0FBT0NTTk1KSXBmVmVHTy1oWElCcUdmOXZYVzljSUU?oc=5",
-   "source": "驱动之家",
-   "published": "2026-12-09T13:20:00+00:00",
-   "summary": "小鹏副总裁回应BIS新规：两代图灵芯片均已获认证 生产及供应链一切正常 驱动之家",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "芯片合规是虚惊？小鹏副总裁：供应链一切正常，交付逆势增长|图灵AI 芯片|BIS|小鹏|于涛_新浪新闻 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHM0FKaXRYWXFDN2k4YW9WOHdUMWZCUThZSUdHc0tqa2RCRE1iYnoxMzAzdzBwbHdHZkI4dG95QktJajBKcl9oTXV0NS00RHNtdVFZNW9DQnBkNWhjNUtCeHVqYw?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T13:19:00+00:00",
-   "summary": "芯片合规是虚惊？小鹏副总裁：供应链一切正常，交付逆势增长|图灵AI 芯片|BIS|小鹏|于涛_新浪新闻 新浪网",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "小鹏于涛回应BIS新规 两代图灵芯片已获认证/生产供应链正常 - 凤凰网",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sMDBSWHJIX2Q1NTdmWEQ5eENDb08wWnpmTmFROTEtZHpKa1E1MHBncDhXX2t0S2gwMENLSi1zdnRpVGMyZ2FGNjdpcTI?oc=5",
-   "source": "凤凰网",
-   "published": "2026-12-09T13:11:25+00:00",
-   "summary": "小鹏于涛回应BIS新规 两代图灵芯片已获认证/生产供应链正常 凤凰网",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "台积电 2027 年可能要涨两轮价。据《工商时报》报道，台积电正在与客户谈 2027 年第二轮涨价、预计年中生效；首轮 5–10% 涨价从 2027 年初开始；台积电回应「不评论定价」。 这件事的底色是 CoWoS 缺口没缓——2027 年… - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NNFdVMkt3dEo1MG02NkV3MzJ1QWFJR3FEc0hodERfaEl2NERHTzFNdVZaYmg4ZlM5bnZTRHZFLXpxMUF2UTh1RGxicnZUUm5BQXd6V29TdlRDUzc5dEJZ?oc=5",
-   "source": "Longbridge",
-   "published": "2026-12-09T13:08:58+00:00",
-   "summary": "台积电 2027 年可能要涨两轮价。据《工商时报》报道，台积电正在与客户谈 2027 年第二轮涨价、预计年中生效；首轮 5–10% 涨价从 2027 年初开始；台积电回应「不评论定价」。 这件事的底色是 CoWoS 缺口没缓——2027 年… Longbridge",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "iPronics Appoints Manufacturing Veteran Dr. Olivier Potavin to Scale High-Volume OCS Production for AI Data Centers - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcjNfamxJdW5faGxxZmtHVlRzM2hnekgwb3pYbTBPQkFOek0zSS1rcW93SDZFZkJJTk1EWGJFczNXZy1zczFxVDZwLXUxVHpXRDNqdU5LanNjNWNfVEV5cHZoa2dQTU5HZTFGd2M3S1A0eG1sMHJoTHlGM0NIUFl3a0xQd3MxUDVNb1Z6UVgxWVBRRXRZQm40SWdHeGZ3Slp0amRWdHJ3bENwdEFzNGJUWjU0Ql91MHctdm13LWE1c1pwaUN5cERzZm1sMDNTTVpGYk0zTVp3WV9Ucm5ld0pxRnBGMGxocElpc05uem1rNWhVOVN1VExkU0pzbl9JYVhXbW42dm5vZng1dm1ISGRjS3hjRUJZeVnSAZwCQVVfeXFMTmdyZEtjSy1sNFRkNl9NYlRZazB0UFBpYWh1S0VXWVhZaXJWRmQ1eXVUTEtSa2pGMThaTlh5WjBEM1QxTzBKcVUzMWtUTGJSU1NRZGc4M2VoUE9YTEMzeXJYMWc1aFpWOWJjUlZvSVozZWxTY3F4U3dDTVZCbXhhQ1dKUGtFQTloX0NsNHNOQy1zSzlORGdJSE9LNWh4dHN5UExTY09samR0eDlYMnktTlFjZ05OdDU4STJpN0JScndyYWpUSW9waGtpYVJvZGxOUFBpTVRWdldtNzNjNXAtTU5wc3BBY1FPSG04WTNCUzNKNWNZRjRMT3RGLWlsSXpBQVo3cFlyNGFldnNod1YyUEhhWkk4ejZrcHQ1dVM?oc=5",
-   "source": "The Manila Times",
-   "published": "2026-12-09T13:05:02+00:00",
-   "summary": "iPronics Appoints Manufacturing Veteran Dr. Olivier Potavin to Scale High-Volume OCS Production for AI Data Centers The Manila Times",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获认证，生产及供应链一切正常 - 凤凰网科技",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxWUhGQUs0WEwtTzZOVm9QN0ZvN1pQdG1xb3I4UFpVWW9Ta0pOLXlPeV92WnZzTFhhMHM3OEFJYkFWd2hwWlBLWUpCZDM?oc=5",
-   "source": "凤凰网科技",
-   "published": "2026-12-09T13:02:36+00:00",
-   "summary": "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获认证，生产及供应链一切正常 凤凰网科技",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains - Via Ritzau",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcGdRQkdtZTZPZGpBVkt1WkhnRHNzR1FyeTl5cnZaTGhqckVnTHRnS0MtZGFwNHFIOGNGZFFJZkpXYVQwaF9rQXdETXJEUUxZVHI5UG1rYmUxcDVWanIyN3F0X2F5U05YNFcxNHhkb1pmV3pqY1RNZlN2ZG5NSVgwakt1SzR5Z29fNlhiQUFqdG4zTE5fMlJZTlh1X0pIajFBZEtHWmZ0bnM5aGNnZ0JtRWJicVoxUGEtS1AycC1kMzBZMkMtWFRadWptNUhCeGFwQ3I2N0dLekhQWWFvc0ZUNmw5RFNMS0E?oc=5",
-   "source": "Via Ritzau",
-   "published": "2026-12-09T13:00:00+00:00",
-   "summary": "Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains Via Ritzau",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-   "source": "Tom's Hardware",
-   "published": "2026-12-09T13:00:00+00:00",
-   "summary": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "南凌科技(300921.SZ)：目前暂未开展异构算力调度服务 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tcVdNNHBwV0ZWckZ1N2tub25HSWJESVlhOTN1c3hkbHVDLTBHdlpLV2ZKVzFaZGVQUGxVLXo2WTAxZ0JMdFA5NlVYd0k1RDljNDhMaThNWUdTRmdlMC14ZXBzZnVRYmJRV0g0?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T12:48:40+00:00",
-   "summary": "南凌科技(300921.SZ)：目前暂未开展异构算力调度服务 TradingView",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "小鹏副总裁于涛：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ld2tia3RkbXNmeHNfeWJTVV9jREJFbnVndDZaWEFvclVwZzQ4VUVwWkJOSEZYYmdKR2VpQ1M4SzRta2pfOUJtZ1FGeVBzbWd6MWJmdC1YcmZILTJwQ0hEV2NR?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T12:47:06+00:00",
-   "summary": "小鹏副总裁于涛：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常 证券之星",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Cyient Semiconductors 与 CG Semi 携手推动印度制造芯片走向全球 - 美通社",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43RUZmclRsb205MFVlcUVXcGszMUdLWDZOXzFFSV9TblFPZWppUzZPNnpycGpBWTVya1hwOTlyejNRZXBDS1gxcTVmUC1nY0pKU01WMnFEWQ?oc=5",
-   "source": "美通社",
-   "published": "2026-12-09T12:46:00+00:00",
-   "summary": "Cyient Semiconductors 与 CG Semi 携手推动印度制造芯片走向全球 美通社",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "不只是光刻机！中芯国际联合创始人：中国芯片关键技术有望在2030年前 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUlUxZmJrWEVuMVdnenA4RnhxSW1Kb0s2Nkc0Y2V0NVJDb3VNelFkV1lsczFPRkRTeV81T0o3aURrZjNaRk1EZFp5ZEI3ZjlINkstNmhFLVJvVDZJd1hvQ1Q0LWNqTnJPaGp0eW01THI?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T12:45:00+00:00",
-   "summary": "不只是光刻机！中芯国际联合创始人：中国芯片关键技术有望在2030年前 新浪网",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "英唐智控(300131):2026年12月8日投资者关系活动记录表 - 中财网",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjWS1RbGZHZnlfbVZDbnJFUW83Z1UzWDFmejE1aUJjandQcUt6dkoydEtNc3hfZFBkNWNXYlZjR24xZVZWSnBuSWljLW45UFBpNmticmZ3?oc=5",
-   "source": "中财网",
-   "published": "2026-12-09T12:43:58+00:00",
-   "summary": "英唐智控(300131):2026年12月8日投资者关系活动记录表 中财网",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
-   "link": "https://www.ithome.com/1/039/502.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T12:30:57+00:00",
-   "summary": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证。得益于提前规划与合规准备，目前图灵芯片的生产与供应链一切正常，支撑我们的交付量逆势高速增长，为更多车主带来持续升级的智能",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "立委促查外資選前賣超台積電 金管會：已啟動調查 - 大紀元",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBobUhCWXpIUEcwckliYXkzOE5iLTZHY3otMFR4VHlnekFDY2J1VGlJWDNSdzVlWEdBMEpOcGV6NWdIeWJzTk1pc09FUHk1N2NrZDBfOTBlcW1OR0dKNkIyTmE5dDRRQdIBZkFVX3lxTFBobUhCWXpIUEcwckliYXkzOE5iLTZHY3otMFR4VHlnekFDY2J1VGlJWDNSdzVlWEdBMEpOcGV6NWdIeWJzTk1pc09FUHk1N2NrZDBfOTBlcW1OR0dKNkIyTmE5dDRRQQ?oc=5",
-   "source": "大紀元",
-   "published": "2026-12-09T12:29:00+00:00",
-   "summary": "立委促查外資選前賣超台積電 金管會：已啟動調查 大紀元",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "TrendForce：2027年AI芯片出货量保持两位数增长，液冷渗透率将超60% - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vWTUxa05VRVZWMDFKUUZLZDhVVkY1ODZ2aWNGSENYYmRBUEh1N2NKaVZpXzc4bkxUN25XUGlRbk50Wmdta0dpVWlqOVhkSC1lQkU4ZmFvZDNMaWxqemx5Yk5sbVQ1elpHSERIVHVDZW9Mdw?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T12:20:23+00:00",
-   "summary": "TrendForce：2027年AI芯片出货量保持两位数增长，液冷渗透率将超60% 新浪网",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Is a 20% HBM Share Goal Realistic for Micron (NASDAQ:MU) as HBM4 Scales Up? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejNDOEYxYm9qSVRseFB0ZExKNm91bGcwako4UmtHdEdTdVA1cThKUG5YaE9BeDBvbncxYjdYTXNvN3dCTmxYekJ4anR2M0tpRFdhRnJXdk5DMW13dVdzOElfTTF0ejI0MFJaRWNJZVVKZ19oNkJncjdaY1JIS19idEk0OWNjY1pZWXJpb1hXb3BEbjJlT0ZsbE1WT0NrYjdWandyY3FVeWV2RGw4UlE?oc=5",
-   "source": "Kalkine",
-   "published": "2026-12-09T12:20:00+00:00",
-   "summary": "Is a 20% HBM Share Goal Realistic for Micron (NASDAQ:MU) as HBM4 Scales Up? Kalkine",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "HWiNFO v8.61 新增英伟达 RTX 60 系列核心架构 Rubin 早期支持",
-   "link": "https://www.ithome.com/1/039/497.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T12:18:17+00:00",
-   "summary": "IT之家 12 月 9 日消息，Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。这表明开发团队已经开始为相关新一代 GPU 平台进行适配，引发外界对 GeForce RTX 60 系列显卡的关注。作为 RTX 60 系列的基础架构，Rubin 已率先面向 AI 和数据中心市场公布。爆料者 Kopite7kimi 此前透露，基于 Rubin 架构的 RTX 60 系列可能要到 2028 年才会推出。英伟达当时回应称，不会评论传闻或尚未发布的产品。英伟达目前仍以 RTX 50 系列作",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "英伟达、OpenAI等公司组建联盟，推动智能体互通 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HTnhBTl9LWmtYVlREVUpvR2tOVkFlcHJkMnAxamw1QXZ0WlpIWFhRd1lSLTliM1h2aDE5cEY0MjBEYXF4aldRSXRzbmwtY3hMM2RfUjJ1dG9qblVULS01RkxoR1pOQ1hZRUhpd0lPSjR5Zw?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T12:06:02+00:00",
-   "summary": "英伟达、OpenAI等公司组建联盟，推动智能体互通 新浪网",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "【券商聚焦】国金证券：AI投资需综合考量 优选PCB及光互联-证券之星 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllSOXdiSFpkazVMVHduemdYQ241a21qM0g2VExTb3k2ZlU0ZFVyTG1NcWxQT0dldWR3YzhkcGExc0NzSEp0cE9EV096SUZtal95V2Z5MjJteTc1b0E?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T12:05:43+00:00",
-   "summary": "【券商聚焦】国金证券：AI投资需综合考量 优选PCB及光互联-证券之星 证券之星",
-   "topics": [
-    "AI",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Spintronics AI bags 1.2 million chiplet order from global customer - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemxGVUhvUV82MERvcUhkNm02Ri1yVWpBVnB6UmZKYTMyZW1hN2V0MjJLczRfbHNib3FtTDM0Qng0QXlWdHY0VHhQMmUxS0ZKNzlRMUtHNHRKRHRuVkRlRnc5OUJkQTFtcVY2dmhXSW91OWhnUnZTem9Zak14YjlWdFl4RWFuQThCNk5oQ2R3OXotZFhkNzY2ekZiNHA5R2piOHZBRkFvTlM5eFNjbGJmSlBpNkdzbFlzWnVmVEZnOXIwZzVhRUhhZC1IRW7SAdMBQVVfeXFMTWE0dV8wczRyTTBDaEk1b21PVkNLLXl5eVY3Ym9YWmM3WkpfdU9zU05NUFlkblRRV1ZkYWVTS3hHbnIyR0JsdFdkMk50c05XcDNINjAtZ0d2ZnVSRHFQQmR6NVNJOWVTTnlMckJOajF3bU54TERfR1AwVExZMUJFbjBNenlFallvU01aY09LRW41X3ZKRlkwYVpPVHVCY1JqVC1xMmlXVkRIZHllMXhSYXdWU2hmTWMyNExKaEY1QzVtcHpxMUNCOHl1X3VUYTlVRm1HNA?oc=5",
-   "source": "BusinessLine",
-   "published": "2026-12-09T12:04:17+00:00",
-   "summary": "Spintronics AI bags 1.2 million chiplet order from global customer BusinessLine",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "业绩翻倍股价却砍半，光模块三巨头的故事提前讲完了|中际旭创|天孚通信|新易盛|光模块_新浪新闻 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bDgwN1pXMThZcnVFMUQ4dUw0NlBKV1ZmY1d3Y19MbFZWOWp3aWhqX1A3dU1mTTRvVTRJc0JxTWctMXhia2htQ1pHaHpReDFiYW1ib0NvUXJEeVgzbnNDNVdIVQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T12:04:00+00:00",
-   "summary": "业绩翻倍股价却砍半，光模块三巨头的故事提前讲完了|中际旭创|天孚通信|新易盛|光模块_新浪新闻 新浪网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Flō Networks Launches Public Tender Offers for Axtel at MXN 4.00 per CPO - PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTNaWE8wS2R5eVllemJIblQ5bWdaa3VVYllWYUl1SUdEa0hjRDhlZUlXRmk4Z2NfX2VubDlpYUFOd21PNFc4Q0x3S3RnMklvSUQ0Q3Vxc1FVclFZYTVQYzRRTDFidUx5WmlZZE12QWhrNDJtZTM5NEFJd1cydVp2TDdSRVBUZVlWa293WG05Vnh0WUVRbzZFM05XbGRiaWtkVjRWdWdkNWh6MnM5QW9CZHh0Z1RoT2hXb3cxSWJYandsNHdUTXc?oc=5",
-   "source": "PR Newswire",
-   "published": "2026-12-09T12:02:00+00:00",
-   "summary": "Flō Networks Launches Public Tender Offers for Axtel at MXN 4.00 per CPO PR Newswire",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-   "link": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-   "source": "Tom's Hardware",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "Intelligence analysts are also trying to figure out if Megaspeed was established for the sole purpose of smuggling AI chips into China.",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨-yeeyi - yeeyi",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUVFEwVFNRQkEteWV6akhOUno2V0laTmJPcFJQdWpBWktFUkhvT3VUSk9MTWZxM241ekpoMXBFLVZadmdjbUt3WjU5X09vZGxwM1kzM0tn?oc=5",
-   "source": "yeeyi",
-   "published": "2026-12-09T11:52:51+00:00",
-   "summary": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨-yeeyi yeeyi",
-   "topics": [
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "海外研选 | 富国银行峰会纪要：OpenAI否认增长放缓 更担忧算力投资不足 - 财联社",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUZjlQR2d2c1h2WEdHeDFiTm5fd1ZtTFc2MGpqamlPZFktaDlhQmhWb3YtZHpDeXZYSml3M2RCM1NNWVc3LXZOQw?oc=5",
-   "source": "财联社",
-   "published": "2026-12-09T11:49:13+00:00",
-   "summary": "海外研选 | 富国银行峰会纪要：OpenAI否认增长放缓 更担忧算力投资不足 财联社",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "小摩：HBM定价动能延续，2027年HBM均价增速假设由54%上调至96% - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaUWg0ZEQ4N0w4aXVjMG96SVJmTVlNOUZCTjlsMWJHN3RCdUJWUXBubkdvUWk0M3g2amRtQ1NOakZoQW1YQzJveFJ6SWxHWFZUWURZZ3pya1cxQWJ3aFl1cnVScFQ4Z2h1OFE?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T11:43:32+00:00",
-   "summary": "小摩：HBM定价动能延续，2027年HBM均价增速假设由54%上调至96% TradingView",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "沃格光电(603773.SH)：玻璃基板在光通讯领域的业务合作预计2027-2028年落地 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnZ1pyOTVUQXZSTHBqelM1ZF9HbVFXcVBDM3RqTUU5OEc2akF2OUlPSWJqUTZtTXBfX0NKS2NkTW16aWVNMkRfcnlmbmhXaEg3X0ZqZHR6bkEzNTBBUjVuVVhTRG0tS0Y2Z1dV?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T11:43:11+00:00",
-   "summary": "沃格光电(603773.SH)：玻璃基板在光通讯领域的业务合作预计2027-2028年落地 TradingView",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "华海诚科(SH688535)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YVlZYLW9QTUQta2VoZHZGV3RPNms5LXBrOUtOVTl2Y1VId2o3b2Mwb00xZ05hNTF0YlBtY1lUMl9YcGV0Tm1rQw?oc=5",
+   "title": "芯碁微装(09630)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53WnB6VXpSUUJfaF96R2k4YVJMbjNYN0tXOUF0bFd3SXg3dXBwN1F2ZzR3bXR1Y3dfbVdMOGtrb2JsVDZ0?oc=5",
    "source": "雪球",
-   "published": "2026-12-09T11:39:22+00:00",
-   "summary": "华海诚科(SH688535)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+   "published": "2026-12-09T14:46:02+00:00",
+   "summary": "芯碁微装(09630)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
    "topics": [
     "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "面向AI、HPC与边缘计算的HBM和LPDDR6验证挑战 - 三易生活",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10SDhGdy1NOGQ2TkhaUXBVdGtCTC12d3dNb0tTREVFdTRSajd2eFVaWXo3Rk1STExzUC1rUFRIS0N5a1RSald6TERqSFJrdDA3dXJLeHVlb1ZkZmV4QkMzekxadw?oc=5",
-   "source": "三易生活",
-   "published": "2026-12-09T11:35:24+00:00",
-   "summary": "面向AI、HPC与边缘计算的HBM和LPDDR6验证挑战 三易生活",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU",
-   "link": "https://www.ithome.com/1/039/489.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T11:34:18+00:00",
-   "summary": "IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。IT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "首款第三方品牌入耳式星闪耳机开售：漫步者 Lolli Spark 搭载海思谛听芯片、支持双模连接，379 元",
-   "link": "https://www.ithome.com/1/039/487.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T11:31:14+00:00",
-   "summary": "IT之家 12 月 9 日消息，漫步者官方今日宣布，首款第三方品牌入耳式星闪耳机 —— Lolli Spark 正式上市，搭载海思谛听芯片、支持星闪 / 蓝牙双模连接，售价 379 元。 京东 漫步者（EDIFIER）Lolli Spark 首款第三方品牌入耳式星闪耳机 379 元 直达链接 星闪、蓝牙双模连接 | 兼容星闪 SLE 2.0 及蓝牙 V6.0 双模协议Hi-Fi 级无损音质 | 搭载海思谛听芯片，2.3Mbps 高带宽直通Polar 编码远距离传输 | 传输距离近百米-50dB 自适应降噪 | 微秒级噪声时延处理据介绍，Lolli Spark 搭载海思谛听旗舰级音频芯片，采用高",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI",
-   "link": "https://www.ithome.com/1/039/483.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T11:18:38+00:00",
-   "summary": "IT之家 12 月 9 日消息，日本 Rapidus 株式会社今天推出数字孪生平台 Rapidus DREAM，将半导体制造仿真技术与数字孪生平台整合为一体，有望成为建设 AI 下一代先进半导体工厂的重要基础。IT之家注意到，Rapidus DREAM 旨在实现自主化晶圆代工厂。它能够通过数字孪生技术复现先进逻辑半导体的制造流程，同时优化客户设计与制造条件，并在虚拟环境中提前验证晶圆厂的运营方式等。目前，Rapidus 正在北海道千岁市的 IIM-1 工厂推进学习闭环建设，将制造现场获取的数据持续反馈给 AI 和数字孪生系统。通过这种连接虚拟空间与实际制造现场的机制，Rapidus 可快速验证",
-   "topics": [
-    "AI",
-    "半导体"
-   ]
-  },
-  {
-   "title": "午后，“易中天”集体大跌 CPO概念股下挫 - 中华网",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ODl5d21FRE1KaTRnSzE2Skl5X0NRdTU0a1hMNDRWRk1DYkRfU1IwS3g1QTkyNUhpR2FOUDUtWEFZT2FRVEpJbTNDVHlPWWxza1BHNEtIZzczOWd0bjBiT3FTcHJJdnVmVHowMjExVFU?oc=5",
-   "source": "中华网",
-   "published": "2026-12-09T11:14:44+00:00",
-   "summary": "午后，“易中天”集体大跌 CPO概念股下挫 中华网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Confirmation of public viewing of Mayo CPO file for Achill commonage - Connaught Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVhndjhWT3kyUDByb1pqTjlwUDZoTmU0N2hHLWhxVmcxTEgxVDBPMmRZRkRCRzZJV3c3cjZ3ZUF2QU5UcUpsTWMwV1IzYVQxUjc1TmUxSURic1VXQlowQ1hSN0owQmtHNWQzNmxpekwtMzg3YXl6anJZSG9obXZudkFxRWM2NU1oUWQ5SklNWXJhbE92NEt3QXVoWUI4ZDdFTy05cXNlbjVscHpaRXc?oc=5",
-   "source": "Connaught Telegraph",
-   "published": "2026-12-09T11:09:31+00:00",
-   "summary": "Confirmation of public viewing of Mayo CPO file for Achill commonage Connaught Telegraph",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
-   "link": "https://www.ithome.com/1/039/469.htm",
-   "source": "IT之家",
-   "published": "2026-12-09T11:05:56+00:00",
-   "summary": "IT之家 12 月 9 日消息，制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络，起售价 159.99 美元（IT之家注：现汇率约合 1,070 元人民币）。据介绍，这款手表采用八核心处理器，拥有 4GB 内存，运行完整的 Android 15 操作系统，用户可以自由安装第三方应用程序。同时，这款手表内置 SIM 卡槽，可独立连接 4G 网络，支持通话短信和移动数据功能。用户也可将手表切换至蓝牙模式，与智能手机搭配使用。支持多种定位方式，具备 IP67 级防水防尘能力。此外，该手表配备一块 1.75 英",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "AI需求涨3200倍、芯片算力仅提升13倍，算力供给何解 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1Z1Mk1rMW9fd2trbFFaemhkTUU5cEQ4ZWdmLTRFOFFMdVl0WmFoMW1EM015WWM0Q0tNU25PX3loTTBUVVd1MlNpUHhkZlhlN0pZRTM1bnh1anZ1X281bWNrci16UnJUM3B3b1BIS3hmVEhQRUR1cnluaXlFTjBtUFVEUFBEdTBNZG1F?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T11:04:35+00:00",
-   "summary": "AI需求涨3200倍、芯片算力仅提升13倍，算力供给何解 Sohu",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "芯片全流程自制，比亚迪说要把半导体做到像电池一样令人惧怕|比亚迪|台积电|半导体|芯片_新浪新闻 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BTkxyakdqMFJKczFoODVOMV9EbzdLb3A1Ty1FOWhEUXI4ckFUaFllbkJaY2pQWlFlRkRZZFpOMXh5dUU2d3EtV3ZjYTNubkhMR3FpV0dQMUI5TTlySkw3RHZFTQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T11:00:00+00:00",
-   "summary": "芯片全流程自制，比亚迪说要把半导体做到像电池一样令人惧怕|比亚迪|台积电|半导体|芯片_新浪新闻 新浪网",
-   "topics": [
-    "半导体"
-   ]
-  },
-  {
-   "title": "英伟达芯片及服务器措施 短期不影响大马半导体 - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZW9qbDlibEhwLTNxNHFqMVJNVXh4OUcyenpnQXFYa29FNlNneVdLaU95RjQ0azlKeFlZVmhaVHhRejFmd2R1MUxKSGZhLXRlLTRKT1lJd0p1ejZNUnlLRThYSTAzNEdMdHlHRUZQaUtra2pFZzd4YUVNXzFGdFg4djdYWGR4NmdMemNJcUNTTlFObkVtTlRzbkNlZy10V2ZZM0wyTXRGNnlTV2xZdmpKR243Yy03MWNUaWtyMXVVN0pERWI5NWJjREtiOHc4NFd1YU9TcV95YWk3WWtBVEVKeElxc2xfeTZodDlJbFc0eDQzTU1nUEFyVUNsZWhNRTg4YVcxa1djMmY0S0hXUUJqZkQ4TjA1T0xyVmFPWThCNmVsaDVZc2dXbmF5akZxRVVlUXdGUWZ4NG12MWRuSk1KVFd3SUVTNXZ0MHc0LUJ2WFg?oc=5",
-   "source": "Newswav",
-   "published": "2026-12-09T11:00:00+00:00",
-   "summary": "英伟达芯片及服务器措施 短期不影响大马半导体 Newswav",
-   "topics": [
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "机构调研丨AI芯片+算力概念+半导体这家公司产品已与AMD最新一代服务器处理器实现深度协同 - 东方财富网",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5YVlRbFdvYXJuRVNtakw5MHBNS0FXaTFqUkpCX19fZ1k1dm82bG83c3VXZUZpMl9qbHI2WDRqWndmLUxER2VxR1pJeVRmQXB5TzUzQUNvbFNQV2pPWno3ZQ?oc=5",
-   "source": "东方财富网",
-   "published": "2026-12-09T10:58:49+00:00",
-   "summary": "机构调研丨AI芯片+算力概念+半导体这家公司产品已与AMD最新一代服务器处理器实现深度协同 东方财富网",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "华利集团(300979.SZ)：看好光通信行业长期发展前景_公司新闻 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKamlTdEVwTlZ2MHNlczJ5YXR5Mjc2OGdKbDlscUlqVHo1cGtzdXZxRUthZWQtbnJEWGNwQnlQa3NDVUg3Q0xLR2N0OVdGYWhrSi1BZnIzdlVsWWx1OEpuNDRQc1k?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T10:46:46+00:00",
-   "summary": "华利集团(300979.SZ)：看好光通信行业长期发展前景_公司新闻 证券之星",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "华利集团(300979.SZ)：看好光通信行业长期发展前景 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WZ250cmpsbmN3WFQ2MlNDUV9PU1pKN2hNUWczRlBqVHZmYk1EbDJlQ1Q0YUFzV0ZpNjVGOHl6Rk52Vi15Sm1GZDVJaW1zNUQ2bVh2WnA1N2tadG1PWTZzOGVWVkhUVkduMnpv?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T10:46:46+00:00",
-   "summary": "华利集团(300979.SZ)：看好光通信行业长期发展前景 TradingView",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "国产算力“新大招”！一图梳理产业链个股 - 21财经",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjV4cWRoaFMxN1FTNkhzd3U4NlpUdFR0VFpaaWZlUHY0NHJIanB5cEN4SGJQckFtS0RsMkVMMS1HamJWelBFUExIeFNSLUxteWJvT3ZTc2UyWjE5aWU1OG1INDRJVzJBMFF1T1JvWWx2V1FwdF81YzVXaEcya0VIZTZRZ2JZcS1CX1N1WW4yQQ?oc=5",
-   "source": "21财经",
-   "published": "2026-12-09T10:44:52+00:00",
-   "summary": "国产算力“新大招”！一图梳理产业链个股 21财经",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "“深算四号”本月亮相、曙光：超节点“箭在弦上：国产高端GPU的冲锋号 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZVbnMxYUpQZ2pfaXJyRFFXcW01WlVhUnZGTklTTmFTRlBQZGtYeTdMUHhId0RFdUl1QzVrRGZ0SVdBc0ZBenVlWHhUbWp5SnhJV3o5TnRBUzBNekVvRXB0Mk1mWGxoTW5KTFE2RS1zVHF2T3pZcmxrcjhVSWtlRGZkSnY5YU4yVmxEMQ?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T10:32:30+00:00",
-   "summary": "“深算四号”本月亮相、曙光：超节点“箭在弦上：国产高端GPU的冲锋号 Sohu",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "格恩半导体：率先实现氮化镓激光芯片规模量产，三安系老兵带队冲刺A股 - 潮起网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZllMX0pHd0hNY2NBN00wT3B3Vm1TR29QUDhwNEt2MzEzNFBRNldJbklsZXF3YXhtOUh5RFhIT3hQeldxRFI4Rjk1NWpQbTJxcTVqbXZiOEtSYWE4ZnlkX2l5SQ?oc=5",
-   "source": "潮起网",
-   "published": "2026-12-09T10:31:04+00:00",
-   "summary": "格恩半导体：率先实现氮化镓激光芯片规模量产，三安系老兵带队冲刺A股 潮起网",
-   "topics": [
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "China will take until 2028 to scale up AI memory chip volume: analysts - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN01IQ3pQTW1kckd0S2x3YVoxUmRrUWxqRlhhS3hnTWJQYWtpb2ZKUF93MXJqYTQtVENTZmxJdXFXX25VenpHZmpXNXEyYzdXVHJJSXNXeGNNMEtrUF9UaW96STlVc0FwX01FaEJyOEd6N3V4REJZSXJ1ejBxOWhCV0F2NzM2Wk1wbnQ0QVE3YlF5NnJ4OWgtNk9WdjU1NzZxNkFwbVAyRXNDOVRPWUc1Mmk4eE5ZcV9IeGt4TXRoMDhqMFBTX3c3Y0530gHKAUFVX3lxTFByaUtBc0FTY3hXNzVLMjdrTXVDZmJiRkphTlVQcHRyY3NHa2xuTmZmTEtDQnBMUVJjOHVOT2pYaXdiWnJqT0NJc0RSTEpycGJJYjR4ZXlfZm9rMWdsZHgxQVZOR3BqdjlFdVpzYkFaQmQ0YVRlb1NVbUFVekhFY1JWNmdpNjZLS0NUNkpHUmZQeTZodnQybk83ZmtuN1dmMEd5UDQtOVNuZW1CTTBUVVEyZXBZeGFiVnpKM0V1amwyWW1RWnNrTGxZekE?oc=5",
-   "source": "South China Morning Post",
-   "published": "2026-12-09T10:30:07+00:00",
-   "summary": "China will take until 2028 to scale up AI memory chip volume: analysts South China Morning Post",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "英伟达之后，AI芯片市场真正的大赢家，会不会是Broadcom？-yeeyi - yeeyi",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPZXZuQm0tV0FwazJiekRBUFM1b0tMYUZWM19zQWVKcHJJamJCbm1OUkp3QndlSXpVMDF0dmZCbmJLREI5dEFjdUlfRFlWZFNudDRTMVp3?oc=5",
-   "source": "yeeyi",
-   "published": "2026-12-09T10:22:59+00:00",
-   "summary": "英伟达之后，AI芯片市场真正的大赢家，会不会是Broadcom？-yeeyi yeeyi",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围 - 凤凰网财经",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUT3c2dFk0V3hUMU10cmsyeU1lSXRtSUVvOC1vamp2RFBBeXdWWTNvRnAyb3pQZmFKeWR2QnJObXdsd1hZUDVLRXY0Wm1GNXhf?oc=5",
-   "source": "凤凰网财经",
-   "published": "2026-12-09T10:11:57+00:00",
-   "summary": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围 凤凰网财经",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "积算科技：基于元脑SD200 Ultra超节点，上线Kimi K3.1 Pro - 天脉财经",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05Zk8wUWZ0RVRxcC00bWNVUFRfaTRwcUQtUVRtYXhtRFNWMlFrQVVqNFVHNUx4REJkWG5CNkt1NFhVWFJPNjVDaU1vdVZFYUh6WWRCMUtBVQ?oc=5",
-   "source": "天脉财经",
-   "published": "2026-12-09T10:11:57+00:00",
-   "summary": "积算科技：基于元脑SD200 Ultra超节点，上线Kimi K3.1 Pro 天脉财经",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "China's MiniMax open-sources its SSD-backed AI engine — but there's a catch - TechRadar",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUV9vdU5PVE5VbXc5T21RcllBSXdMWVMtX25SUHF2U25ubGRWMGZZSG9Gd19Gb25JMUd1MnVITjJ1bUdDQm1tYUFmU3pYSjJRdG1aY0toaVFDYW5zeUJ3NERKaDdJM0ZRN012VGtIQi1wQ25OcGRzVVZRWnJoMzJjRU9ZR3VnbTNoTV9CaWhmODR4bWQybVJSVzNZQnM1NF92SUFKSmFlcmo0c3dTaFRLNzJVNVlvWlpBLVk3dHRabUZreGpUZ3ZnaEdSeUxjV2E1VFo4VDFTQVM1QXBHbFE1dEpKaEVlTlhzRUp4TkRMNHVWeVY0NE92dXlRWjM4XzdoNmxRcUpWbG9LVGFVcFpuaGZWSTd4TU9ISmpmWFNjUQ?oc=5",
-   "source": "TechRadar",
-   "published": "2026-12-09T10:09:59+00:00",
-   "summary": "China's MiniMax open-sources its SSD-backed AI engine — but there's a catch TechRadar",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "Semicon Japan Opens: Rapidus Unveils HBM-Equipped Panel, AI Robots Demoed - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sQ2xEaFNLREtqLWo0NmR2SlFaNTJRbElVNl90TWlqbzlZeElaOWp6SVBNZmRNc0huaVVMYktCcDA1V0hpczliYk1veFExem1Gb0RfUXlzNUdMcF9QR2lySXoyMXM4YS1LWjZBNG1NYU9PS3l1M3c?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-09T10:05:00+00:00",
-   "summary": "Semicon Japan Opens: Rapidus Unveils HBM-Equipped Panel, AI Robots Demoed BigGo Finance",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "重磅！先进封装企业，A轮融4.8亿元 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNXJWX0g3YVRESTQ3S1ZkWF9XTXkwSXdwYlhPdTBjbVp4eXRwTERuc1JtbHVSVXNTTUpRYzQtTWpQdms4QV9mNWZ6Y1ZHLTdNcTRv?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T10:01:00+00:00",
-   "summary": "重磅！先进封装企业，A轮融4.8亿元 电子工程专辑EE Times China",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "天准科技：公司光通信量检测装备覆盖可插拔光模块与CPO等不同封装形态 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pTnp2ZURVUXYtYUdDM25paWZlZXExbGJmRm5Dd3lqWVhlVjZRSW1tak41QzZ6VEE3bXY2SDJHLVQ0eFR3ajhBT09TN0dXZ01UYUZnR3JNMTJCTFl4UHVmdQ?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T10:00:28+00:00",
-   "summary": "天准科技：公司光通信量检测装备覆盖可插拔光模块与CPO等不同封装形态 证券之星",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "东山精密与苏州吴中区签署51亿元光电集群框架协议，光模块光芯片项目投资20亿元 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tX0RwQlJmWXJlUWlReTEzbHhOazUtOWNPZmtZTkFIV1RkbHpWY0RtM0dCQlo5NHZWcWlmOHB6WEZHM1pVRU5pc2QxNW5CQkF2TlJrSUdsNnVGNG95?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T09:56:08+00:00",
-   "summary": "东山精密与苏州吴中区签署51亿元光电集群框架协议，光模块光芯片项目投资20亿元 电子工程专辑EE Times China",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "美国起诉中国籍商人指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国– 普通话主页 - Radio Free Asia",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0p3N2N5aHRPYnZSeXVoVzZIQU1nbUdUa1pyR2RUV2VISjNnYmZBVXg5UWI2TTN3bFV3WWI2cDBwZEl3cWFOY09ZTlc2NGRGaWc3TzBEZnNJYXg5T3UwRUpqX3gwWURXWGZMV2t3ODl2dmk4UkE5UTNyTXdPMGV0OHg2UEtUdEhxenI5VlBuamR4M21kYjF6VmlyTjFFWW9uODJjY1hBS0FrMHNyVFNqWi1keVpqYWRWQll0NmNGN0szZFdDOEJJRDkwQ082YlF6enc?oc=5",
-   "source": "Radio Free Asia",
-   "published": "2026-12-09T09:42:19+00:00",
-   "summary": "美国起诉中国籍商人指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国– 普通话主页 Radio Free Asia",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Bestbon CEO: Particle Pollution Is the ‘Biggest Technical Challenge’ In Hybrid Bonding, Dismisses Plasma Dicing Of Wafers As Impractical - Wccftech",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYnFKMk1OekpvQVNBRWJ5d3h1bjl1OU9hTjlFOHVpNHhyXzFic0RXenRNSFMwSjhsbElEakVoeDVfODhINDdrblZPYUxwRURGbWx2VGVhbno4UzJ0SXZLTnl5NUR6TG8yd1FMQkRYSGRrQlplLWlfU2ZzbWlHT0xCdFFBRG93Wkp3ckpBMVN5MUtFbzRmQ19DelNuRDJ0M3RtTE5COVlOeGktSWhRTE5CdFdHQkNtYldsX0hrX2pWdFBsWGtGVDVmN0tYNnRZNzl0bnRBdzh1cHY1aU5yV0c3aDhOWHlnb2UyWHhjV2ExWdIB7wFBVV95cUxOYnFKMk1OekpvQVNBRWJ5d3h1bjl1OU9hTjlFOHVpNHhyXzFic0RXenRNSFMwSjhsbElEakVoeDVfODhINDdrblZPYUxwRURGbWx2VGVhbno4UzJ0SXZLTnl5NUR6TG8yd1FMQkRYSGRrQlplLWlfU2ZzbWlHT0xCdFFBRG93Wkp3ckpBMVN5MUtFbzRmQ19DelNuRDJ0M3RtTE5COVlOeGktSWhRTE5CdFdHQkNtYldsX0hrX2pWdFBsWGtGVDVmN0tYNnRZNzl0bnRBdzh1cHY1aU5yV0c3aDhOWHlnb2UyWHhjV2ExWQ?oc=5",
-   "source": "Wccftech",
-   "published": "2026-12-09T09:42:00+00:00",
-   "summary": "Bestbon CEO: Particle Pollution Is the ‘Biggest Technical Challenge’ In Hybrid Bonding, Dismisses Plasma Dicing Of Wafers As Impractical Wccftech",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "高带宽存储器HBM板块12月9日涨0.48%，快克智能领涨，主力资金净流入3.38亿元 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFh2RDRDblNXTWJUdDlKOU9pR0lhekxPOXNNZG5LQjQwNFVHNnhJbFgyM2NKcW5kdDdXTXZfbl80WUw5dWx3M3pYbXhGeHd4OTNFekNJdDJhOFpKYW00U21MLVVSODhlYjNlVTh1V0tROFpMZ2NKTnQtUk5lQ0c2dXZadkx1d1dVRnFvRA?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T09:40:32+00:00",
-   "summary": "高带宽存储器HBM板块12月9日涨0.48%，快克智能领涨，主力资金净流入3.38亿元 Sohu",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "金刚石散热迈入芯片级！长电科技发布 XDIPE 光电集成封装平台 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zZGlPWDk5VF9YdHlkaXAtVWRzUTJRV0t0bmdCcUMxTVk4WXpobTZhQ3V5SVhMQWNCXzJKV0RDbld4Njk5RGRNeXlaUDlsZ0YxanBv?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T09:23:00+00:00",
-   "summary": "金刚石散热迈入芯片级！长电科技发布 XDIPE 光电集成封装平台 电子工程专辑EE Times China",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "天准科技：为800G、1.6T等光模块提供精密量检测装备 长期服务于中际旭创等头部客户 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IclAtUVpBTDlHcmk4Yk9mcHBxSDdEdUREbXpuaU54VkZFcGI2dDJnOHV3U2tscFNsLW9sM2NVSko5T2R1WnMxWk9wU2ttcTVUaHU2LTVPVW5ncHp0UzBaXw?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T09:21:08+00:00",
-   "summary": "天准科技：为800G、1.6T等光模块提供精密量检测装备 长期服务于中际旭创等头部客户 证券之星",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "国脉科技：拟出资2000万元参投半导体先进封装基材领域基金 - 大河财立方",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94TktTdElaRmpkOVVBSVZOeG9jNUdIbkpjWkVVLUg5WnUwWnh1QV9rT3ZTUkNTbzhXTFdqQ2lpOEtXVTlsd1VzTHVhenRmYXpKQzdR?oc=5",
-   "source": "大河财立方",
-   "published": "2026-12-09T09:20:14+00:00",
-   "summary": "国脉科技：拟出资2000万元参投半导体先进封装基材领域基金 大河财立方",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "美股光通信股盘前普跌，Lumentum跌2.73%，康宁跌2.26% - www.mrjjxw.com",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iNW1YaEEwUVNELW05V3g4Z2pZN3BqMG94VE42aXdFQnpESlkybS1EMUZpZFFlQkNOQjA2RGhWam40d3FfY3R0aV9rbG5kdzYtMkdxc3U2WTdVZE84WE9abHdqT05IUQ?oc=5",
-   "source": "www.mrjjxw.com",
-   "published": "2026-12-09T09:04:17+00:00",
-   "summary": "美股光通信股盘前普跌，Lumentum跌2.73%，康宁跌2.26% www.mrjjxw.com",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS - 新浪财经",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TdjZCSFRjYndIOTBqQ1haNjU2RTJlcnNxMGFCMjRHWkQxY2NhYXRzNG5BME4xVnQwYlFaN0pZQXhZUHRGd1Q1V2s5a21wSDdFQXIwNnd6Z05adDBQOFp1aXFMQk56eWJ4Qk1hYktn?oc=5",
-   "source": "新浪财经",
-   "published": "2026-12-09T09:03:42+00:00",
-   "summary": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS 新浪财经",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "3 Monroe-area storylines to watch for the LHSAA football championships - The News-Star",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanB0QzVXNHRYeVE1YVpVaEIwYkllU1MwY3doQ29yblllWE5fOWhRVGpSV0dWTHNMdHhaODFKNm5VTVZwaXh4R2ktZVlZTzRnMWhyWno3dXRQaE1PR0FpVTJQSjNMVExrVTBkOF9zREZrZ2U2UFZBeVFaelhtcHF6c0FpN1dUSVpPM2VmLV81MkFYMlFOcVJwT0ExZVIyX25BeENkWjR0QUVEZWJfb2E4UGZlOFdkYUIwUDBGUTh1VlY2MWhoYy01UHZGdldsbms0LXNMZkN5OA?oc=5",
-   "source": "The News-Star",
-   "published": "2026-12-09T09:03:00+00:00",
-   "summary": "3 Monroe-area storylines to watch for the LHSAA football championships The News-Star",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "中山大半導體學院建封裝人才基地 陳其邁：攸關未來20年發展 - 大紀元",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTGh2U3hTZkd5eDFEWm5wMUh1Y0gtamRpeW9Qc2ZhOWFkZG0tb2NUNEdPc2RKZnFYaThVVUpzLTMxVDQ1R1VEOTM0UnphMXk0cGZsX1VGVGtTSENYM2g3S9IBZkFVX3lxTE1hXy1ib2NERjB4cTJTTkRTMGRBUjR2dld1YTBvUmJyS1JIZEN1blM1RWZHSUt4WWZ5SXBucS0xUnk0S0dkX1pROTRaajNsV0NtUTZkcU5nZEVXRFZnTzA0b3lDcVlaZw?oc=5",
-   "source": "大紀元",
-   "published": "2026-12-09T09:03:00+00:00",
-   "summary": "中山大半導體學院建封裝人才基地 陳其邁：攸關未來20年發展 大紀元",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "挑战台积电？日本芯片巨头联手英伟达，剑指 “全球最快芯片制造” - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDhEUV9vRWg4UWRTcFpSaWhNUmljTy15ZURaR0JDVEVFUHU3OTBXRmZhajVoSFBZMWJSdWdIRGNVQjJxYnl1WDRhZmxlN3A2cUU0eVJJaXpVWUp0UGJpVkRCc1FySHM0aFgwXzRISjYzXy1qUFh5R042aDJMNEtQU3dmdzBObG9DWi1EQkxObE9QcVloQlU5Y0hlakhtYzRaN2JzUVBtTG1GMjVMaUE?oc=5",
-   "source": "富途牛牛",
-   "published": "2026-12-09T09:02:11+00:00",
-   "summary": "挑战台积电？日本芯片巨头联手英伟达，剑指 “全球最快芯片制造” 富途牛牛",
-   "topics": [
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "美股光通信股盘前普跌 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EckxIeUE1ckl3eVBQV0IyajZRclVEUTZRRnV1SFAtNC1uejhsX2kwTlg4MzR3YXJaRnM5bXhfay1hb2o5bnh0VEVpTQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T09:00:50+00:00",
-   "summary": "美股光通信股盘前普跌 新浪网",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "12倍溢价3.6亿商誉，电梯企业跨界“追光”谁买单？_公司新闻 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMGMyOFBrbzRSSi1UVUNjY2NKbXJBVE9WdE50bUl6R2NBOXZmaTJiQUpwbEtaRXFqbmNJSzJ0TGQ3dTFuMWIzZ2JYaEc1NEZ2Ry1lcWMyeDdNNlNHb0kxRw?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T08:59:58+00:00",
-   "summary": "12倍溢价3.6亿商誉，电梯企业跨界“追光”谁买单？_公司新闻 证券之星",
-   "topics": [
-    "光互联"
-   ]
-  },
-  {
-   "title": "拟投20亿加码光通信，1400亿PCB龙头跌超2% - 观察者网",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJcF9IaFQxeC0zVnk1d3Q5Q1M2WS1qaUdkM1VXalFJREw3cndBaXBUVElwYUdLYzUxbFZmeHB1anlMSVpwZU9TTnBNN1E3WGVKVVIwYnVxWUFUd2JxSXZUU2ZIQko?oc=5",
-   "source": "观察者网",
-   "published": "2026-12-09T08:59:14+00:00",
-   "summary": "拟投20亿加码光通信，1400亿PCB龙头跌超2% 观察者网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "威胜信息：已推出10G—1.6T数据中心场景主流光模块样机 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91a281MWY4NUlnakkzcWs1WHQzZFFvUGVNRXhPQy1oZTJIdk8zYlJjVzVnU1dKbmFRZURWdm5ieVJpZUkzTDlpUDlqaw?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T08:58:59+00:00",
-   "summary": "威胜信息：已推出10G—1.6T数据中心场景主流光模块样机 新浪网",
-   "topics": [
-    "CPO/OCS/光模块",
-    "GPU/算力集群",
-    "光互联"
-   ]
-  },
-  {
-   "title": "东山精密拟投资约51亿元布局光电集群，光模块、光芯片项目合计20亿元 - 凤凰网科技",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkTWNpWDlYMkpMck8zeFZ0dk51cGZ4ZFkxdG94bC02djVFRFBYSzhBVFNpSHhJdlNqa2ZEd2V6UFRiTXQ1TFJaTXdTR1A?oc=5",
-   "source": "凤凰网科技",
-   "published": "2026-12-09T08:54:29+00:00",
-   "summary": "东山精密拟投资约51亿元布局光电集群，光模块、光芯片项目合计20亿元 凤凰网科技",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "12月9日快克智能涨停：高带宽存储器HBM，中芯国际概念股，机器人概念热股_个股掘金 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JSnlhYnQ3cVU1MWMwQXZsanZrRm1KRmk4ZFRvNEZET2hfemJteVFldXRYYVNndC1CVnFMc1Zua1FBWEJqX01CRkdTbl9TbDBLTzBTQ2hYU21EV1VuZGE1dg?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T08:41:59+00:00",
-   "summary": "12月9日快克智能涨停：高带宽存储器HBM，中芯国际概念股，机器人概念热股_个股掘金 证券之星",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "【IC风云榜候选企业96】晶艺半导体：以同步降压电源模块破解AI光模块高密度供电难题 - 集微网",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBhU0RTWjgwWFhFQ0RkeVV2TWp5UnRtWlRtN21HUnpvbXAzOXZERzdjZWdYNXh2Wkh2ZXJRN21nUzFiNlk?oc=5",
-   "source": "集微网",
-   "published": "2026-12-09T08:36:49+00:00",
-   "summary": "【IC风云榜候选企业96】晶艺半导体：以同步降压电源模块破解AI光模块高密度供电难题 集微网",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "东山精密拟投51亿元加码光电集群，行业扩产重心向上游转移 - 第一财经",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ZjFzbU14c3ZJemNySjhheU9mZkYydmxEbW96aDFxZG90WmdnOTJ3MGE5WG50ejZyS2VSYWR2aW5qRWRpVktLVGEyQTlIdEhV?oc=5",
-   "source": "第一财经",
-   "published": "2026-12-09T08:36:21+00:00",
-   "summary": "东山精密拟投51亿元加码光电集群，行业扩产重心向上游转移 第一财经",
-   "topics": [
-    "CPO/OCS/光模块"
-   ]
-  },
-  {
-   "title": "总投资51亿！东山精密落子苏州布局总部、光模块与光芯片产业集群 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53aXJkMGlkbEtmT0twdmVtR3BuSWp3OHRVZmZGY2RfNEVDanhQNzlGWkpkdlhMdjl2UHVoZmVHVEhDRDlJOHp4alVIV21UT1pkTjU4?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T08:22:00+00:00",
-   "summary": "总投资51亿！东山精密落子苏州布局总部、光模块与光芯片产业集群 电子工程专辑EE Times China",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "港股收评：恒指、恒科齐跌，CPO、光通信重挫 - 凤凰网财经",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mcWJ4RE9xQ3NCSmkyLTB5b2o4ZWJLQS14SF9wNTRQa1d2NzhGekU4cGt3aXZEOUttT2s2c2dBa1JQWV9yN1EteWJVRnNZSG5S?oc=5",
-   "source": "凤凰网财经",
-   "published": "2026-12-09T08:12:04+00:00",
-   "summary": "港股收评：恒指、恒科齐跌，CPO、光通信重挫 凤凰网财经",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "EDGAR Filing Documents for 0001193125-26-491010 - SEC.gov",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2hmSTNmMWo2LXVBZU9OV0lnY0VFUmdieDRqQ2lKekdBN2N0TmxsMV9kVEZxZ3d2NHF3cUdrVnN1SUJyVEMydEk4WVZpamxsYlpHdy1hSVhhcDJNb2RlMHNmdklaSnd5Sm9MN00zLWJUbF9XRExoWXVZLU5CcHNLUTZONnEtQ0V0UlBkaF9ya1ZfeVllOEptaFA4VlozQQ?oc=5",
-   "source": "SEC.gov",
-   "published": "2026-12-09T08:09:49+00:00",
-   "summary": "EDGAR Filing Documents for 0001193125-26-491010 SEC.gov",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "黄仁勋风波叠加AI投入担忧，英伟达市值骤减，苹果接棒成全球新王 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvZEtvYUJSRkVwZmJUUzZoRHpRQWw2dllVY1hqaHV5ZmpVVGFGUmRYQzVocjBsZXFmeFczTXNzbkZQX1l3cjFyai1PdVhsQ0d6N2VwbTVnZXZ5OUFDR214ckh1VVdCQWFxMlZsdmFfTThYN1h1WU96ZktCSnYwQQ?oc=5",
-   "source": "新浪网",
-   "published": "2026-12-09T08:07:06+00:00",
-   "summary": "黄仁勋风波叠加AI投入担忧，英伟达市值骤减，苹果接棒成全球新王 新浪网",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "阿莱德3.6亿元拟收购源宝60%：光模块壳体多了一层散热账 - 光通信Pro",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNndoNmNXTjUzdGR5dWMySmNaUmxRcGNuNXlNbWVMRHl1bDRlS2Y5d2pGUVF1TXBETXZNNWNwNGJvOFJFR2hiQ3pZRFZENnAyNTNITA?oc=5",
-   "source": "光通信Pro",
-   "published": "2026-12-09T08:03:48+00:00",
-   "summary": "阿莱德3.6亿元拟收购源宝60%：光模块壳体多了一层散热账 光通信Pro",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "东山精密拟投51亿元光电集群：光模块和光芯片合计20亿元 - 光通信Pro",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VNDNLTnZ6T1oxbHhSTUcyRTBIQ0xZOHdYQzZvaDJrQlBvTTctU0pZcDAwRS14WloxWkp5dlRtN2lDMVRpYXp4aUhQaldMV196blp2bw?oc=5",
-   "source": "光通信Pro",
-   "published": "2026-12-09T08:03:30+00:00",
-   "summary": "东山精密拟投51亿元光电集群：光模块和光芯片合计20亿元 光通信Pro",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "华勤技术：目前公司超节点产品的客户主要是国内头部的云服务厂商_公司新闻 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5QWtkeDJrZXNXZjB0MzRubEo3MTRVeVZTd25jNlY3eWxEWG9Rb196T3NXUkxvcGxVWElaWXFlZW5OLWFTZl9uVDMzV1hITDB4NFdiVW1raUJjYkFMMUxWSQ?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T08:00:31+00:00",
-   "summary": "华勤技术：目前公司超节点产品的客户主要是国内头部的云服务厂商_公司新闻 证券之星",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "AI优化AI：创新超级算子提升超节点大模型推理性能 - 天脉财经",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRi0xdjFtMjFJcXdKNUVPOXAyWk55TEZXS2ljSDRxMkMxMGJhMDJlelBRekJjQ0ZJZTBhb2tpRlduZ1Mtb1dxSmpvcEF0R0hmajZHcTItUXNKUQ?oc=5",
-   "source": "天脉财经",
-   "published": "2026-12-09T07:41:15+00:00",
-   "summary": "AI优化AI：创新超级算子提升超节点大模型推理性能 天脉财经",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "三星、SK海力士在CES 2027将展示AI内存芯片新品，机构预计明年AI芯片全球出货量维持双位数成长丨盘中雷达-证券之星 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XS3hzOVJhbjhPd2tqVWowU2VqbnpGUWlWNU9aSWtSZEdyMENXamxvN2EyTkNsTTJVMExWQ21KTFRFNGFocWJyd0cyVFA2RkZpY3YtRWdtTGhvczc5NVE?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T07:36:22+00:00",
-   "summary": "三星、SK海力士在CES 2027将展示AI内存芯片新品，机构预计明年AI芯片全球出货量维持双位数成长丨盘中雷达-证券之星 证券之星",
-   "topics": [
-    "AI",
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "A股收评：量子科技、光刻机齐涨，CPO概念下跌！_全球市场 - 证券之星",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WRjlUeGFvTlU2T0dmT1pzVzV6UTZTN1FDRVdwODNrblhkODhheWNEaGdWTldaOHFycjBUWjF0Z01rdF9WbG1VdjZZODFlZW1wdG1QZWUtajBuLUZFNnQ2ZjlHVFE?oc=5",
-   "source": "证券之星",
-   "published": "2026-12-09T07:35:42+00:00",
-   "summary": "A股收评：量子科技、光刻机齐涨，CPO概念下跌！_全球市场 证券之星",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "燧原科技登陆A股 科创板补强DSA架构算力拼图 万亿市值产业集群全面成型 - 财联社",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LejlGV1BnSG8yekRnNXZvWUNGZ3otblROQjNUcHdPZVNNYllkbWIyRnZJRkxGMUxRbjlETEhRZk5fZnBPWVJnTQ?oc=5",
-   "source": "财联社",
-   "published": "2026-12-09T07:27:48+00:00",
-   "summary": "燧原科技登陆A股 科创板补强DSA架构算力拼图 万亿市值产业集群全面成型 财联社",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "今天你吃到“肉”了吗？光模块“卖铲人”猎奇智能上市- 头条 - 光通信Pro",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDTHduTTNuSEFpeHRYRE9iUDlpRGhHcG51bldfN1JZa2pOUjgyQzBBS0FVUDR5a3hZQmNWZXZmeTZxVWRQek11MV81RUF6Tk16OTc0N19aNjE?oc=5",
-   "source": "光通信Pro",
-   "published": "2026-12-09T07:14:12+00:00",
-   "summary": "今天你吃到“肉”了吗？光模块“卖铲人”猎奇智能上市- 头条 光通信Pro",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "一财主播说丨“你要贴100G都是你自己的事” 25G改40G，AI淘汰潮下的二手光模块乱象 - 第一财经",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Bb01ReC1xWU45MDhLTkx5TzdNOUlFWUxTeXN1ellSSFpmQVoxUC1TSmx2Vk14TGdsVGc4Wlo1dVdhTHQyeERLNi1ZWFJlZk1CZlE?oc=5",
-   "source": "第一财经",
-   "published": "2026-12-09T07:14:10+00:00",
-   "summary": "一财主播说丨“你要贴100G都是你自己的事” 25G改40G，AI淘汰潮下的二手光模块乱象 第一财经",
-   "topics": [
-    "AI",
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "国家级基金领投先进封装企业 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uQTk4bkp6QmducW04NXBwelg1QnBqZHhDYVF1cU02NFRxWTl2REZOQ3piWTloVUJibDdCR1B1Ry04d2pwRE1GSHUtTkhCUVhNTFZJ?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T07:11:00+00:00",
-   "summary": "国家级基金领投先进封装企业 电子工程专辑EE Times China",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」 - 爱范儿",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xN3lXcWdlNklfNmpsVFBZalY0dnlabU5mR2tSWk11cE9iMTBRaFphQUFVa2taMzlVTG5iZzNYdENwd1k?oc=5",
-   "source": "爱范儿",
-   "published": "2026-12-09T07:00:38+00:00",
-   "summary": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」 爱范儿",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "51亿大手笔！千亿PCB龙头落子苏州，加码光芯片、光模块、FPC等核心赛道 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BbVZMZTRtTVZfUjAyejlMai13ZjdLY2R2cXllTUlmRXlnVURucFdmWjU5UjBEMGwzbDBhMnV0dUJQLXdFOEVOVVoyVHhCS2JRNm9F?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T07:00:00+00:00",
-   "summary": "51亿大手笔！千亿PCB龙头落子苏州，加码光芯片、光模块、FPC等核心赛道 电子工程专辑EE Times China",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联",
-    "半导体"
-   ]
-  },
-  {
-   "title": "电报解读 - 财联社",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9selYxQnFWQV8tX2lnZ2dnNFNQdVFjOHhvY2oxdEc1ZmdxR3gwMzR0SVRrTHJNQndGcm1oWUEyVUxNcDl4ekM1Wg?oc=5",
-   "source": "财联社",
-   "published": "2026-12-09T06:37:00+00:00",
-   "summary": "电报解读 财联社",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "阿莱德拟现金收购押注光模块 张耀华等半年前套现2.2亿 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFJUOUZiZG9qODNsWmkySmRfRTdOZk5BQ25hSjR3clRKOWJza0dqOU5iMnZ4ODFTRW1SSEpPSUdLelVWTnF6LWFLcHI5Q3F3UjhaVnlsLWwzUEdfS1hpRU1rdlVoYk95SU9VaEFrWGdrYVBsWkVseDdidzRDWXcwUWJCWlZCaGUw?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T06:36:00+00:00",
-   "summary": "阿莱德拟现金收购押注光模块 张耀华等半年前套现2.2亿 Sohu",
-   "topics": [
-    "CPO/OCS/光模块",
-    "光互联"
-   ]
-  },
-  {
-   "title": "Hudbay Minerals Inc. (HBM.TO) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GeVk1NEJ0UjkxNEZGMmJLY2FjSTUtTlZJVDlfc2NvUGhHcnc4aVZjcktBUnJvV0pTZzZGZW5RRHJzWXZEbXRXZkJkMF9GMnQzcnh0bQ?oc=5",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-09T06:28:41+00:00",
-   "summary": "Hudbay Minerals Inc. (HBM.TO) stock price, news, quote and history Yahoo Finance Australia",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "国产GPU超节点新品将至，海光信息、中科曙光股价双双上涨 - Jiemian.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZWJaa2pvZm80N2U1dTc5TW1tWWhySGR1bkdETlY2alA4RDBKaV9qU3JuTzd3d2Z5NU84ekFZblAxOUxOQ2VzVHhGNDE2TFRoTmFkcHA2R2o?oc=5",
-   "source": "Jiemian.com",
-   "published": "2026-12-09T06:23:07+00:00",
-   "summary": "国产GPU超节点新品将至，海光信息、中科曙光股价双双上涨 Jiemian.com",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "Nvidia Faces Fresh Scrutiny Over Alleged Chip Smuggling - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEFkaWZhd25FX3pIZEFSc3lKV1dPUE9tRTZqb2RsY0ZMWDRGWHVSb3dVd2RhM2NpYUdwZUlNV0lpLUxwNlBQZEVURVowZEN4VXV3S1FvaTlNTHJSNkMzTHBDVWxsaHZjOHNxZEs1Rzc2NjdTS05yVmtzenhuaE00Z0toS3lZeG56d21fYjFtWldTeWRwWG1hRGRXVVE0a3RPakhfeklKaVladjRzS3c?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-09T06:18:00+00:00",
-   "summary": "Nvidia Faces Fresh Scrutiny Over Alleged Chip Smuggling Bloomberg.com",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "国产GPU扎堆上新！超节点这次能对标旗舰吗？ - www.caiwennews.com",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwUHE2VGRqZ3hLRUsyMWM5emVQcVNPZ0ZRQklfSG8xOFpPYzRaSlNndVJrV3cwMXZYV3duWDlnTWprV2hoWjBCNjJROWZkQVJ6OFZSaFpNVmlpTDhT?oc=5",
-   "source": "www.caiwennews.com",
-   "published": "2026-12-09T06:08:40+00:00",
-   "summary": "国产GPU扎堆上新！超节点这次能对标旗舰吗？ www.caiwennews.com",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "繼烏蘭察布之後 阿里雲真武M890超節點擴至寧夏 - 世界新聞網",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzZpRWdrcVRPQmxlUnBoZTliVEswS0NsVE5qOUFhb1VlLVFjaEMya2w1dmw4RlFpWU9KeG90Qkl5RENuTFNZYTF1WHJwU2YxeEF2bGdYU05yUXU3QUV1WFdPTERnRkctWTAtbGxCMDVuUVhkbjNjN0JpU05SV29qWHQtSXRIUdIBZ0FVX3lxTE1ScXY2S05lWVNQQXZGR3JOZTgzRy1aWWlFZEwyczB3Q0JOOTdyU3RyVVE0MnlybVV4TmFBNXVwaGpxS2dMZy1EM2tCR3ZqeEhlaE5DVHNfT0xpWDg4em5oVEFUc19HZUk?oc=5",
-   "source": "世界新聞網",
-   "published": "2026-12-09T06:05:00+00:00",
-   "summary": "繼烏蘭察布之後 阿里雲真武M890超節點擴至寧夏 世界新聞網",
-   "topics": [
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "“抢不过”AI数据中心！车企“缺芯危机”再度浮现？ - 财联社",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtSTZmMnVXaGo1eXNsVjJoRXhBTnF5eXQ1TWdKdnlLcGlrT3Bwa19tSWREOWl6SFBuTHVTZFgyRWkxTmNwQTlHNA?oc=5",
-   "source": "财联社",
-   "published": "2026-12-09T06:01:51+00:00",
-   "summary": "“抢不过”AI数据中心！车企“缺芯危机”再度浮现？ 财联社",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "二手服务器GPU跑本地大模型：220欧元起32GB显存 - Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0tfX05jbDVoa2lsZ0FzbjhUTGVFOEJOeC1SRmNmUDNKb0xodmRfb01CSjFjYzFxYVRacGxHY2NZYTVZdU5jdTVTN0k4UlltRXZzaThjOXFDQjNQa2JzanlaOXBTM2hud0pnS3FoNWNJSHFBY01NMFRSSXNpVEwwclZSZUhOb1lXZEFiTFd3?oc=5",
-   "source": "Pasquale Pillitteri",
-   "published": "2026-12-09T05:22:57+00:00",
-   "summary": "二手服务器GPU跑本地大模型：220欧元起32GB显存 Pasquale Pillitteri",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "三星电子和SK海力士，DRAM产量受制于HBM期间，中国加速渗透通用DRAM市场 - 朝鮮日報中文版",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOV9lV2FwdU1GYkdsWmV3X3dhS0xTSGRkU3hhaWtMUDhPSWNaS1RFeVJodHZ1MldBQWtuX3RNbXExUmktTWhBVVNRQWRMdkctZ2FybEZuR0NvMjJEUXJtWlZNRGktVWxSZ0hmUm9Ic0pPNUx2cTdmUkwtN2IzaFM3U0xWcXhtLVhlbkxLcnNkc3lDVEFuYmNvMW0wTUpLRGZq?oc=5",
-   "source": "朝鮮日報中文版",
-   "published": "2026-12-09T05:17:51+00:00",
-   "summary": "三星电子和SK海力士，DRAM产量受制于HBM期间，中国加速渗透通用DRAM市场 朝鮮日報中文版",
-   "topics": [
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "Samsung and SK Hynix to Showcase Next-Generation Memory Chips at CES 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1BLNDlpSzRYMDJPVlM5QVhOaHFKc0ljcXRBcFNteHpsZWdGVkhJTGRSSk1JVi05eDRqOW1zQnFTRktXblZGS2hTUHBmSXRZTFZ5WkRRcnNMbWNULXNTcGt2NmI0eVhJcVdtNmF0UTNCU3A5MHQ4dTFhUHFjWGk4S0pPZGotczZMX2VoS0dVMjhRdS1peXRncXF2MDJMZU5SNjhXNVRqT0ZZSUpSZkQ2enhndGk0YXBDaU55ZVJicEZkdGxzeFNLTHV2MWtPVGRhbHc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T05:12:00+00:00",
-   "summary": "Samsung and SK Hynix to Showcase Next-Generation Memory Chips at CES 2027 TradingView",
-   "topics": [
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027 - Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VdmJqcENzTUhUVnVYdGNxQTIzendKdFF1SWU4T2tzdi0tNlJYNm0tTTctVXo4dVUxTko1eVV2RWU1Wkt5QVVvczBZMDFyYWRDM2FtVEdSc3hHQQ?oc=5",
-   "source": "Yonhap News Agency",
-   "published": "2026-12-09T04:45:29+00:00",
-   "summary": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027 Yonhap News Agency",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMU5tQmxNajRHNFNjTjQxQk90YkM5QTU0Szg2ZjkwZGNOVmd4U2t2SW5nT1FUVzhTSmJBVXMxZHhjejdOMUdTRWpkSDlIcTcwNFdhWWk2X2tON3ZUWE5lLTN4a3pfWnJ1TFpMQXR3VjB0S000S1VmV2VoSF9pbTVWYzZGeWxsM1BPMGQwOUJEX1NBM29aYkludk0zcjdOYVFvdmYxbzJWSHFUMkJwYUVQZThMbnRyUlFKb0NzQk1JLWxLbVY2VUhTT2lJWC1yYXF0ai1xVnJ4MHROS0FaMzFBVkFmNjJncHAzUmI5NGh6U25MR1BVeTVVMl9tMEY3emVEdllwS1A4d2FxZjVwUmc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T04:21:00+00:00",
-   "summary": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity TradingView",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "Jensen Huang出席Nvidia听证会背后的戏剧性 - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVRdXA2eDZQOW95OUlDNndwUElYTl9BTk9CeHoxanUwWWxSVmpmdEQ4a2xzVl95ZmhUZ0J4bXhfNnF3N1BSR3lDMG9qa0FSQnpkeXZQVUZKcTVsT1NqeVQybHVac3NVeDJIZWVYTHllUmZSNEE5ZGdMc0RTNm1PNnZfay1CTzU3VmFXdW5uVUxTalBzY0o0Sg?oc=5",
-   "source": "The Straits Times",
-   "published": "2026-12-09T04:12:00+00:00",
-   "summary": "Jensen Huang出席Nvidia听证会背后的戏剧性 The Straits Times",
-   "topics": [
-    "AI",
-    "GPU/算力集群"
-   ]
-  },
-  {
-   "title": "17亿大单、12亿扩产！源杰科技抢占AI算力新命门 - 21财经",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3FBb29xSWNMVk16VGtGN1p6ei0yUlZ5a2psMlYzQzhjSjRULXF0YXFoM3RwLVZUNmI2WnFzUVRKVjBmejhHblZSMi1OUk8tVHZlQUZJMFgyWXRiQy1kTEF6dEZhdDlEM3BKTjJtUTlpOUQ2YWhOYUR5eUhjVFhMS2hycmRMaXFqNWRyR3BHOA?oc=5",
-   "source": "21财经",
-   "published": "2026-12-09T04:09:00+00:00",
-   "summary": "17亿大单、12亿扩产！源杰科技抢占AI算力新命门 21财经",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "半导体"
-   ]
-  },
-  {
-   "title": "直播预约 | 不靠HBM也能跑万亿参数大模型？FPGA正在打开端侧推理新空间 - 电子工程专辑EE Times China",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByZFk5QUtyY2w3RzdYTFFWYTN3Q20tYkRXSl9WQmhTZ0p0NWh2bnYwQzJmXzNtYW5fV3pzNlB4YjdsdWJyUWgzWkozMWswTEQ5bnZ3?oc=5",
-   "source": "电子工程专辑EE Times China",
-   "published": "2026-12-09T04:00:00+00:00",
-   "summary": "直播预约 | 不靠HBM也能跑万亿参数大模型？FPGA正在打开端侧推理新空间 电子工程专辑EE Times China",
-   "topics": [
-    "AI",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "三星调整SiC和GaN功率半导体战略：收缩投资，重心转向HBM等AI产品 - 超能网",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13VDJQZVJyc2pNOFkwT3BULTVmd3pteVMxb3lFUDNBWFFrRUM0RS1nc3duQUlsN3dZZG9YclhHTS1jVWVxOXd4a0lJWHdSQQ?oc=5",
-   "source": "超能网",
-   "published": "2026-12-09T03:25:14+00:00",
-   "summary": "三星调整SiC和GaN功率半导体战略：收缩投资，重心转向HBM等AI产品 超能网",
-   "topics": [
-    "AI",
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "“借势”华为昇腾，2900亿盛合晶微“坐享”国产算力红利 - 中华网财经",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PSlZVMDlhbEdiVUlhQVRBeWl3ZFBqcGJfcVRjMF9ZS1dUaF9xMFhWckJSZHdneC1aaFhwbFhtRDBBZHltZmI0WmQ3N0huY1gzQW05ZGFvM3dNd3J1cS1ocTU3R0RDYzdmNzc4RnV3?oc=5",
-   "source": "中华网财经",
-   "published": "2026-12-09T02:38:07+00:00",
-   "summary": "“借势”华为昇腾，2900亿盛合晶微“坐享”国产算力红利 中华网财经",
-   "topics": [
-    "GPU/算力集群",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "算力产业链处于产能扩张周期，设备、先进封装及PCB等环节有望持续受益 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXVhYUIwY3R1TVdCaVh3MldQNmZTcFV6WHBKTFFWbUtGUHE2SmI1RFNuVGJoR3RLSGlFRzJDMi1nVERBa25xbkdITmdHYnZ6RW1abXphTDd6MVdaTERIYTluaVpoREVmYm9fMjlqbkYxT0ZmRGFCTnF5NWZqU3VIcjNrMV9CakM2MkNsdA?oc=5",
-   "source": "Sohu",
-   "published": "2026-12-09T02:11:00+00:00",
-   "summary": "算力产业链处于产能扩张周期，设备、先进封装及PCB等环节有望持续受益 Sohu",
-   "topics": [
-    "GPU/算力集群",
-    "HBM/先进封装",
-    "半导体"
-   ]
-  },
-  {
-   "title": "SK hynix 希望其 HBM 能分担 GPU 的 AI 工作负载 - Notebookcheck CN",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EejNDMUc5QWFwVWVrTGpTZTFCZW83eHhDb3huS3ZQQ0IxcGhoeVlmb2tpTUY0dkxRdTBkQUZYX0kxZllJdmxvU05rTUpUY3l3eVE4ay02ZzFHNkZZWWItYWZERDZvMFBBUE92bkUxZFlteXdnUUE?oc=5",
-   "source": "Notebookcheck CN",
-   "published": "2026-12-09T02:00:00+00:00",
-   "summary": "SK hynix 希望其 HBM 能分担 GPU 的 AI 工作负载 Notebookcheck CN",
-   "topics": [
-    "AI",
-    "GPU/算力集群",
-    "HBM/先进封装"
-   ]
-  },
-  {
-   "title": "三大指数集体低开，贵金属、HBM、CPO等板块指数跌幅居前 - www.mrjjxw.com",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HX0xPM2szeFZTbDhsME5GejI4RHdwTVpMbTQ1UTZzS1RCcXdqaGFGT0JVM25NTk44QWtIbzhZdGNMc2VJWGVnZERLNWphTnFxX0ctSTlaUVRWQm15ZE1kNXlqZlpqQQ?oc=5",
-   "source": "www.mrjjxw.com",
-   "published": "2026-12-09T01:27:20+00:00",
-   "summary": "三大指数集体低开，贵金属、HBM、CPO等板块指数跌幅居前 www.mrjjxw.com",
-   "topics": [
-    "CPO/OCS/光模块",
-    "HBM/先进封装",
-    "光互联"
    ]
   }
  ]
