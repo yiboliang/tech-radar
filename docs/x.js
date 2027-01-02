@@ -1,5 +1,5 @@
 window.RADAR_X = {
- "updated": "2027-01-01T21:37:00.859382+00:00",
+ "updated": "2027-01-02T05:16:58.582360+00:00",
  "accounts": [
   "sama",
   "karpathy",
